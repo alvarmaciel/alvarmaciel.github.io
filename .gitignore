@@ -1,7 +1,9 @@
 .DS_Store
+__pycache__/
 .idea
 *.log
 tmp/
+preparados/
 # Created by https://www.toptal.com/developers/gitignore/api/hugo
 # Edit at https://www.toptal.com/developers/gitignore?templates=hugo
 
