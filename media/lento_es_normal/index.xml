@@ -1,4 +1,84 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"><channel><title>Lento es normal</title><link>https://alvarmaciel.github.io/media/lento_es_normal/</link><description>Lento es normal: una columna sobre tecnología, cultura y vida cotidiana. Miércoles 10 AM por Radio San Javier 89.3Mhz</description><language>es</language><generator>Hugo</generator><lastBuildDate>Tue, 29 Dec 2026 16:02:49 +0000</lastBuildDate><atom:link href="https://alvarmaciel.github.io/media/lento_es_normal/index.xml" rel="self" type="application/rss+xml"/><itunes:type>episodic</itunes:type><itunes:author>Alvar</itunes:author><itunes:summary>Lento es normal: una columna sobre tecnología, cultura y vida cotidiana. Miércoles 10 AM por Radio San Javier 89.3Mhz</itunes:summary><itunes:explicit>no</itunes:explicit><itunes:category text="Technology"/><itunes:owner><itunes:name>Alvar</itunes:name><itunes:email>alvarmaciel@gmail.com</itunes:email></itunes:owner><itunes:image href="https://alvarmaciel.github.io/images/con_compu.png"/><image><url>https://alvarmaciel.github.io/images/con_compu.png</url><title>Lento es normal</title><link>https://alvarmaciel.github.io/media/lento_es_normal/</link></image><item><title>Ama la Libertad</title><link>https://alvarmaciel.github.io/media/lento_es_normal/ama_la_libertad/</link><guid isPermaLink="true">https://alvarmaciel.github.io/media/lento_es_normal/ama_la_libertad/</guid><pubDate>Fri, 28 Aug 2026 00:00:00 +0000</pubDate><description>Vamos a hablar de la libertad. Pensar algunas derivas sobre la libertad y que implica ser libres - Columna emitida 2026-05-26</description><content:encoded><![CDATA[<p>Vamos a hablar de la libertad. Pensar algunas derivas sobre la libertad y que implica ser libres</p>
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"><channel><title>Lento es normal</title><link>https://alvarmaciel.github.io/media/lento_es_normal/</link><description>Lento es normal: una columna sobre tecnología, cultura y vida cotidiana. Miércoles 10 AM por Radio San Javier 89.3Mhz</description><language>es</language><generator>Hugo</generator><lastBuildDate>Tue, 29 Dec 2026 23:12:25 +0000</lastBuildDate><atom:link href="https://alvarmaciel.github.io/media/lento_es_normal/index.xml" rel="self" type="application/rss+xml"/><itunes:type>episodic</itunes:type><itunes:author>Alvar</itunes:author><itunes:summary>Lento es normal: una columna sobre tecnología, cultura y vida cotidiana. Miércoles 10 AM por Radio San Javier 89.3Mhz</itunes:summary><itunes:explicit>no</itunes:explicit><itunes:category text="Technology"/><itunes:owner><itunes:name>Alvar</itunes:name><itunes:email>alvarmaciel@gmail.com</itunes:email></itunes:owner><itunes:image href="https://alvarmaciel.github.io/images/con_compu.png"/><image><url>https://alvarmaciel.github.io/images/con_compu.png</url><title>Lento es normal</title><link>https://alvarmaciel.github.io/media/lento_es_normal/</link></image><item><title>Tecnología de acá: aprender, compartir y construir</title><link>https://alvarmaciel.github.io/media/lento_es_normal/tecnologia-de-aca-aprender-compartir-y-construir/</link><guid isPermaLink="true">https://alvarmaciel.github.io/media/lento_es_normal/tecnologia-de-aca-aprender-compartir-y-construir/</guid><pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate><description>Un recorrido por iniciativas argentinas para aprender y construir tecnología en comunidad.</description><content:encoded><![CDATA[<p class="text-sm text-neutral-500 dark:text-neutral-400">
+  Emitido el <time datetime="2026-06-03">3 de junio de 2026</time>
+  · Publicado el <time datetime="2026-12-29">29 de diciembre de 2026</time>.
+</p>
+
+
+<p>Un recorrido por iniciativas argentinas para aprender y construir tecnología en
+comunidad.</p>
+<div class="archive-audio-player">
+  <iframe
+    src="https://archive.org/embed/lento-es-normal-26-06-03"
+    width="100%"
+    height="60"
+    frameborder="0"
+    webkitallowfullscreen="true"
+    mozallowfullscreen="true"
+    allowfullscreen
+    loading="lazy"
+    title="Reproductor de Archive.org"></iframe>
+  <p class="archive-audio-link">
+    <a href="https://archive.org/details/lento-es-normal-26-06-03" target="_blank" rel="noopener noreferrer">
+      Ver en Archive.org
+    </a>
+  </p>
+</div>
+
+<style>
+.archive-audio-player {
+  margin: 1rem 0;
+  padding: 0.6rem;
+  border: 1px solid #3f3f46;
+  border-radius: 10px;
+  background: rgba(24,24,27,0.55);
+}
+.archive-audio-player iframe {
+  display: block;
+  border-radius: 6px;
+}
+.archive-audio-link {
+  margin: 0.35rem 0 0;
+  font-size: 0.8rem;
+}
+</style>
+
+<p>Podcast disponible en:</p>
+<div style="display:flex;gap:1rem;flex-wrap:wrap;justify-content:center;align-items:center;">
+<a href="https://archive.org/details/@amaciel" rel="noopener noreferrer" target="_blank">
+  <img class="nozoom" src="/images/internet-archive-podcast-badge.svg" alt="Escuchalo en Internet Archive" width="165" height="40">
+</a> |
+<a href="https://open.spotify.com/show/5hJVg8ZiQIfBk8hHxNlpOS" rel="noopener noreferrer" target="_blank">
+  <img class="nozoom" src="/images/spotify-podcast-badge.svg" alt="Escuchalo en Spotify" width="165" height="40">
+</a> |
+<a href="/media/lento_es_normal/index.xml" rel="noopener noreferrer" target="_blank">
+  <img class="nozoom" src="/images/rss-podcast-badge.svg" alt="Conectalo a tu reproductor (RSS)" width="165" height="40">
+</a>
+</div>
+<p>Vamos a hablar de la producción tecnológica local en Argentina y cómo las comunidades están adoptando tecnologías avanzadas, desde una perspectiva de soberanía y desde el contexto local.</p>
+
+<h3 class="relative group">Un repaso por el contexto tecnológico local
+    <div id="un-repaso-por-el-contexto-tecnológico-local" class="anchor"></div>
+    
+    <span
+        class="absolute top-0 w-6 transition-opacity opacity-0 -start-6 not-prose group-hover:opacity-100 select-none">
+        <a class="text-primary-300 dark:text-neutral-700 !no-underline" href="#un-repaso-por-el-contexto-tecnol%c3%b3gico-local" aria-label="Ancla">#</a>
+    </span>
+    
+</h3>
+<p>La Tendencia: Al hablar de tecnología, se suele pensar en centros externos (EE. UU., Europa, China), aunque en Argentina también se está desarrollando tecnología y se están pensando soluciones tecnológicas propias.</p>
+<ul>
+<li>
+<p>Presentamos el libro de Luz Pizarro: “<a href="https://books-sable-alpha.vercel.app/" title="Bitacora de viaje a la tecnologia" target="_blank" rel="noreferrer">Bitácora de viaje a la tecnología</a>”.
+Una Bitácora de viaje a la tecnología escrita por Luz Pizarro, economista especializada en ciencia de datos, aborda la tecnología desde una visión profundamente humana y local en Córdoba. El mensaje central del libro: Superar la sensación de que la tecnología es algo lejano o cuesta arriba. Ofrece una guía basada en neurociencia y psicología para que cualquiera pueda iniciar el camino tecnológico. Barreras en el camino, el cerebro como aliado, trabajo colaborativo, y cómo usar la Inteligencia Artificial a nuestro beneficio son algunos de los temas que recorre el libro.</p>
+</li>
+<li>
+<p>Hackeando el Miedo: El rol del Punk y los Fanzines
+Repasamos una <a href="https://www.421.news/es/entrevistas-underground-informatico-yuko-fanzineclub/" title="Entrevista a Yuko en 421" target="_blank" rel="noreferrer">entrevista a Yuko en la revista 421</a>, creadora de <a href="https://fanzineclub.com" title="fancineclub.com" target="_blank" rel="noreferrer">Fancineclub.com</a>, cuyo trabajo es pasar de hacer fanzines a montar servidores comunitarios  construir un internet autogestionada y fuera del control de los grandes grupos. Para lograr esto, se necesita un esfuerzo fundamentalmente colaborativo: se debe aprender de otros, preguntar y moverse, lo cual choca con la tendencia tecnológica dominante que busca ser intuitiva y autosuficiente.</p>
+</li>
+<li>
+<p>Inteligencia Artificial Local: El Caso Camba. Revisamos la tendencia global de la IA generativa y el aumento de costos. <a href="https://www.pagina12.com.ar/2026/05/31/inteligencia-artificial-generada-en-la-argentina/"  target="_blank" rel="noreferrer">La solución local es la soberanía de los datos</a>. La cooperativa tecnológica Camba (con presencia en el Valle de Córdoba) enfrentó este desafío armando su propio servidor físico con placas como las Nvidia 3090. Usan modelos locales y abiertos (“open source”) para ofrecer servicios a PYMES, garantizando cero fugas de datos y control total sobre su infraestructura. Su plataforma se llama <a href="https://genia.coop/"  target="_blank" rel="noreferrer">Genia</a> y garantiza que estás “a salvo, sin suscripciones mensuales por usuario ni costo por token.” <a href="https://ciiar.org/gobiernos-locales-de-ciiar-argentina-probaran-genia-para-compartir-infraestructura-de-ia-soberana/"  target="_blank" rel="noreferrer">Esta plataforma será probada por algunos gobiernos locales</a></p>
+</li>
+</ul>]]></content:encoded><itunes:title>Tecnología de acá: aprender, compartir y construir</itunes:title><itunes:author>Alvar</itunes:author><itunes:explicit>no</itunes:explicit><itunes:summary>Un recorrido por iniciativas argentinas para aprender y construir tecnología en comunidad.</itunes:summary><itunes:subtitle>Un recorrido por iniciativas argentinas para aprender y construir tecnología en comunidad.</itunes:subtitle><itunes:duration>20:29</itunes:duration><itunes:image href="https://alvarmaciel.github.io/media/lento_es_normal/tecnologia-de-aca-aprender-compartir-y-construir/featured_hu_776b8613c8a61c17.png"/><enclosure url="https://archive.org/download/lento-es-normal-26-06-03/LENTO_ES_NORMAL-26-06-03.mp3" length="23476787" type="audio/mpeg"/></item><item><title>Ama la Libertad</title><link>https://alvarmaciel.github.io/media/lento_es_normal/ama_la_libertad/</link><guid isPermaLink="true">https://alvarmaciel.github.io/media/lento_es_normal/ama_la_libertad/</guid><pubDate>Fri, 28 Aug 2026 00:00:00 +0000</pubDate><description>Vamos a hablar de la libertad. Pensar algunas derivas sobre la libertad y que implica ser libres - Columna emitida 2026-05-26</description><content:encoded><![CDATA[<p>Vamos a hablar de la libertad. Pensar algunas derivas sobre la libertad y que implica ser libres</p>
 <div class="archive-audio-player">
   <iframe
     src="https://archive.org/embed/lento-es-normal-26-05-26"
