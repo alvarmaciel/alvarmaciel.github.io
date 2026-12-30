@@ -8,7 +8,8 @@ Esta guía documenta cómo publicar un post/episodio con audio alojado en Archiv
 Podés agregar una imagen con `--image`; si lo omitís, sube solo el audio.
 No necesita un borrador: no lee ni modifica archivos de Hugo.
 Usa el cliente oficial `internetarchive`, ejecutado con `uv` y Python 3.11+ en un entorno aislado.
-Necesita `ffprobe` para validar los archivos y `ffmpeg` si la imagen es WebP.
+Necesita `ffprobe` para validar el MP3. Para las imágenes usa `Pillow==13.0.0`,
+que `uv run` instala junto con las dependencias declaradas del script.
 Ambas herramientas se instalan con FFmpeg.
 
 ### 1. Probar sin subir nada
@@ -63,9 +64,18 @@ uv run scripts/upload_episode.py \
 
 **Esto publica el MP3 y, si la indicás, la imagen en Archive.org.** No crea ni modifica
 nada en `content/`. Devuelve el enlace al ítem y enlaces directos a los archivos.
-La imagen se sube como `featured.jpg` o `featured.png`, sin plantilla, textos ni recortes:
-los JPEG/PNG mantienen sus bytes y dimensiones; los WebP se convierten en memoria a un
-PNG estático, conservando dimensiones y transparencia. Los originales quedan intactos.
+La imagen se procesa en memoria y se sube como `featured.jpg` o `featured.png`:
+
+- Máximo **1920 px en el lado mayor**, manteniendo proporción y sin recortes.
+- No se agrandan imágenes pequeñas; se respeta la orientación EXIF.
+- Las imágenes opacas, incluso PNG o WebP, se guardan como **JPEG de calidad 85**.
+- Las que tienen transparencia real se guardan como **PNG**, conservando el canal alfa.
+- Se conserva el perfil de color, pero no los otros metadatos de la imagen.
+- Se exporta una imagen estática: solo el primer fotograma de una animación.
+
+No se agregan plantillas ni textos, no se crean copias locales y los originales quedan intactos.
+El peso depende de la imagen: un WebP transparente puede pesar más al convertirse a PNG.
+Esto no cambia la portada cuadrada que Hugo genera por separado para el RSS.
 Archive.org puede demorar en procesar los archivos y servir los enlaces nuevos.
 No hace commit, push ni cambios de credenciales.
 
@@ -77,6 +87,8 @@ El registro se crea antes de enviar: su existencia sola no confirma que el audio
 - Si la transferencia se corta, reintentá con el mismo audio, imagen y metadatos.
 - Si un archivo remoto ya coincide con el registro, no vuelve a enviarlo.
 - Agregar o cambiar la imagen después de un primer envío cambia el registro: se rechaza en vez de reemplazar archivos automáticamente.
+- Las imágenes optimizadas pueden no coincidir con registros de subidas hechas antes de esta optimización.
+  En ese caso se conserva el rechazo seguro: no se sobrescribe el archivo remoto ni se reescribe el registro anterior.
 - Rechaza archivos remotos distintos o no verificables y cambios respecto del registro local.
 - Rechaza identificadores existentes sin registro local de esa subida, en vez de reemplazarlos.
 - Si el ítem todavía no puede consultarse, esperá antes de reintentar.
@@ -85,7 +97,7 @@ El registro se crea antes de enviar: su existencia sola no confirma que el audio
 Pruebas locales, sin acceder a una cuenta ni subir archivos:
 
 ```bash
-uv run --no-project --with internetarchive==5.13.0 \
+uv run --no-project --with internetarchive==5.13.0 --with Pillow==13.0.0 \
   python -m unittest discover -s scripts -p 'test_*.py' -v
 ```
 
@@ -151,8 +163,9 @@ habituales de Archive.org, Spotify y RSS. El bloque usa URLs absolutas para que 
 imágenes y el enlace al feed también funcionen fuera del sitio, en lectores RSS.
 **No copia la descripción al cuerpo ni redacta un artículo o resumen.**
 
-Las imágenes no reciben plantilla, textos, recortes ni cambios de tamaño. JPEG y PNG se
-copian sin recompresión. WebP se convierte a PNG estático, preservando dimensiones y transparencia.
+El preparador no vuelve a optimizar la imagen que descarga: ya fue procesada por el uploader.
+No agrega plantillas, textos ni recortes. Copia JPEG y PNG sin recompresión ni cambios de tamaño.
+Si usás una imagen WebP local con `--image`, la convierte a PNG estático, preservando dimensiones y transparencia.
 Si preferís otra imagen local, podés usar `--image "$HOME/Pictures/imagen.webp"`.
 Si no hay imagen subida y no indicás una local, deja `featureimage` vacío con un TODO;
 no descarga una miniatura derivada ni inventa una portada.
