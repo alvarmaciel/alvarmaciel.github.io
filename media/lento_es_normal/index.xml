@@ -1,4 +1,122 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"><channel><title>Lento es normal</title><link>https://alvarmaciel.github.io/media/lento_es_normal/</link><description>Lento es normal: una columna sobre tecnología, cultura y vida cotidiana. Miércoles 10 AM por Radio San Javier 89.3Mhz</description><language>es</language><generator>Hugo</generator><lastBuildDate>Wed, 30 Dec 2026 01:03:17 +0000</lastBuildDate><atom:link href="https://alvarmaciel.github.io/media/lento_es_normal/index.xml" rel="self" type="application/rss+xml"/><itunes:type>episodic</itunes:type><itunes:author>Alvar</itunes:author><itunes:summary>Lento es normal: una columna sobre tecnología, cultura y vida cotidiana. Miércoles 10 AM por Radio San Javier 89.3Mhz</itunes:summary><itunes:explicit>no</itunes:explicit><itunes:category text="Technology"/><itunes:owner><itunes:name>Alvar</itunes:name><itunes:email>alvarmaciel@gmail.com</itunes:email></itunes:owner><itunes:image href="https://alvarmaciel.github.io/images/con_compu.png"/><image><url>https://alvarmaciel.github.io/images/con_compu.png</url><title>Lento es normal</title><link>https://alvarmaciel.github.io/media/lento_es_normal/</link></image><item><title>Tecnología de acá: aprender, compartir y construir</title><link>https://alvarmaciel.github.io/media/lento_es_normal/tecnologia-de-aca-aprender-compartir-y-construir/</link><guid isPermaLink="true">https://alvarmaciel.github.io/media/lento_es_normal/tecnologia-de-aca-aprender-compartir-y-construir/</guid><pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate><description>Un recorrido por iniciativas argentinas para aprender y construir tecnología en comunidad.</description><content:encoded><![CDATA[<p class="text-sm text-neutral-500 dark:text-neutral-400">
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"><channel><title>Lento es normal</title><link>https://alvarmaciel.github.io/media/lento_es_normal/</link><description>Lento es normal: una columna sobre tecnología, cultura y vida cotidiana. Miércoles 10 AM por Radio San Javier 89.3Mhz</description><language>es</language><generator>Hugo</generator><lastBuildDate>Wed, 30 Dec 2026 09:04:41 +0000</lastBuildDate><atom:link href="https://alvarmaciel.github.io/media/lento_es_normal/index.xml" rel="self" type="application/rss+xml"/><itunes:type>episodic</itunes:type><itunes:author>Alvar</itunes:author><itunes:summary>Lento es normal: una columna sobre tecnología, cultura y vida cotidiana. Miércoles 10 AM por Radio San Javier 89.3Mhz</itunes:summary><itunes:explicit>no</itunes:explicit><itunes:category text="Technology"/><itunes:owner><itunes:name>Alvar</itunes:name><itunes:email>alvarmaciel@gmail.com</itunes:email></itunes:owner><itunes:image href="https://alvarmaciel.github.io/images/con_compu.png"/><image><url>https://alvarmaciel.github.io/images/con_compu.png</url><title>Lento es normal</title><link>https://alvarmaciel.github.io/media/lento_es_normal/</link></image><item><title>¿Qué pasa con los viejos?</title><link>https://alvarmaciel.github.io/media/lento_es_normal/donde-esta-el-problema/</link><guid isPermaLink="true">https://alvarmaciel.github.io/media/lento_es_normal/donde-esta-el-problema/</guid><pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate><description>La Tecnología como Espejo de Nuestras Decisiones</description><content:encoded><![CDATA[<p class="text-sm text-neutral-500 dark:text-neutral-400">
+  
+    Emitido el <time datetime="2026-06-17">17 de junio de 2026</time> ·
+  
+  Publicado el <time datetime="2026-12-30">30 de diciembre de 2026</time>.
+</p>
+
+<p>A veces pienso que nos entregamos a las distracciones porque hacernos cargo de
+los problemas implica mucho esfuerzo.</p>
+<div class="archive-audio-player">
+  <iframe
+    src="https://archive.org/embed/lento-es-normal-26-06-17"
+    width="100%"
+    height="60"
+    frameborder="0"
+    webkitallowfullscreen="true"
+    mozallowfullscreen="true"
+    allowfullscreen
+    loading="lazy"
+    title="Reproductor de Archive.org"></iframe>
+  <p class="archive-audio-link">
+    <a href="https://archive.org/details/lento-es-normal-26-06-17" target="_blank" rel="noopener noreferrer">
+      Ver en Archive.org
+    </a>
+  </p>
+</div>
+
+<style>
+.archive-audio-player {
+  margin: 1rem 0;
+  padding: 0.6rem;
+  border: 1px solid #3f3f46;
+  border-radius: 10px;
+  background: rgba(24,24,27,0.55);
+}
+.archive-audio-player iframe {
+  display: block;
+  border-radius: 6px;
+}
+.archive-audio-link {
+  margin: 0.35rem 0 0;
+  font-size: 0.8rem;
+}
+</style>
+
+<p>Podcast disponible en:</p>
+<div style="display:flex;gap:1rem;flex-wrap:wrap;justify-content:center;align-items:center;">
+<a href="https://archive.org/details/@amaciel" rel="noopener noreferrer" target="_blank">
+  <img class="nozoom" src="https://alvarmaciel.github.io/images/internet-archive-podcast-badge.svg" alt="Escuchalo en Internet Archive" width="165" height="40">
+</a> |
+<a href="https://open.spotify.com/show/5hJVg8ZiQIfBk8hHxNlpOS" rel="noopener noreferrer" target="_blank">
+  <img class="nozoom" src="https://alvarmaciel.github.io/images/spotify-podcast-badge.svg" alt="Escuchalo en Spotify" width="165" height="40">
+</a> |
+<a href="https://alvarmaciel.github.io/media/lento_es_normal/index.xml" rel="noopener noreferrer" target="_blank">
+  <img class="nozoom" src="https://alvarmaciel.github.io/images/rss-podcast-badge.svg" alt="Conectalo a tu reproductor (RSS)" width="165" height="40">
+</a>
+</div>
+
+<p>El esfuerzo cansa y si el esfuerzo y el cansancio no son acompañados de
+evidentes beneficios, no vale la pena ni intentarlo. Al menos eso es lo que
+parece decirnos el sentido común actual.</p>
+<p>Los nativos digitales saben cómo vivir en este mundo actual porque nacieron con
+pantallas. Los jóvenes están preparados para un mundo digital. Boomers,
+Generación X, Z. Son personas que no entienden el mundo actual. Los viejos no
+están preparados para esta época.</p>
+<p>Pareciera que la tecnología avanzó dejando atrás un tendal de gente que no se
+adaptó.</p>
+<p>Pobres de ellos. Por suerte yo se usar un celular y puedo participar del mundo
+actual.</p>
+<p>¿Dónde está el problema? ¿En el desarrollo de tecnologías y cómo se quedan atrás
+las personas que no se agiornan? ¿En una forma de organizar la sociedad que
+descarta a los sujetos que supieron construirla? ¿En una forma de vivir con los
+demás que en su afán de crecer necesita ignorar, descartar o negar a los que nos
+precedieron?</p>
+<p>Delegar la problemática en los objetos tecnológicos o en la organización de la
+sociedad nos deja en el cómodo lugar de no tener que esforzarnos día a día para
+convivir con los demás. Con nuestros pares o con nuestros padres y abuelos.</p>
+<p>Que todos los trámites se hagan con un celular, y que muchos adultos mayores
+queden excluidos por esta causa habla más de quienes deciden estas políticas,
+que ignoran las dificultades de gran parte de la población. Y de quienes
+aceptamos mansamente esta decisión. Porque a mí no me afecta, porque yo sé usar
+un celular.</p>
+<p>Entonces, el problema es el celular, las aplicaciones o las decisiones que dejan
+tirada a gran parte de la población.</p>
+<p>¿Podría haber algún camino intermedio? ¿Una decisión que permita, por ejemplo,
+hacer trámites con el celular, pero que también exista una vía para los demás?</p>
+<p>No, no hay camino intermedio, no hay porque como dije al principio, es un asunto
+de beneficios. Si se invierte la cantidad de dinero A para cambiar un proceso,
+que haría que pueda dejar de pagar la cantidad de dinero B para hacer lo mismo.
+Parecería obvio que no voy a querer pagar A y B. Y no importan las personas que
+quedan afuera, siempre y cuando sean más las que quedan adentro o al menos
+parezca que todos quieren o deben usar A. Por un lado está el cálculo económico,
+como mecanismo de exclusión. Pero por otro lado, cuestionar esta lógica también
+toma mucho esfuerzo. Y el esfuerzo, ya dijimos, no parece traer beneficios. ¿No?</p>
+<p>El problema siempre son las decisiones que se toman por nosotros y la docilidad
+con que las aceptamos.</p>
+<p>En el campo tecnológico tratamos con condescendencia a los viejos, creemos que
+tienen que aprender a usar lo que creamos porque esto es avance y el avance es
+bueno para todos.</p>
+<p>Pero por ahí estamos equivocados. Equivocados al pensar que no saben,
+equivocados al asumir que no hay nada que puedan enseñarnos y equivocados al
+creer que nunca llegaremos a viejos.</p>
+<p>No sé si prefiero un taller para enseñar a usar la aplicación de un banco, o
+cómo compartir fotos en una red social. O que en los bancos reciban con atención
+a los viejos (y no los dejen haciendo 1 hora de cola en la calle a las 7 de la
+mañana en invierno como pasa en Villa Dolores). Creo que prefiero tener tiempo
+para compartir con mis abuelos antes que mandarle la foto de mi perro.</p>
+<p>Son entonces dos problemas distintos, institucionales y actitudinales; las
+soluciones son de naturaleza distinta. Tengo a mano, hoy, actuar sobre el
+actitudinal. Es lo que todos a escala pequeña podemos hacer. El institucional se
+me escapa. ¿Quiénes deciden? o mejor ¿Quiénes deciden tienen un marco
+regulatorio que evite la exclusión? Me parece que no. Y eso, claro, alguien lo
+debería legislar. El lobby y la corrupción dejan mis ideas en el plano de la
+fantasía.</p>
+<p>Me inclino a pensar que las distracciones y la comodidad evitan que me haga
+cargo del mundo en el que estoy participando. Donde incluso acepto eufemismos
+para no sentir la incomodidad que las palabras y el lenguaje me generan. Elegí
+decir viejos en toda esta columna, y no adultos mayores. Porque &ldquo;adulto mayor&rdquo;
+es justamente eso: una forma cómoda de no decir lo que estoy diciendo.</p>]]></content:encoded><itunes:title>¿Qué pasa con los viejos?</itunes:title><itunes:author>Alvar</itunes:author><itunes:explicit>no</itunes:explicit><itunes:summary>La Tecnología como Espejo de Nuestras Decisiones</itunes:summary><itunes:subtitle>La Tecnología como Espejo de Nuestras Decisiones</itunes:subtitle><itunes:duration>18:01</itunes:duration><itunes:image href="https://alvarmaciel.github.io/media/lento_es_normal/donde-esta-el-problema/featured_hu_f3aa93f8b3ffe997.jpg"/><enclosure url="https://archive.org/download/lento-es-normal-26-06-17/LENTO%20ES%20NORMAL-26-03-17.mp3" length="20598628" type="audio/mpeg"/></item><item><title>Tecnología de acá: aprender, compartir y construir</title><link>https://alvarmaciel.github.io/media/lento_es_normal/tecnologia-de-aca-aprender-compartir-y-construir/</link><guid isPermaLink="true">https://alvarmaciel.github.io/media/lento_es_normal/tecnologia-de-aca-aprender-compartir-y-construir/</guid><pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate><description>Un recorrido por iniciativas argentinas para aprender y construir tecnología en comunidad.</description><content:encoded><![CDATA[<p class="text-sm text-neutral-500 dark:text-neutral-400">
   
     Emitido el <time datetime="2026-06-03">3 de junio de 2026</time> ·
   
