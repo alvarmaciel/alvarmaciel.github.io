@@ -1,7 +1,7 @@
 ---
 title: "Ama la Libertad"
 date: 2026-08-28
-# emission_date pendiente: hay fechas contradictorias; ver docs/archive-audio.md.
+emission_date: "2026-05-26"
 draft: false
 description: "Vamos hablar a de la libertad. Pensar algunas derivas sobre la libertad y que implica ser libres - Columna emitida 2026-05-26"
 rss_description: "Vamos a hablar de la libertad. Pensar algunas derivas sobre la libertad y que implica ser libres - Columna emitida 2026-05-26"
