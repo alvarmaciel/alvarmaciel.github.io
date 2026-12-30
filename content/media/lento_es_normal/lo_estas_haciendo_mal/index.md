@@ -20,15 +20,11 @@ enclosures:
     length: 20598628
 ---
 
-{{< episodedates >}}
-
 Aveces creo que rompí mi algoritmo para luego darme cuenta que funcionan demasiado bien. O peor: que la optimización se ancla en las emociones menos virtuosas.
-
-{{< archiveaudio id="lento-es-normal-26-03-17" >}}
 
 <!--more-->
 
-{{< podcastlinks >}}
+{{< archiveaudio id="lento-es-normal-26-03-17" >}}
 
 Me voy a detener en el primer caso, particularmente en los algoritmos de plataformas musicales. Yo no se, si es que soy yo que "corrompo el algoritmo", o es que spotify entró en un loop.
 
@@ -64,3 +60,7 @@ Es la optimización por competencia con el prójimo. Y me pregunto ¿son estos l
 valores que quiero cultivar? Lo cierto es que muchos de estos videos son realmente buenos, pero porqué nos tratan de idiotas o se promocionan despreciando el esfuerzo de los demás. No lo se, se ve que vende, que hace que los veamos más que a un video que se titúla "como tomar apuntes".
 
 En fin, los algoritmos, su aplicación en nuestra vida diaria denotan decisiones de las empresas: cómo conciben la cultura y a las personas. Y de nosotros: lo que permitimos, lo que toleramos y lo que evitamos modificar.
+
+{{< episodedates >}}
+
+{{< podcastlinks >}}

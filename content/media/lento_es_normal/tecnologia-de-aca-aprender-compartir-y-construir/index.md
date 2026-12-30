@@ -22,16 +22,12 @@ enclosures:
     length: 23476787
 ---
 
-{{< episodedates >}}
-
 Un recorrido por iniciativas argentinas para aprender y construir tecnología en
 comunidad.
 
-{{< archiveaudio id="lento-es-normal-26-06-03" >}}
-
 <!--more-->
 
-{{< podcastlinks >}}
+{{< archiveaudio id="lento-es-normal-26-06-03" >}}
 
 
 Vamos a hablar de la producción tecnológica local en Argentina y cómo las comunidades están adoptando tecnologías avanzadas, desde una perspectiva de soberanía y desde el contexto local.
@@ -47,3 +43,7 @@ La Tendencia: Al hablar de tecnología, se suele pensar en centros externos (EE.
   Repasamos una [entrevista a Yuko en la revista 421](https://www.421.news/es/entrevistas-underground-informatico-yuko-fanzineclub/ "Entrevista a Yuko en 421"), creadora de [Fancineclub.com](https://fanzineclub.com "fancineclub.com"), cuyo trabajo es pasar de hacer fanzines a montar servidores comunitarios  construir un internet autogestionada y fuera del control de los grandes grupos. Para lograr esto, se necesita un esfuerzo fundamentalmente colaborativo: se debe aprender de otros, preguntar y moverse, lo cual choca con la tendencia tecnológica dominante que busca ser intuitiva y autosuficiente.
   
 - Inteligencia Artificial Local: El Caso Camba. Revisamos la tendencia global de la IA generativa y el aumento de costos. [La solución local es la soberanía de los datos](https://www.pagina12.com.ar/2026/05/31/inteligencia-artificial-generada-en-la-argentina/). La cooperativa tecnológica Camba (con presencia en el Valle de Córdoba) enfrentó este desafío armando su propio servidor físico con placas como las Nvidia 3090. Usan modelos locales y abiertos (“open source”) para ofrecer servicios a PYMES, garantizando cero fugas de datos y control total sobre su infraestructura. Su plataforma se llama [Genia](https://genia.coop/) y garantiza que estás “a salvo, sin suscripciones mensuales por usuario ni costo por token.” [Esta plataforma será probada por algunos gobiernos locales](https://ciiar.org/gobiernos-locales-de-ciiar-argentina-probaran-genia-para-compartir-infraestructura-de-ia-soberana/)
+
+{{< episodedates >}}
+
+{{< podcastlinks >}}

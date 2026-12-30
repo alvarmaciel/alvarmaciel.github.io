@@ -20,18 +20,17 @@ enclosures:
     length: 37737650
 ---
 
-{{< episodedates >}}
-
 Consecuencias inesperadas a partir de la filtracion de datos. Y una charla sobre aplicaciones de citas
-
-{{< archiveaudio id="lento-es-normal-miercoles-30-7-25" >}}
 
 <!--more-->
 
-{{< podcastlinks >}}
+{{< archiveaudio id="lento-es-normal-miercoles-30-7-25" >}}
 
 Links Sobre lo que hablamos:
 
 - [Nota sobre la filtración de Tea](https://cybersecurefox.com/es/plataforma-tea-filtracion-masiva-datos-personales-59gb/) 
 - La imagen es de Serial Experiments Lain. Gran Anime.
 
+{{< episodedates >}}
+
+{{< podcastlinks >}}

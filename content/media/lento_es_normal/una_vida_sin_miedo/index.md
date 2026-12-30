@@ -20,15 +20,11 @@ enclosures:
     length: 12421507
 ---
 
-{{< episodedates >}}
-
 ... Los algoritmos, su aplicación en nuestra vida diaria hablan mucho sobre como las empresas conciben la cultura y a los usuarios. Pero también hablan sobre cómo somos nosotros, lo que permitimos, lo que toleramos y lo todo lo que amparado bajo la excusa de la comodidad, evitamos modificar.
-
-{{< archiveaudio id="lento-es-normal-26-04-07" >}}
 
 <!--more-->
 
-{{< podcastlinks >}}
+{{< archiveaudio id="lento-es-normal-26-04-07" >}}
 
 Con esta idea [me fui]({{< relref "/media/lento_es_normal/lo_estas_haciendo_mal" >}}) y con esta idea vuelvo, qué emociones son las que se premian o cuáles son las que se trigerean para tenernos enganchados.
 
@@ -69,3 +65,7 @@ Frank Herbert escribió una letanía contra el miedo en Dune. No la voy a recita
 Hay un mundo vivo fuera de las plataformas y nos está esperando.
 
 - Imagen: Ranking of kings
+
+{{< episodedates >}}
+
+{{< podcastlinks >}}

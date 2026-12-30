@@ -20,15 +20,11 @@ enclosures:
     length: 20134976
 ---
 
-{{< episodedates >}}
-
 Vamos a hablar de la libertad. Pensar algunas derivas sobre la libertad y que implica ser libres
-
-{{< archiveaudio id="lento-es-normal-26-05-26" >}}
 
 <!--more-->
 
-{{< podcastlinks >}}
+{{< archiveaudio id="lento-es-normal-26-05-26" >}}
 
 
 Vamos a hablar de la libertad. Pensar juntos algunas derivas sobre libertad y que implica ser libres.
@@ -114,3 +110,6 @@ En las próximas emisiones vamos a seguir sumando herramientas: Tailscale para a
 {{< cta url="https://archive.org/details/lento-es-normal-26-05-26" label="Escuchar en Archive.org" >}}
 {{< cta url="/media/lento_es_normal/index.xml" label="Suscribite por RSS" style="outline" >}}
 
+{{< episodedates >}}
+
+{{< podcastlinks >}}

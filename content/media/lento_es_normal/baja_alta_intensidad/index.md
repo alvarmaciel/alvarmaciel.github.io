@@ -10,8 +10,6 @@ categories: ["lento es normal"]
 featureimage: featured.jpg
 ---
 
-{{< episodedates >}}
-
 Aclaración: No hay audio hoy. Este es el texto usado para la columna. Por las cosas de la vida, aquello que pronostiqué al final del texto se hizo realidad y el audio se perdió.
 
 
@@ -19,8 +17,6 @@ Aclaración: No hay audio hoy. Este es el texto usado para la columna. Por las c
 Vamos a profundizar en al idea de soberanía cognitiva. Esta columna está fuertemente influenciada por la revista digital [cuatroveintiuno](https://cuatroveintiuno.com) y [Cibercirujas](https://linktr.ee/cybercirujas), amigos que ya son frecuentes de la casa.
 
 <!--more-->
-
-{{< podcastlinks >}}
 
 El título de la nota que inspira la columna parte de un ejercició que creo es importante: imaginar nuevos futuros donde no se vaya todo al demonio. Es difícil, lo sé, más en el contexto actual. De todas maneras, creo fuertemente en la idea de la profecía autocumplida. 
 
@@ -75,5 +71,8 @@ Para cerrar, voy a citar a Juan de nuevo
 ---
 
 
-Pd: perdimos el audio, asi que lo que se charló en la radio, ahi quedó. En ese momento y en estas notas finales a las que por decision no les pasé el corrector, ni lo filtré por chatgpt para que me corrija la gramática. Unas relecturas y a la calle. 
+Pd: perdimos el audio, asi que lo que se charló en la radio, ahi quedó. En ese momento y en estas notas finales a las que por decision no les pasé el corrector, ni lo filtré por chatgpt para que me corrija la gramática. Unas relecturas y a la calle.
 
+{{< episodedates >}}
+
+{{< podcastlinks >}}

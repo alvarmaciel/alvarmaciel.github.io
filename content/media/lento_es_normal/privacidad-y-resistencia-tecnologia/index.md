@@ -20,15 +20,11 @@ enclosures:
     length: 35820238
 ---
 
-{{< episodedates >}}
-
 Continuamos con la reflexión de la semana anterior sobre la vigilancia digital y sus efectos sociales. Charlamos sobre cómo los dispositivos móviles, en especial los teclados de los celulares, recolectan datos personales sin consentimiento explícito.
-
-{{< archiveaudio id="lento-es-normal-miercoles-3-9-25" >}}
 
 <!--more-->
 
-{{< podcastlinks >}}
+{{< archiveaudio id="lento-es-normal-miercoles-3-9-25" >}}
 
 <!-- more -->
 
@@ -68,3 +64,7 @@ Sus aplicaciones pueden usarse gratis o comprarse una sola vez (≈ 6 USD), y so
 Lanzador minimalista para el celular
 - **[Olauncher](https://www.olauncher.app/)**,  
 que elimina íconos, notificaciones y distracciones, dejando solo texto y las apps esenciales.
+
+{{< episodedates >}}
+
+{{< podcastlinks >}}

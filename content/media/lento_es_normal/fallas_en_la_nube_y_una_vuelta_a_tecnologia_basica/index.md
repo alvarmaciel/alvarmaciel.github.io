@@ -20,16 +20,12 @@ enclosures:
     length: 36953206
 ---
 
-{{< episodedates >}}
-
 Retomamos el libro de Jean M. Twenge sobre crianza digital, pero al calor de la caida de AWS.
 Hablamos sobre teléfonos básicos y celulares liberados a partir de la columna de Soldan en 421.news
 
-{{< archiveaudio id="lento-es-normal-miercoles-22-10-25" >}}
-
 <!--more-->
 
-{{< podcastlinks >}}
+{{< archiveaudio id="lento-es-normal-miercoles-22-10-25" >}}
 
 
 ### Enlaces y referencias
@@ -38,3 +34,7 @@ Hablamos sobre teléfonos básicos y celulares liberados a partir de la columna 
 - [Wait until 8th](https://www.waituntil8th.org/)
 
 - imagen: Ed frente a sus cosas
+
+{{< episodedates >}}
+
+{{< podcastlinks >}}

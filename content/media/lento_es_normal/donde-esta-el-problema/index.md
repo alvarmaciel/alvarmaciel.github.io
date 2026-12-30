@@ -22,16 +22,12 @@ enclosures:
     length: 20598628
 ---
 
-{{< episodedates >}}
-
 A veces pienso que nos entregamos a las distracciones porque hacernos cargo de
 los problemas implica mucho esfuerzo. 
 
-{{< archiveaudio id="lento-es-normal-26-06-17" >}}
-
 <!--more-->
 
-{{< podcastlinks >}}
+{{< archiveaudio id="lento-es-normal-26-06-17" >}}
 
 El esfuerzo cansa y si el esfuerzo y el cansancio no son acompañados de
 evidentes beneficios, no vale la pena ni intentarlo. Al menos eso es lo que
@@ -110,3 +106,7 @@ cargo del mundo en el que estoy participando. Donde incluso acepto eufemismos
 para no sentir la incomodidad que las palabras y el lenguaje me generan. Elegí
 decir viejos en toda esta columna, y no adultos mayores. Porque "adulto mayor"
 es justamente eso: una forma cómoda de no decir lo que estoy diciendo.
+
+{{< episodedates >}}
+
+{{< podcastlinks >}}

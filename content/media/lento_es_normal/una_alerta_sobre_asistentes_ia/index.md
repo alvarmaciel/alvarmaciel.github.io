@@ -20,18 +20,14 @@ enclosures:
     length: 20208033
 ---
 
-{{< episodedates >}}
-
 Los primeros meses del año no dieron respiro, nada estuvo tranquilo, todo siguió
 la tendencia al parecer indetenible de la aceleración. Como una reacción en
 cadena que solo se puede observar, avanzamos ciegamente hacia algún tipo de
 adelante un tanto incierto.
 
-{{< archiveaudio id="lento-es-normal-26-03-10-1" >}}
-
 <!--more-->
 
-{{< podcastlinks >}}
+{{< archiveaudio id="lento-es-normal-26-03-10-1" >}}
 
 
 A fines de Enero, en los mundillos tecnológicos la aparición de lo que ahora es
@@ -284,3 +280,7 @@ pasado fue mejor y que el futuro no tiene porque ser una maldición. Confío en
 que mañana puede ser mejor.
 
 Imagen: Howl Cuervo
+
+{{< episodedates >}}
+
+{{< podcastlinks >}}

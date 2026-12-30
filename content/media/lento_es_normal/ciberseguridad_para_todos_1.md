@@ -19,15 +19,11 @@ enclosures:
     length: 57081080
 ---
 
-{{< episodedates >}}
-
 Dejo en este post una lista de gestores de contraseñas, Autenticadores y Llaves biométricas
-
-{{< archiveaudio id="lento-es-normal-miercoles-4-6-25" >}}
 
 <!--more-->
 
-{{< podcastlinks >}}
+{{< archiveaudio id="lento-es-normal-miercoles-4-6-25" >}}
 
 ## Gestores de contraseñas
 
@@ -104,3 +100,6 @@ _No existen llaves hardware biométricas gratuitas; requieren fabricación físi
 
 Podés escucharlo también desde [archive.org](https://archive.org/details/lento-es-normal-miercoles-4-6-25).
 
+{{< episodedates >}}
+
+{{< podcastlinks >}}

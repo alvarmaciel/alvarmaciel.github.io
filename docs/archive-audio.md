@@ -132,14 +132,21 @@ duración, `featureimage`, `archive`, `audio` como lista de URLs y `enclosures` 
 como los episodios anteriores. Las etiquetas específicas las agregás vos.
 Si falta la descripción, deja un TODO editable. No se generan etiquetas temáticas ni texto editorial.
 
-Al principio del cuerpo, `{{< episodedates >}}` muestra «Emitido el … · Publicado el …»
-a partir de esas dos fechas. Si falta una emisión confirmada, muestra solamente la publicación.
-No modifica los metadatos del tema.
-Para usarlo en un borrador existente, separá las dos fechas en el YAML y agregá ese shortcode
-al comienzo del cuerpo; no vuelvas a generar ni sobrescribas el borrador.
+La introducción va antes de `<!--more-->` y es el extracto que muestra Hugo en los listados.
+No se agrega un campo `summary` ni se duplica la descripción en el cuerpo.
+Si un post solo tiene audio, el corte puede quedar al principio, sin inventar una introducción.
 
-El resto del cuerpo contiene solamente placeholders para introducción y desarrollo, el shortcode
-`archiveaudio`, `<!--more-->` y `{{< podcastlinks >}}`, que centraliza los enlaces/badges
+Justo después de `<!--more-->` va el reproductor `archiveaudio`; luego continúa el desarrollo.
+Al final del artículo, después del texto y las referencias, van `{{< episodedates >}}`
+y `{{< podcastlinks >}}`, en ese orden.
+Las fechas muestran «Emitido el … · Publicado el …»; si falta una emisión confirmada,
+solo se muestra la publicación. Las fechas y la suscripción no interrumpen el texto;
+el reproductor queda disponible entre la introducción y el desarrollo, fuera del extracto.
+No se modifican las fechas ni los metadatos del tema.
+Para adaptar un borrador existente, reubicá esos shortcodes; no lo regeneres.
+
+El borrador contiene solamente placeholders para introducción y desarrollo, más esos bloques.
+`{{< podcastlinks >}}` centraliza los enlaces/badges
 habituales de Archive.org, Spotify y RSS. El bloque usa URLs absolutas para que sus
 imágenes y el enlace al feed también funcionen fuera del sitio, en lectores RSS.
 **No copia la descripción al cuerpo ni redacta un artículo o resumen.**

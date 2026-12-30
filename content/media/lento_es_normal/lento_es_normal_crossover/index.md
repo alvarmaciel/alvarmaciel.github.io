@@ -20,14 +20,14 @@ enclosures:
     length: 25010585
 ---
 
-{{< episodedates >}}
-
 Esta ves conversamos con Veronica Gelman en un crossover con su columna A Desaprender.
 
 Charlamos sobre identidades, referentes y plataformas, identidades y modelos optimizados para el consumo.
 
+<!--more-->
+
 {{< archiveaudio id="lento-es-normal-26-4-15" >}}
 
-<!--more-->
+{{< episodedates >}}
 
 {{< podcastlinks >}}

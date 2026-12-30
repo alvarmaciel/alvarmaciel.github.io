@@ -20,8 +20,6 @@ enclosures:
     length: 34694335
 ---
 
-{{< episodedates >}}
-
 En esta columna hablamos sobre los **efectos del uso adictivo de pantallas en la salud mental adolescente**, a partir de un estudio reciente publicado en *JAMA* por equipos de las universidades de Nueva York, Columbia y Berkeley. 
 El hallazgo central: **no es el tiempo frente a la pantalla lo que predice daño psicológico, sino los patrones adictivos de uso** —la imposibilidad de desconectarse, la ansiedad al interrumpir, la interferencia con la vida cotidiana.
 
@@ -29,11 +27,9 @@ La conversación enlaza además con el libro de **Jean M. Twenge**, *10 Rules fo
 La conclusión: **las reglas individuales no bastan sin acción colectiva** —debate entre adultos, regulación del diseño adictivo y aprendizaje de tecnologías alternativas.
  <!--more -->
 
-{{< archiveaudio id="lento-es-normal-miercoles-17-9-25" >}}
-
 <!--more-->
 
-{{< podcastlinks >}}
+{{< archiveaudio id="lento-es-normal-miercoles-17-9-25" >}}
 
 
  
@@ -53,3 +49,7 @@ La conclusión: **las reglas individuales no bastan sin acción colectiva** —d
 - Diseño persuasivo y adicción: [“Do Persuasive Designs Make Smartphones More Addictive?” — arXiv](https://arxiv.org/abs/2106.02604)
 
 Imagen: [Talisman. Psycho Pass](https://static.fandomspot.com/images/12/11168/08-talisman-psycho-pass-anime.jpg)
+
+{{< episodedates >}}
+
+{{< podcastlinks >}}

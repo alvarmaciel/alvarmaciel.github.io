@@ -20,18 +20,18 @@ enclosures:
     length: 54301009
 ---
 
-{{< episodedates >}}
-
 Una charla con enojo, un poco de rant y algunas reflexiones con Nestor y el Chato.
-
-{{< archiveaudio id="lento-es-normal-miercoles-23-7-25" >}}
 
 <!--more-->
 
-{{< podcastlinks >}}
+{{< archiveaudio id="lento-es-normal-miercoles-23-7-25" >}}
 
 Links Sobre lo que hablamos:
 
 - [Fundación Vía Libre](https://www.vialibre.org.ar/)
 - [Observatorio de Derecho Informático Argentino](https://odia.ar/)
 - [Cómo usar MPD](https://mpd.readthedocs.io/en/stable/user.html)
+
+{{< episodedates >}}
+
+{{< podcastlinks >}}

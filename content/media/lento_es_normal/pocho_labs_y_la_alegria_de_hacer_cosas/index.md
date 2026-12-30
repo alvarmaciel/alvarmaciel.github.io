@@ -20,15 +20,11 @@ enclosures:
     length: 28575569
 ---
 
-{{< episodedates >}}
-
 Es importante encontrar cosas buenas en esta coyuntura. Porque parecería ser que el único camino que nos deja la crítica es la de la angustia frente a un futuro oscuro. Y eso nos inmoviliza.
-
-{{< archiveaudio id="lento-es-normal-26-05-06" >}}
 
 <!--more-->
 
-{{< podcastlinks >}}
+{{< archiveaudio id="lento-es-normal-26-05-06" >}}
 
 
 Desde acá, en esta columna, reflexionamos periódicamente sobre tecnologías y lo que nos pasa con eso. Esta reflexión está muchas veces teñida de angustias, preocupaciones y advertencias. Pero pasan cosas lindas, hay algo que me tracciona, que nos tracciona a muchos de nosotros a probar, testear y meternos a producir, o probar tecnologías. Esa pulsión de vida también está ahí. Y como la semana pasada, hoy vengo a comentar algunas de  esas cosas lindas que me emocionan. 
@@ -54,3 +50,7 @@ A partir de ahí tiene una lista de videos sobre otras nerdeadas hermosas que po
 Tiene uno muy bueno sobre meshtastic un dispositivo que usa señales de radio de largo alcance (LORA) para crear redes de comunicación descentralizada y sin internet.
 
 En fin. Hay un mundo libre, bello y positivo allá afuera en las redes, no tenemos que olvidar eso. Solo que como cazadores en la niebla, tenemos que ir hacia ellos evitando las distracciones permanentes de un mundo que quiere que solo seamos consumidores embobados.
+
+{{< episodedates >}}
+
+{{< podcastlinks >}}

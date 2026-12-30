@@ -20,16 +20,12 @@ enclosures:
     length: 16399419
 ---
 
-{{< episodedates >}}
-
 Emacs es un editor de textos, una reliquia de un mundo mágico.
 Vale la pena preguntarnos Qué herramientas elegimos usar en nuestro día a día. Estas son palabras de amor a una herramienta que amo.
 
-{{< archiveaudio id="lento-es-normal-miercoles-29-10-25_202608" >}}
-
 <!--more-->
 
-{{< podcastlinks >}}
+{{< archiveaudio id="lento-es-normal-miercoles-29-10-25_202608" >}}
 
 
 
@@ -110,3 +106,7 @@ Esta es una carta de amor hecha de recortes y sentimientos. Un collage que quier
 
 
 - imagen: Senshi, preparando la comida, tomandose tiempos para descubrise cocinando.
+
+{{< episodedates >}}
+
+{{< podcastlinks >}}

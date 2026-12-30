@@ -20,18 +20,14 @@ enclosures:
     length: 35145691
 ---
 
-{{< episodedates >}}
-
 Esta semana charlamos sobre los trastornos mentales vinculados al uso intensivo de modelos de lenguaje, especialmente los casos de usuarios que desarrollan delirios sostenidos en conversación con chatbots como ChatGPT.
 
 Abordamos un poco el concepto de Brainrot (“cerebro podrido”) y neutralidad de la tecnología:
 ¿sigue siendo neutral la tecnología cuando su diseño refuerza vulnerabilidades psicológicas?
 
-{{< archiveaudio id="lento-es-normal-miercoles-24-9-25" >}}
-
 <!--more-->
 
-{{< podcastlinks >}}
+{{< archiveaudio id="lento-es-normal-miercoles-24-9-25" >}}
 
 
 ### Enlaces y referencias
@@ -54,3 +50,7 @@ Abordamos un poco el concepto de Brainrot (“cerebro podrido”) y neutralidad 
   Guía sobre crianza digital y salud mental infantil.
 
 Imagen: [Crona. Soul Eater](https://www.cbr.com/soul-eater-crona-best-worst-things-trivia/)
+
+{{< episodedates >}}
+
+{{< podcastlinks >}}

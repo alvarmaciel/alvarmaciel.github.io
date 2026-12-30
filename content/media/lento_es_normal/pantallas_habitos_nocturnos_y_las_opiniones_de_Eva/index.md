@@ -20,17 +20,13 @@ enclosures:
     length: 39634672
 ---
 
-{{< episodedates >}}
-
 Retomamos el libro de Jean M. Twenge sobre crianza digital, pero el eje en esta entregaes que pasó Eva, mi hija, por la radio.
 
 El tema inicial —la regla de no dormir con pantallas en la habitación— se nos mezcla con algo mucho mas valioso: escuchar directamente cómo vive un adolescente la relación con el celular, las redes y la inteligencia artificial.
 
-{{< archiveaudio id="lento-es-normal-miercoles-8-10-25" >}}
-
 <!--more-->
 
-{{< podcastlinks >}}
+{{< archiveaudio id="lento-es-normal-miercoles-8-10-25" >}}
 
 ### Enlaces y referencias
 
@@ -40,3 +36,7 @@ El tema inicial —la regla de no dormir con pantallas en la habitación— se n
 - [Blue light has a dark side](https://www.health.harvard.edu/staying-healthy/blue-light-has-a-dark-side) 
 
 Imagen: Greg y Steven
+
+{{< episodedates >}}
+
+{{< podcastlinks >}}

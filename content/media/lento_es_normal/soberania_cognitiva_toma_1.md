@@ -19,10 +19,12 @@ enclosures:
     length: 12521112
 ---
 
-{{< episodedates >}}
+<!--more-->
 
 {{< archiveaudio id="lento-es-normal-miercoles-28-5-25" >}}
 
-{{< podcastlinks >}}
-
 [Para leer mas, este es el artículo de 421 sbre soberanía cognitiva](https://www.cuatroveintiuno.com/soberania-cognitiva-introduccion-autonomia-psiquica/)
+
+{{< episodedates >}}
+
+{{< podcastlinks >}}

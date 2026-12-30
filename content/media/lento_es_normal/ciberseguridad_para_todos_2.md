@@ -19,15 +19,11 @@ enclosures:
     length: 47230523
 ---
 
-{{< episodedates >}}
-
 Dejo en este post una lista de vpn gratuitas, pagas y tailscale.
-
-{{< archiveaudio id="lento-es-normal-miercoles-11-6-25" >}}
 
 <!--more-->
 
-{{< podcastlinks >}}
+{{< archiveaudio id="lento-es-normal-miercoles-11-6-25" >}}
 
 
 ### VPN Gratuitas (con limitaciones)
@@ -48,4 +44,8 @@ Dejo en este post una lista de vpn gratuitas, pagas y tailscale.
 *¿VPN tradicional o Tailscale?** Depende:
 - *Streaming* → NordVPN/ExpressVPN.
 - *Redes privadas/autohospedado* → **Tailscale**.
-- *Pruebas rápidas* → ProtonVPN. 
+- *Pruebas rápidas* → ProtonVPN.
+
+{{< episodedates >}}
+
+{{< podcastlinks >}}
