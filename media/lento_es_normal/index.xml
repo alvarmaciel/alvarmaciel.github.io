@@ -1,8 +1,9 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"><channel><title>Lento es normal</title><link>https://alvarmaciel.github.io/media/lento_es_normal/</link><description>Lento es normal: una columna sobre tecnología, cultura y vida cotidiana. Miércoles 10 AM por Radio San Javier 89.3Mhz</description><language>es</language><generator>Hugo</generator><lastBuildDate>Tue, 29 Dec 2026 23:12:25 +0000</lastBuildDate><atom:link href="https://alvarmaciel.github.io/media/lento_es_normal/index.xml" rel="self" type="application/rss+xml"/><itunes:type>episodic</itunes:type><itunes:author>Alvar</itunes:author><itunes:summary>Lento es normal: una columna sobre tecnología, cultura y vida cotidiana. Miércoles 10 AM por Radio San Javier 89.3Mhz</itunes:summary><itunes:explicit>no</itunes:explicit><itunes:category text="Technology"/><itunes:owner><itunes:name>Alvar</itunes:name><itunes:email>alvarmaciel@gmail.com</itunes:email></itunes:owner><itunes:image href="https://alvarmaciel.github.io/images/con_compu.png"/><image><url>https://alvarmaciel.github.io/images/con_compu.png</url><title>Lento es normal</title><link>https://alvarmaciel.github.io/media/lento_es_normal/</link></image><item><title>Tecnología de acá: aprender, compartir y construir</title><link>https://alvarmaciel.github.io/media/lento_es_normal/tecnologia-de-aca-aprender-compartir-y-construir/</link><guid isPermaLink="true">https://alvarmaciel.github.io/media/lento_es_normal/tecnologia-de-aca-aprender-compartir-y-construir/</guid><pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate><description>Un recorrido por iniciativas argentinas para aprender y construir tecnología en comunidad.</description><content:encoded><![CDATA[<p class="text-sm text-neutral-500 dark:text-neutral-400">
-  Emitido el <time datetime="2026-06-03">3 de junio de 2026</time>
-  · Publicado el <time datetime="2026-12-29">29 de diciembre de 2026</time>.
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"><channel><title>Lento es normal</title><link>https://alvarmaciel.github.io/media/lento_es_normal/</link><description>Lento es normal: una columna sobre tecnología, cultura y vida cotidiana. Miércoles 10 AM por Radio San Javier 89.3Mhz</description><language>es</language><generator>Hugo</generator><lastBuildDate>Wed, 30 Dec 2026 00:21:42 +0000</lastBuildDate><atom:link href="https://alvarmaciel.github.io/media/lento_es_normal/index.xml" rel="self" type="application/rss+xml"/><itunes:type>episodic</itunes:type><itunes:author>Alvar</itunes:author><itunes:summary>Lento es normal: una columna sobre tecnología, cultura y vida cotidiana. Miércoles 10 AM por Radio San Javier 89.3Mhz</itunes:summary><itunes:explicit>no</itunes:explicit><itunes:category text="Technology"/><itunes:owner><itunes:name>Alvar</itunes:name><itunes:email>alvarmaciel@gmail.com</itunes:email></itunes:owner><itunes:image href="https://alvarmaciel.github.io/images/con_compu.png"/><image><url>https://alvarmaciel.github.io/images/con_compu.png</url><title>Lento es normal</title><link>https://alvarmaciel.github.io/media/lento_es_normal/</link></image><item><title>Tecnología de acá: aprender, compartir y construir</title><link>https://alvarmaciel.github.io/media/lento_es_normal/tecnologia-de-aca-aprender-compartir-y-construir/</link><guid isPermaLink="true">https://alvarmaciel.github.io/media/lento_es_normal/tecnologia-de-aca-aprender-compartir-y-construir/</guid><pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate><description>Un recorrido por iniciativas argentinas para aprender y construir tecnología en comunidad.</description><content:encoded><![CDATA[<p class="text-sm text-neutral-500 dark:text-neutral-400">
+  
+    Emitido el <time datetime="2026-06-03">3 de junio de 2026</time> ·
+  
+  Publicado el <time datetime="2026-12-29">29 de diciembre de 2026</time>.
 </p>
-
 
 <p>Un recorrido por iniciativas argentinas para aprender y construir tecnología en
 comunidad.</p>
@@ -45,15 +46,16 @@ comunidad.</p>
 <p>Podcast disponible en:</p>
 <div style="display:flex;gap:1rem;flex-wrap:wrap;justify-content:center;align-items:center;">
 <a href="https://archive.org/details/@amaciel" rel="noopener noreferrer" target="_blank">
-  <img class="nozoom" src="/images/internet-archive-podcast-badge.svg" alt="Escuchalo en Internet Archive" width="165" height="40">
+  <img class="nozoom" src="https://alvarmaciel.github.io/images/internet-archive-podcast-badge.svg" alt="Escuchalo en Internet Archive" width="165" height="40">
 </a> |
 <a href="https://open.spotify.com/show/5hJVg8ZiQIfBk8hHxNlpOS" rel="noopener noreferrer" target="_blank">
-  <img class="nozoom" src="/images/spotify-podcast-badge.svg" alt="Escuchalo en Spotify" width="165" height="40">
+  <img class="nozoom" src="https://alvarmaciel.github.io/images/spotify-podcast-badge.svg" alt="Escuchalo en Spotify" width="165" height="40">
 </a> |
-<a href="/media/lento_es_normal/index.xml" rel="noopener noreferrer" target="_blank">
-  <img class="nozoom" src="/images/rss-podcast-badge.svg" alt="Conectalo a tu reproductor (RSS)" width="165" height="40">
+<a href="https://alvarmaciel.github.io/media/lento_es_normal/index.xml" rel="noopener noreferrer" target="_blank">
+  <img class="nozoom" src="https://alvarmaciel.github.io/images/rss-podcast-badge.svg" alt="Conectalo a tu reproductor (RSS)" width="165" height="40">
 </a>
 </div>
+
 <p>Vamos a hablar de la producción tecnológica local en Argentina y cómo las comunidades están adoptando tecnologías avanzadas, desde una perspectiva de soberanía y desde el contexto local.</p>
 
 <h3 class="relative group">Un repaso por el contexto tecnológico local
@@ -78,7 +80,12 @@ Repasamos una <a href="https://www.421.news/es/entrevistas-underground-informati
 <li>
 <p>Inteligencia Artificial Local: El Caso Camba. Revisamos la tendencia global de la IA generativa y el aumento de costos. <a href="https://www.pagina12.com.ar/2026/05/31/inteligencia-artificial-generada-en-la-argentina/"  target="_blank" rel="noreferrer">La solución local es la soberanía de los datos</a>. La cooperativa tecnológica Camba (con presencia en el Valle de Córdoba) enfrentó este desafío armando su propio servidor físico con placas como las Nvidia 3090. Usan modelos locales y abiertos (“open source”) para ofrecer servicios a PYMES, garantizando cero fugas de datos y control total sobre su infraestructura. Su plataforma se llama <a href="https://genia.coop/"  target="_blank" rel="noreferrer">Genia</a> y garantiza que estás “a salvo, sin suscripciones mensuales por usuario ni costo por token.” <a href="https://ciiar.org/gobiernos-locales-de-ciiar-argentina-probaran-genia-para-compartir-infraestructura-de-ia-soberana/"  target="_blank" rel="noreferrer">Esta plataforma será probada por algunos gobiernos locales</a></p>
 </li>
-</ul>]]></content:encoded><itunes:title>Tecnología de acá: aprender, compartir y construir</itunes:title><itunes:author>Alvar</itunes:author><itunes:explicit>no</itunes:explicit><itunes:summary>Un recorrido por iniciativas argentinas para aprender y construir tecnología en comunidad.</itunes:summary><itunes:subtitle>Un recorrido por iniciativas argentinas para aprender y construir tecnología en comunidad.</itunes:subtitle><itunes:duration>20:29</itunes:duration><itunes:image href="https://alvarmaciel.github.io/media/lento_es_normal/tecnologia-de-aca-aprender-compartir-y-construir/featured_hu_776b8613c8a61c17.png"/><enclosure url="https://archive.org/download/lento-es-normal-26-06-03/LENTO_ES_NORMAL-26-06-03.mp3" length="23476787" type="audio/mpeg"/></item><item><title>Ama la Libertad</title><link>https://alvarmaciel.github.io/media/lento_es_normal/ama_la_libertad/</link><guid isPermaLink="true">https://alvarmaciel.github.io/media/lento_es_normal/ama_la_libertad/</guid><pubDate>Fri, 28 Aug 2026 00:00:00 +0000</pubDate><description>Vamos a hablar de la libertad. Pensar algunas derivas sobre la libertad y que implica ser libres - Columna emitida 2026-05-26</description><content:encoded><![CDATA[<p>Vamos a hablar de la libertad. Pensar algunas derivas sobre la libertad y que implica ser libres</p>
+</ul>]]></content:encoded><itunes:title>Tecnología de acá: aprender, compartir y construir</itunes:title><itunes:author>Alvar</itunes:author><itunes:explicit>no</itunes:explicit><itunes:summary>Un recorrido por iniciativas argentinas para aprender y construir tecnología en comunidad.</itunes:summary><itunes:subtitle>Un recorrido por iniciativas argentinas para aprender y construir tecnología en comunidad.</itunes:subtitle><itunes:duration>20:29</itunes:duration><itunes:image href="https://alvarmaciel.github.io/media/lento_es_normal/tecnologia-de-aca-aprender-compartir-y-construir/featured_hu_776b8613c8a61c17.png"/><enclosure url="https://archive.org/download/lento-es-normal-26-06-03/LENTO_ES_NORMAL-26-06-03.mp3" length="23476787" type="audio/mpeg"/></item><item><title>Ama la Libertad</title><link>https://alvarmaciel.github.io/media/lento_es_normal/ama_la_libertad/</link><guid isPermaLink="true">https://alvarmaciel.github.io/media/lento_es_normal/ama_la_libertad/</guid><pubDate>Fri, 28 Aug 2026 00:00:00 +0000</pubDate><description>Vamos a hablar de la libertad. Pensar algunas derivas sobre la libertad y que implica ser libres - Columna emitida 2026-05-26</description><content:encoded><![CDATA[<p class="text-sm text-neutral-500 dark:text-neutral-400">
+  
+  Publicado el <time datetime="2026-08-28">28 de agosto de 2026</time>.
+</p>
+
+<p>Vamos a hablar de la libertad. Pensar algunas derivas sobre la libertad y que implica ser libres</p>
 <div class="archive-audio-player">
   <iframe
     src="https://archive.org/embed/lento-es-normal-26-05-26"
@@ -117,16 +124,17 @@ Repasamos una <a href="https://www.421.news/es/entrevistas-underground-informati
 
 <p>Podcast disponible en:</p>
 <div style="display:flex;gap:1rem;flex-wrap:wrap;justify-content:center;align-items:center;">
-<a href="https://archive.org/details/@amaciel" rel="noopener" target="_blank">
-  <img class="nozoom" src="/images/internet-archive-podcast-badge.svg" alt="Escuchalo en Internet Archive" width="165" height="40">
-</a> | 
-<a href="https://open.spotify.com/show/5hJVg8ZiQIfBk8hHxNlpOS" rel="noopener" target="_blank">
-  <img class="nozoom" src="/images/spotify-podcast-badge.svg" alt="Escuchalo en Spotify" width="165" height="40">
-</a> | 
-<a href="/media/lento_es_normal/index.xml" rel="noopener" target="_blank">
-  <img class="nozoom" src="/images/rss-podcast-badge.svg" alt="Conectalo a tu reproductor (RSS)" width="165" height="40">
+<a href="https://archive.org/details/@amaciel" rel="noopener noreferrer" target="_blank">
+  <img class="nozoom" src="https://alvarmaciel.github.io/images/internet-archive-podcast-badge.svg" alt="Escuchalo en Internet Archive" width="165" height="40">
+</a> |
+<a href="https://open.spotify.com/show/5hJVg8ZiQIfBk8hHxNlpOS" rel="noopener noreferrer" target="_blank">
+  <img class="nozoom" src="https://alvarmaciel.github.io/images/spotify-podcast-badge.svg" alt="Escuchalo en Spotify" width="165" height="40">
+</a> |
+<a href="https://alvarmaciel.github.io/media/lento_es_normal/index.xml" rel="noopener noreferrer" target="_blank">
+  <img class="nozoom" src="https://alvarmaciel.github.io/images/rss-podcast-badge.svg" alt="Conectalo a tu reproductor (RSS)" width="165" height="40">
 </a>
 </div>
+
 <p>Vamos a hablar de la libertad. Pensar juntos algunas derivas sobre libertad y que implica ser libres.</p>
 <p>Creo que la idea de libertad está muy ligada a la idea de independencia. No depender del cigarrillo en mi vida diaria fue un incentivo mucho más fuerte que cualquier argumento de salud para que lo deje.
 Dejar el cigarrillo me hizo más libre. Logré, al menos por ahora, romper las ataduras de dependencia. Digo por ahora porque esta libertad que conquisté, se que puede ser transitoria. Porqué. Porque demanda esfuerzo. Demandó en su momento un aprendizaje, y hoy un esfuerzo, como si de un mantenimiento se tratara.</p>
@@ -252,7 +260,14 @@ No es barata, pero viene con ZimaOS preinstalado, un sistema operativo con inter
 </span>
 </a>
 
-</p>]]></content:encoded><itunes:title>Ama la Libertad</itunes:title><itunes:author>Alvar</itunes:author><itunes:explicit>no</itunes:explicit><itunes:summary>Vamos a hablar de la libertad. Pensar algunas derivas sobre la libertad y que implica ser libres - Columna emitida 2026-05-26</itunes:summary><itunes:subtitle>Vamos hablar a de la libertad. Pensar algunas derivas sobre la libertad y que implica ser libres - Columna emitida 2026-05-26</itunes:subtitle><itunes:image href="https://alvarmaciel.github.io/media/lento_es_normal/ama_la_libertad/featured_hu_e2bdbe698dca6a22.jpg"/><enclosure url="https://archive.org/download/lento-es-normal-26-05-26/LENTO_ES_NORMAL-26-05-26.mp3" length="0" type="audio/mpeg"/></item><item><title>Pocho labs y la alegría de hacer cosas</title><link>https://alvarmaciel.github.io/media/lento_es_normal/pocho_labs_y_la_alegria_de_hacer_cosas/</link><guid isPermaLink="true">https://alvarmaciel.github.io/media/lento_es_normal/pocho_labs_y_la_alegria_de_hacer_cosas/</guid><pubDate>Wed, 15 Jul 2026 00:00:00 +0000</pubDate><description>Un recorrido por Pocho labs, Porque La alegría no es solo brasilera - Columna emitida 2026-05-06</description><content:encoded><![CDATA[<p>Es importante encontrar cosas buenas en esta coyuntura. Porque parecería ser que el único camino que nos deja la crítica es la de la angustia frente a un futuro oscuro. Y eso nos inmoviliza.</p>
+</p>]]></content:encoded><itunes:title>Ama la Libertad</itunes:title><itunes:author>Alvar</itunes:author><itunes:explicit>no</itunes:explicit><itunes:summary>Vamos a hablar de la libertad. Pensar algunas derivas sobre la libertad y que implica ser libres - Columna emitida 2026-05-26</itunes:summary><itunes:subtitle>Vamos hablar a de la libertad. Pensar algunas derivas sobre la libertad y que implica ser libres - Columna emitida 2026-05-26</itunes:subtitle><itunes:duration>17:26</itunes:duration><itunes:image href="https://alvarmaciel.github.io/media/lento_es_normal/ama_la_libertad/featured_hu_e2bdbe698dca6a22.jpg"/><enclosure url="https://archive.org/download/lento-es-normal-26-05-26/LENTO_ES_NORMAL-26-05-26.mp3" length="20134976" type="audio/mpeg"/></item><item><title>Pocho labs y la alegría de hacer cosas</title><link>https://alvarmaciel.github.io/media/lento_es_normal/pocho_labs_y_la_alegria_de_hacer_cosas/</link><guid isPermaLink="true">https://alvarmaciel.github.io/media/lento_es_normal/pocho_labs_y_la_alegria_de_hacer_cosas/</guid><pubDate>Wed, 15 Jul 2026 00:00:00 +0000</pubDate><description>Un recorrido por Pocho labs, Porque La alegría no es solo brasilera - Columna emitida 2026-05-06</description><content:encoded><![CDATA[<p class="text-sm text-neutral-500 dark:text-neutral-400">
+  
+    Emitido el <time datetime="2026-05-06">6 de mayo de 2026</time> ·
+  
+  Publicado el <time datetime="2026-07-15">15 de julio de 2026</time>.
+</p>
+
+<p>Es importante encontrar cosas buenas en esta coyuntura. Porque parecería ser que el único camino que nos deja la crítica es la de la angustia frente a un futuro oscuro. Y eso nos inmoviliza.</p>
 <div class="archive-audio-player">
   <iframe
     src="https://archive.org/embed/lento-es-normal-26-05-06"
@@ -291,16 +306,17 @@ No es barata, pero viene con ZimaOS preinstalado, un sistema operativo con inter
 
 <p>Podcast disponible en:</p>
 <div style="display:flex;gap:1rem;flex-wrap:wrap;justify-content:center;align-items:center;">
-<a href="https://archive.org/details/@amaciel" rel="noopener" target="_blank">
-  <img class="nozoom" src="/images/internet-archive-podcast-badge.svg" alt="Escuchalo en Internet Archive" width="165" height="40">
-</a> | 
-<a href="https://open.spotify.com/show/5hJVg8ZiQIfBk8hHxNlpOS" rel="noopener" target="_blank">
-  <img class="nozoom" src="/images/spotify-podcast-badge.svg" alt="Escuchalo en Spotify" width="165" height="40">
-</a> | 
-<a href="/media/lento_es_normal/index.xml" rel="noopener" target="_blank">
-  <img class="nozoom" src="/images/rss-podcast-badge.svg" alt="Conectalo a tu reproductor (RSS)" width="165" height="40">
+<a href="https://archive.org/details/@amaciel" rel="noopener noreferrer" target="_blank">
+  <img class="nozoom" src="https://alvarmaciel.github.io/images/internet-archive-podcast-badge.svg" alt="Escuchalo en Internet Archive" width="165" height="40">
+</a> |
+<a href="https://open.spotify.com/show/5hJVg8ZiQIfBk8hHxNlpOS" rel="noopener noreferrer" target="_blank">
+  <img class="nozoom" src="https://alvarmaciel.github.io/images/spotify-podcast-badge.svg" alt="Escuchalo en Spotify" width="165" height="40">
+</a> |
+<a href="https://alvarmaciel.github.io/media/lento_es_normal/index.xml" rel="noopener noreferrer" target="_blank">
+  <img class="nozoom" src="https://alvarmaciel.github.io/images/rss-podcast-badge.svg" alt="Conectalo a tu reproductor (RSS)" width="165" height="40">
 </a>
 </div>
+
 <p>Desde acá, en esta columna, reflexionamos periódicamente sobre tecnologías y lo que nos pasa con eso. Esta reflexión está muchas veces teñida de angustias, preocupaciones y advertencias. Pero pasan cosas lindas, hay algo que me tracciona, que nos tracciona a muchos de nosotros a probar, testear y meternos a producir, o probar tecnologías. Esa pulsión de vida también está ahí. Y como la semana pasada, hoy vengo a comentar algunas de  esas cosas lindas que me emocionan.</p>
 <p>La semana pasada hablamos de videojuegos, de videojuegos argentinos y de <a href="https://421.news"  target="_blank" rel="noreferrer">la revista 421</a>. Hoy vamos a hablar de <a href="https://www.youtube.com/@PochoLabs"  target="_blank" rel="noreferrer">Pocho Labs</a>, un canal de youtube que no está desvinculado de 421, ya que llegué al canal y a Pocho a través de un canal de Discord.</p>
 <p>Si recordamos, un par de emisiones atrás hablamos de Discord, en un contexto menos feliz. Discord es una plataforma en la cual se pueden crear canales de chats. Los pibes lo usan cuando juegan, y yo lo uso para encontrarme con otros gordos compus o gordos comics a compartir novedades e ideas.</p>
@@ -313,7 +329,16 @@ intereses. Y en el, apareció Pocho y su Pocho Labs.</p>
 <p>En el ejemplo que da, programa 2 lamparas enchufadas a este enchufe inteligente para que se prendan cuando el entra a la casa y se apaguen automáticamente a determinada hora. Además, este enchufe monitorea el consumo, cosa que es bueno tener a mano en estos días.</p>
 <p>A partir de ahí tiene una lista de videos sobre otras nerdeadas hermosas que podemos hacer. Como hacer tu casa &ldquo;inteligente&rdquo;, convertir los ventiladores de techo en smart, usar impresora 3d para organizar tus cajones (no hace falta tener impresora, se puede mandar a imprimir),
 Tiene uno muy bueno sobre meshtastic un dispositivo que usa señales de radio de largo alcance (LORA) para crear redes de comunicación descentralizada y sin internet.</p>
-<p>En fin. Hay un mundo libre, bello y positivo allá afuera en las redes, no tenemos que olvidar eso. Solo que como cazadores en la niebla, tenemos que ir hacia ellos evitando las distracciones permanentes de un mundo que quiere que solo seamos consumidores embobados.</p>]]></content:encoded><itunes:title>Pocho labs y la alegría de hacer cosas</itunes:title><itunes:author>Alvar</itunes:author><itunes:explicit>no</itunes:explicit><itunes:summary>Un recorrido por Pocho labs, Porque La alegría no es solo brasilera - Columna emitida 2026-05-06</itunes:summary><itunes:subtitle>Un recorrido por Pocho labs, Porque La alegría no es solo brasilera - Columna emitida 2026-05-06</itunes:subtitle><itunes:image href="https://alvarmaciel.github.io/media/lento_es_normal/pocho_labs_y_la_alegria_de_hacer_cosas/featured_hu_4d3d6eda8d8b5f9f.jpg"/><enclosure url="https://archive.org/download/lento-es-normal-26-05-06/LENTO_ES_NORMAL-26-05-06.mp3" length="0" type="audio/mpeg"/></item><item><title>Lento es Normal Crossover</title><link>https://alvarmaciel.github.io/media/lento_es_normal/lento_es_normal_crossover/</link><guid isPermaLink="true">https://alvarmaciel.github.io/media/lento_es_normal/lento_es_normal_crossover/</guid><pubDate>Tue, 14 Jul 2026 00:00:00 +0000</pubDate><description>Crossover con la Columna de Veronica Gelman A Desaprender - Columna emitida 2026-04-15</description><content:encoded><![CDATA[<div class="archive-audio-player">
+<p>En fin. Hay un mundo libre, bello y positivo allá afuera en las redes, no tenemos que olvidar eso. Solo que como cazadores en la niebla, tenemos que ir hacia ellos evitando las distracciones permanentes de un mundo que quiere que solo seamos consumidores embobados.</p>]]></content:encoded><itunes:title>Pocho labs y la alegría de hacer cosas</itunes:title><itunes:author>Alvar</itunes:author><itunes:explicit>no</itunes:explicit><itunes:summary>Un recorrido por Pocho labs, Porque La alegría no es solo brasilera - Columna emitida 2026-05-06</itunes:summary><itunes:subtitle>Un recorrido por Pocho labs, Porque La alegría no es solo brasilera - Columna emitida 2026-05-06</itunes:subtitle><itunes:duration>24:15</itunes:duration><itunes:image href="https://alvarmaciel.github.io/media/lento_es_normal/pocho_labs_y_la_alegria_de_hacer_cosas/featured_hu_4d3d6eda8d8b5f9f.jpg"/><enclosure url="https://archive.org/download/lento-es-normal-26-05-06/LENTO_ES_NORMAL-26-05-06.mp3" length="28575569" type="audio/mpeg"/></item><item><title>Lento es Normal Crossover</title><link>https://alvarmaciel.github.io/media/lento_es_normal/lento_es_normal_crossover/</link><guid isPermaLink="true">https://alvarmaciel.github.io/media/lento_es_normal/lento_es_normal_crossover/</guid><pubDate>Tue, 14 Jul 2026 00:00:00 +0000</pubDate><description>Crossover con la Columna de Veronica Gelman A Desaprender - Columna emitida 2026-04-15</description><content:encoded><![CDATA[<p class="text-sm text-neutral-500 dark:text-neutral-400">
+  
+    Emitido el <time datetime="2026-04-15">15 de abril de 2026</time> ·
+  
+  Publicado el <time datetime="2026-07-14">14 de julio de 2026</time>.
+</p>
+
+<p>Esta ves conversamos con Veronica Gelman en un crossover con su columna A Desaprender.</p>
+<p>Charlamos sobre identidades, referentes y plataformas, identidades y modelos optimizados para el consumo.</p>
+<div class="archive-audio-player">
   <iframe
     src="https://archive.org/embed/lento-es-normal-26-4-15"
     width="100%"
@@ -349,20 +374,24 @@ Tiene uno muy bueno sobre meshtastic un dispositivo que usa señales de radio de
 }
 </style>
 
-<p>Esta ves conversamos con Veronica Gelman en un crossover con su columna A Desaprender.</p>
-<p>Charlamos sobre identidades, referentes y plataformas, identidades y modelos optimizados para el consumo.</p>
 <p>Podcast disponible en:</p>
 <div style="display:flex;gap:1rem;flex-wrap:wrap;justify-content:center;align-items:center;">
-<a href="https://archive.org/details/@amaciel" rel="noopener" target="_blank">
-  <img class="nozoom" src="/images/internet-archive-podcast-badge.svg" alt="Escuchalo en Internet Archive" width="165" height="40">
-</a> | 
-<a href="https://open.spotify.com/show/5hJVg8ZiQIfBk8hHxNlpOS" rel="noopener" target="_blank">
-  <img class="nozoom" src="/images/spotify-podcast-badge.svg" alt="Escuchalo en Spotify" width="165" height="40">
-</a> | 
-<a href="/media/lento_es_normal/index.xml" rel="noopener" target="_blank">
-  <img class="nozoom" src="/images/rss-podcast-badge.svg" alt="Conectalo a tu reproductor (RSS)" width="165" height="40">
+<a href="https://archive.org/details/@amaciel" rel="noopener noreferrer" target="_blank">
+  <img class="nozoom" src="https://alvarmaciel.github.io/images/internet-archive-podcast-badge.svg" alt="Escuchalo en Internet Archive" width="165" height="40">
+</a> |
+<a href="https://open.spotify.com/show/5hJVg8ZiQIfBk8hHxNlpOS" rel="noopener noreferrer" target="_blank">
+  <img class="nozoom" src="https://alvarmaciel.github.io/images/spotify-podcast-badge.svg" alt="Escuchalo en Spotify" width="165" height="40">
+</a> |
+<a href="https://alvarmaciel.github.io/media/lento_es_normal/index.xml" rel="noopener noreferrer" target="_blank">
+  <img class="nozoom" src="https://alvarmaciel.github.io/images/rss-podcast-badge.svg" alt="Conectalo a tu reproductor (RSS)" width="165" height="40">
 </a>
-</div>]]></content:encoded><itunes:title>Lento es Normal Crossover</itunes:title><itunes:author>Alvar</itunes:author><itunes:explicit>no</itunes:explicit><itunes:summary>Crossover con la Columna de Veronica Gelman A Desaprender - Columna emitida 2026-04-15</itunes:summary><itunes:subtitle>Crossover con la Columna de Veronica Gelman A Desaprender - Columna emitida 2026-04-15</itunes:subtitle><itunes:image href="https://alvarmaciel.github.io/media/lento_es_normal/lento_es_normal_crossover/featured_hu_155dc4df450269a6.png"/><enclosure url="https://archive.org/download/lento-es-normal-26-4-15/LENTO_ES_NORMAL-26-4-15.mp3" length="0" type="audio/mpeg"/></item><item><title>Una vida sin miedo</title><link>https://alvarmaciel.github.io/media/lento_es_normal/una_vida_sin_miedo/</link><guid isPermaLink="true">https://alvarmaciel.github.io/media/lento_es_normal/una_vida_sin_miedo/</guid><pubDate>Wed, 13 May 2026 00:00:00 +0000</pubDate><description>Hay un camino de salida al fomo y las emociones algoritmizadas - Columna emitida 2026-04-07</description><content:encoded><![CDATA[<div class="archive-audio-player">
+</div>]]></content:encoded><itunes:title>Lento es Normal Crossover</itunes:title><itunes:author>Alvar</itunes:author><itunes:explicit>no</itunes:explicit><itunes:summary>Crossover con la Columna de Veronica Gelman A Desaprender - Columna emitida 2026-04-15</itunes:summary><itunes:subtitle>Crossover con la Columna de Veronica Gelman A Desaprender - Columna emitida 2026-04-15</itunes:subtitle><itunes:duration>22:51</itunes:duration><itunes:image href="https://alvarmaciel.github.io/media/lento_es_normal/lento_es_normal_crossover/featured_hu_155dc4df450269a6.png"/><enclosure url="https://archive.org/download/lento-es-normal-26-4-15/LENTO_ES_NORMAL-26-4-15.mp3" length="25010585" type="audio/mpeg"/></item><item><title>Una vida sin miedo</title><link>https://alvarmaciel.github.io/media/lento_es_normal/una_vida_sin_miedo/</link><guid isPermaLink="true">https://alvarmaciel.github.io/media/lento_es_normal/una_vida_sin_miedo/</guid><pubDate>Wed, 13 May 2026 00:00:00 +0000</pubDate><description>Hay un camino de salida al fomo y las emociones algoritmizadas - Columna emitida 2026-04-07</description><content:encoded><![CDATA[<p class="text-sm text-neutral-500 dark:text-neutral-400">
+  
+  Publicado el <time datetime="2026-05-13">13 de mayo de 2026</time>.
+</p>
+
+<p>&hellip; Los algoritmos, su aplicación en nuestra vida diaria hablan mucho sobre como las empresas conciben la cultura y a los usuarios. Pero también hablan sobre cómo somos nosotros, lo que permitimos, lo que toleramos y lo todo lo que amparado bajo la excusa de la comodidad, evitamos modificar.</p>
+<div class="archive-audio-player">
   <iframe
     src="https://archive.org/embed/lento-es-normal-26-04-07"
     width="100%"
@@ -398,19 +427,19 @@ Tiene uno muy bueno sobre meshtastic un dispositivo que usa señales de radio de
 }
 </style>
 
-<p>&hellip; Los algoritmos, su aplicación en nuestra vida diaria hablan mucho sobre como las empresas conciben la cultura y a los usuarios. Pero también hablan sobre cómo somos nosotros, lo que permitimos, lo que toleramos y lo todo lo que amparado bajo la excusa de la comodidad, evitamos modificar.</p>
 <p>Podcast disponible en:</p>
 <div style="display:flex;gap:1rem;flex-wrap:wrap;justify-content:center;align-items:center;">
-<a href="https://archive.org/details/@amaciel" rel="noopener" target="_blank">
-  <img class="nozoom" src="/images/internet-archive-podcast-badge.svg" alt="Escuchalo en Internet Archive" width="165" height="40">
-</a> | 
-<a href="https://open.spotify.com/show/5hJVg8ZiQIfBk8hHxNlpOS" rel="noopener" target="_blank">
-  <img class="nozoom" src="/images/spotify-podcast-badge.svg" alt="Escuchalo en Spotify" width="165" height="40">
-</a> | 
-<a href="/media/lento_es_normal/index.xml" rel="noopener" target="_blank">
-  <img class="nozoom" src="/images/rss-podcast-badge.svg" alt="Conectalo a tu reproductor (RSS)" width="165" height="40">
+<a href="https://archive.org/details/@amaciel" rel="noopener noreferrer" target="_blank">
+  <img class="nozoom" src="https://alvarmaciel.github.io/images/internet-archive-podcast-badge.svg" alt="Escuchalo en Internet Archive" width="165" height="40">
+</a> |
+<a href="https://open.spotify.com/show/5hJVg8ZiQIfBk8hHxNlpOS" rel="noopener noreferrer" target="_blank">
+  <img class="nozoom" src="https://alvarmaciel.github.io/images/spotify-podcast-badge.svg" alt="Escuchalo en Spotify" width="165" height="40">
+</a> |
+<a href="https://alvarmaciel.github.io/media/lento_es_normal/index.xml" rel="noopener noreferrer" target="_blank">
+  <img class="nozoom" src="https://alvarmaciel.github.io/images/rss-podcast-badge.svg" alt="Conectalo a tu reproductor (RSS)" width="165" height="40">
 </a>
 </div>
+
 <p>Con esta idea <a href="/media/lento_es_normal/lo_estas_haciendo_mal/" >me fui</a> y con esta idea vuelvo, qué emociones son las que se premian o cuáles son las que se trigerean para tenernos enganchados.</p>
 <p>Hoy voy a hablar del FOMO, y creo que durante algunas columnas más voy a profundizar en esto.
 Qué es el fomo:</p>
@@ -439,7 +468,15 @@ Qué es el fomo:</p>
 <p>Hay un mundo vivo fuera de las plataformas y nos está esperando.</p>
 <ul>
 <li>Imagen: Ranking of kings</li>
-</ul>]]></content:encoded><itunes:title>Una vida sin miedo</itunes:title><itunes:author>Alvar</itunes:author><itunes:explicit>no</itunes:explicit><itunes:summary>Hay un camino de salida al fomo y las emociones algoritmizadas - Columna emitida 2026-04-07</itunes:summary><itunes:subtitle>Hay un camino de salida al fomo y las emociones algoritmizadas - Columna emitida 2026-04-07</itunes:subtitle><itunes:image href="https://alvarmaciel.github.io/media/lento_es_normal/una_vida_sin_miedo/featured_hu_c783525f302b111d.jpg"/><enclosure url="https://archive.org/download/lento-es-normal-26-04-07/LENTO_ES_NORMAL-26-04-07.mp3" length="0" type="audio/mpeg"/></item><item><title>Lo estás haciendo mal</title><link>https://alvarmaciel.github.io/media/lento_es_normal/lo_estas_haciendo_mal/</link><guid isPermaLink="true">https://alvarmaciel.github.io/media/lento_es_normal/lo_estas_haciendo_mal/</guid><pubDate>Wed, 08 Apr 2026 00:00:00 +0000</pubDate><description>Algoritmos que funcionan demasiado bien y las emociones de las que se alimentan - Columna emitida 2026-03-17</description><content:encoded><![CDATA[<div class="archive-audio-player">
+</ul>]]></content:encoded><itunes:title>Una vida sin miedo</itunes:title><itunes:author>Alvar</itunes:author><itunes:explicit>no</itunes:explicit><itunes:summary>Hay un camino de salida al fomo y las emociones algoritmizadas - Columna emitida 2026-04-07</itunes:summary><itunes:subtitle>Hay un camino de salida al fomo y las emociones algoritmizadas - Columna emitida 2026-04-07</itunes:subtitle><itunes:duration>9:59</itunes:duration><itunes:image href="https://alvarmaciel.github.io/media/lento_es_normal/una_vida_sin_miedo/featured_hu_c783525f302b111d.jpg"/><enclosure url="https://archive.org/download/lento-es-normal-26-04-07/LENTO_ES_NORMAL-26-04-07.mp3" length="12421507" type="audio/mpeg"/></item><item><title>Lo estás haciendo mal</title><link>https://alvarmaciel.github.io/media/lento_es_normal/lo_estas_haciendo_mal/</link><guid isPermaLink="true">https://alvarmaciel.github.io/media/lento_es_normal/lo_estas_haciendo_mal/</guid><pubDate>Wed, 08 Apr 2026 00:00:00 +0000</pubDate><description>Algoritmos que funcionan demasiado bien y las emociones de las que se alimentan - Columna emitida 2026-03-17</description><content:encoded><![CDATA[<p class="text-sm text-neutral-500 dark:text-neutral-400">
+  
+    Emitido el <time datetime="2026-03-17">17 de marzo de 2026</time> ·
+  
+  Publicado el <time datetime="2026-04-08">8 de abril de 2026</time>.
+</p>
+
+<p>Aveces creo que rompí mi algoritmo para luego darme cuenta que funcionan demasiado bien. O peor: que la optimización se ancla en las emociones menos virtuosas.</p>
+<div class="archive-audio-player">
   <iframe
     src="https://archive.org/embed/lento-es-normal-26-03-17"
     width="100%"
@@ -475,19 +512,19 @@ Qué es el fomo:</p>
 }
 </style>
 
-<p>Aveces creo que rompí mi algoritmo para luego darme cuenta que funcionan demasiado bien. O peor: que la optimización se ancla en las emociones menos virtuosas.</p>
 <p>Podcast disponible en:</p>
 <div style="display:flex;gap:1rem;flex-wrap:wrap;justify-content:center;align-items:center;">
-<a href="https://archive.org/details/@amaciel" rel="noopener" target="_blank">
-  <img class="nozoom" src="/images/internet-archive-podcast-badge.svg" alt="Escuchalo en Internet Archive" width="165" height="40">
-</a> | 
-<a href="https://open.spotify.com/show/5hJVg8ZiQIfBk8hHxNlpOS" rel="noopener" target="_blank">
-  <img class="nozoom" src="/images/spotify-podcast-badge.svg" alt="Escuchalo en Spotify" width="165" height="40">
-</a> | 
-<a href="/media/lento_es_normal/index.xml" rel="noopener" target="_blank">
-  <img class="nozoom" src="/images/rss-podcast-badge.svg" alt="Conectalo a tu reproductor (RSS)" width="165" height="40">
+<a href="https://archive.org/details/@amaciel" rel="noopener noreferrer" target="_blank">
+  <img class="nozoom" src="https://alvarmaciel.github.io/images/internet-archive-podcast-badge.svg" alt="Escuchalo en Internet Archive" width="165" height="40">
+</a> |
+<a href="https://open.spotify.com/show/5hJVg8ZiQIfBk8hHxNlpOS" rel="noopener noreferrer" target="_blank">
+  <img class="nozoom" src="https://alvarmaciel.github.io/images/spotify-podcast-badge.svg" alt="Escuchalo en Spotify" width="165" height="40">
+</a> |
+<a href="https://alvarmaciel.github.io/media/lento_es_normal/index.xml" rel="noopener noreferrer" target="_blank">
+  <img class="nozoom" src="https://alvarmaciel.github.io/images/rss-podcast-badge.svg" alt="Conectalo a tu reproductor (RSS)" width="165" height="40">
 </a>
 </div>
+
 <p>Me voy a detener en el primer caso, particularmente en los algoritmos de plataformas musicales. Yo no se, si es que soy yo que &ldquo;corrompo el algoritmo&rdquo;, o es que spotify entró en un loop.</p>
 <p>Pareciera que mientras más tiempo lo uso, más se ancla a patrones estáticos. Los temas que propone en los mix, la selección de canciones que deriva al crear una &ldquo;radio&rdquo; sobre un artista o una canción, son siempre un set conocido de un grupo de artistas o canciones.</p>
 <p>Lo mismo pasa con Netflix o cualquier plataforma de streaming. La sección de peliculas de acción, repite en su mayoría, a la sección de peliculas de Drama. Las categorías de las series podrían resumirse en una sola: Acá lo que creo que te va a gustar. Ya no hay diferencias entre géneros. Es todo un pastiche de repetidas opciones.</p>
@@ -511,7 +548,18 @@ Qué es el fomo:</p>
 <p>Y lo cierto es que esto me irrita. Me hace sentir que soy un idiota por no hacer las cosas de ésta u otra manera, además triggerea una emoción oscura que se ancla en poder hacer o pensar las cosas mejor que los demas, en lugar de hacerlas con los demás.</p>
 <p>Es la optimización por competencia con el prójimo. Y me pregunto ¿son estos los
 valores que quiero cultivar? Lo cierto es que muchos de estos videos son realmente buenos, pero porqué nos tratan de idiotas o se promocionan despreciando el esfuerzo de los demás. No lo se, se ve que vende, que hace que los veamos más que a un video que se titúla &ldquo;como tomar apuntes&rdquo;.</p>
-<p>En fin, los algoritmos, su aplicación en nuestra vida diaria denotan decisiones de las empresas: cómo conciben la cultura y a las personas. Y de nosotros: lo que permitimos, lo que toleramos y lo que evitamos modificar.</p>]]></content:encoded><itunes:title>Lo estás haciendo mal</itunes:title><itunes:author>Alvar</itunes:author><itunes:explicit>no</itunes:explicit><itunes:summary>Algoritmos que funcionan demasiado bien y las emociones de las que se alimentan - Columna emitida 2026-03-17</itunes:summary><itunes:subtitle>Algoritmos que funcionan demasiado bien y las emociones de las que se alimentan - Columna emitida 2026-03-17</itunes:subtitle><itunes:image href="https://alvarmaciel.github.io/media/lento_es_normal/lo_estas_haciendo_mal/featured_hu_975178a15f86b883.png"/><enclosure url="https://archive.org/download/lento-es-normal-26-03-17/LENTO%20ES%20NORMAL-26-03-17.mp3" length="0" type="audio/mpeg"/></item><item><title>Una alerta sobre asistentes IA</title><link>https://alvarmaciel.github.io/media/lento_es_normal/una_alerta_sobre_asistentes_ia/</link><guid isPermaLink="true">https://alvarmaciel.github.io/media/lento_es_normal/una_alerta_sobre_asistentes_ia/</guid><pubDate>Wed, 18 Mar 2026 00:00:00 +0000</pubDate><description>Como una reacción en cadena que solo se puede observar avanzamos ciegamente hacia algún tipo de adelante un tanto incierto. Columna emitida 2026-03-10</description><content:encoded><![CDATA[<div class="archive-audio-player">
+<p>En fin, los algoritmos, su aplicación en nuestra vida diaria denotan decisiones de las empresas: cómo conciben la cultura y a las personas. Y de nosotros: lo que permitimos, lo que toleramos y lo que evitamos modificar.</p>]]></content:encoded><itunes:title>Lo estás haciendo mal</itunes:title><itunes:author>Alvar</itunes:author><itunes:explicit>no</itunes:explicit><itunes:summary>Algoritmos que funcionan demasiado bien y las emociones de las que se alimentan - Columna emitida 2026-03-17</itunes:summary><itunes:subtitle>Algoritmos que funcionan demasiado bien y las emociones de las que se alimentan - Columna emitida 2026-03-17</itunes:subtitle><itunes:duration>18:01</itunes:duration><itunes:image href="https://alvarmaciel.github.io/media/lento_es_normal/lo_estas_haciendo_mal/featured_hu_975178a15f86b883.png"/><enclosure url="https://archive.org/download/lento-es-normal-26-03-17/LENTO%20ES%20NORMAL-26-03-17.mp3" length="20598628" type="audio/mpeg"/></item><item><title>Una alerta sobre asistentes IA</title><link>https://alvarmaciel.github.io/media/lento_es_normal/una_alerta_sobre_asistentes_ia/</link><guid isPermaLink="true">https://alvarmaciel.github.io/media/lento_es_normal/una_alerta_sobre_asistentes_ia/</guid><pubDate>Wed, 18 Mar 2026 00:00:00 +0000</pubDate><description>Como una reacción en cadena que solo se puede observar avanzamos ciegamente hacia algún tipo de adelante un tanto incierto. Columna emitida 2026-03-10</description><content:encoded><![CDATA[<p class="text-sm text-neutral-500 dark:text-neutral-400">
+  
+    Emitido el <time datetime="2026-03-10">10 de marzo de 2026</time> ·
+  
+  Publicado el <time datetime="2026-03-18">18 de marzo de 2026</time>.
+</p>
+
+<p>Los primeros meses del año no dieron respiro, nada estuvo tranquilo, todo siguió
+la tendencia al parecer indetenible de la aceleración. Como una reacción en
+cadena que solo se puede observar, avanzamos ciegamente hacia algún tipo de
+adelante un tanto incierto.</p>
+<div class="archive-audio-player">
   <iframe
     src="https://archive.org/embed/lento-es-normal-26-03-10-1"
     width="100%"
@@ -547,22 +595,19 @@ valores que quiero cultivar? Lo cierto es que muchos de estos videos son realmen
 }
 </style>
 
-<p>Los primeros meses del año no dieron respiro, nada estuvo tranquilo, todo siguió
-la tendencia al parecer indetenible de la aceleración. Como una reacción en
-cadena que solo se puede observar, avanzamos ciegamente hacia algún tipo de
-adelante un tanto incierto.</p>
 <p>Podcast disponible en:</p>
 <div style="display:flex;gap:1rem;flex-wrap:wrap;justify-content:center;align-items:center;">
-<a href="https://archive.org/details/@amaciel" rel="noopener" target="_blank">
-  <img class="nozoom" src="/images/internet-archive-podcast-badge.svg" alt="Escuchalo en Internet Archive" width="165" height="40">
-</a> | 
-<a href="https://open.spotify.com/show/5hJVg8ZiQIfBk8hHxNlpOS" rel="noopener" target="_blank">
-  <img class="nozoom" src="/images/spotify-podcast-badge.svg" alt="Escuchalo en Spotify" width="165" height="40">
-</a> | 
-<a href="/media/lento_es_normal/index.xml" rel="noopener" target="_blank">
-  <img class="nozoom" src="/images/rss-podcast-badge.svg" alt="Conectalo a tu reproductor (RSS)" width="165" height="40">
+<a href="https://archive.org/details/@amaciel" rel="noopener noreferrer" target="_blank">
+  <img class="nozoom" src="https://alvarmaciel.github.io/images/internet-archive-podcast-badge.svg" alt="Escuchalo en Internet Archive" width="165" height="40">
+</a> |
+<a href="https://open.spotify.com/show/5hJVg8ZiQIfBk8hHxNlpOS" rel="noopener noreferrer" target="_blank">
+  <img class="nozoom" src="https://alvarmaciel.github.io/images/spotify-podcast-badge.svg" alt="Escuchalo en Spotify" width="165" height="40">
+</a> |
+<a href="https://alvarmaciel.github.io/media/lento_es_normal/index.xml" rel="noopener noreferrer" target="_blank">
+  <img class="nozoom" src="https://alvarmaciel.github.io/images/rss-podcast-badge.svg" alt="Conectalo a tu reproductor (RSS)" width="165" height="40">
 </a>
 </div>
+
 <p>A fines de Enero, en los mundillos tecnológicos la aparición de lo que ahora es
 openClaw fue ruidosa y compleja. Voy a tratar de hacer un recorrido de esto de
 lo que estoy hablando, plasmar algunas impresiones pero sobre todo, dejar muchas
@@ -808,7 +853,14 @@ Es tiempo de hablar de estas cosas, de encarar las preocupaciones de charlars
 con nuestros amigos y vecinos. Por mi parte, yo creo que No todo tiempo por
 pasado fue mejor y que el futuro no tiene porque ser una maldición. Confío en
 que mañana puede ser mejor.</p>
-<p>Imagen: Howl Cuervo</p>]]></content:encoded><itunes:title>Una alerta sobre asistentes IA</itunes:title><itunes:author>Alvar</itunes:author><itunes:explicit>no</itunes:explicit><itunes:summary>Como una reacción en cadena que solo se puede observar avanzamos ciegamente hacia algún tipo de adelante un tanto incierto. Columna emitida 2026-03-10</itunes:summary><itunes:subtitle>Como una reacción en cadena que solo se puede observar, avanzamos ciegamente hacia algún tipo de adelante un tanto incierto. Columna emitida 2026-03-10</itunes:subtitle><itunes:image href="https://alvarmaciel.github.io/media/lento_es_normal/una_alerta_sobre_asistentes_ia/featured_hu_8ef722b9b96a7656.png"/><enclosure url="https://archive.org/download/lento-es-normal-26-03-10-1/LENTO_ES_NORMAL-26-03-10_1.mp3" length="0" type="audio/mpeg"/></item><item><title>Low Tech High Life: Emacs magia y liberación</title><link>https://alvarmaciel.github.io/media/lento_es_normal/low_tech_high_life_emacs_magia_y_liberacion/</link><guid isPermaLink="true">https://alvarmaciel.github.io/media/lento_es_normal/low_tech_high_life_emacs_magia_y_liberacion/</guid><pubDate>Fri, 13 Mar 2026 00:00:00 +0000</pubDate><description>Emacs es un editor de textos, una reliquia de un mundo mágico estas son palabras de amor a una herramienta que amo. Columna emitida 2025-11-29</description><content:encoded><![CDATA[<div class="archive-audio-player">
+<p>Imagen: Howl Cuervo</p>]]></content:encoded><itunes:title>Una alerta sobre asistentes IA</itunes:title><itunes:author>Alvar</itunes:author><itunes:explicit>no</itunes:explicit><itunes:summary>Como una reacción en cadena que solo se puede observar avanzamos ciegamente hacia algún tipo de adelante un tanto incierto. Columna emitida 2026-03-10</itunes:summary><itunes:subtitle>Como una reacción en cadena que solo se puede observar, avanzamos ciegamente hacia algún tipo de adelante un tanto incierto. Columna emitida 2026-03-10</itunes:subtitle><itunes:duration>18:47</itunes:duration><itunes:image href="https://alvarmaciel.github.io/media/lento_es_normal/una_alerta_sobre_asistentes_ia/featured_hu_8ef722b9b96a7656.png"/><enclosure url="https://archive.org/download/lento-es-normal-26-03-10-1/LENTO_ES_NORMAL-26-03-10_1.mp3" length="20208033" type="audio/mpeg"/></item><item><title>Low Tech High Life: Emacs magia y liberación</title><link>https://alvarmaciel.github.io/media/lento_es_normal/low_tech_high_life_emacs_magia_y_liberacion/</link><guid isPermaLink="true">https://alvarmaciel.github.io/media/lento_es_normal/low_tech_high_life_emacs_magia_y_liberacion/</guid><pubDate>Fri, 13 Mar 2026 00:00:00 +0000</pubDate><description>Emacs es un editor de textos, una reliquia de un mundo mágico estas son palabras de amor a una herramienta que amo. Columna emitida 2025-11-29</description><content:encoded><![CDATA[<p class="text-sm text-neutral-500 dark:text-neutral-400">
+  
+  Publicado el <time datetime="2026-03-13">13 de marzo de 2026</time>.
+</p>
+
+<p>Emacs es un editor de textos, una reliquia de un mundo mágico.
+Vale la pena preguntarnos Qué herramientas elegimos usar en nuestro día a día. Estas son palabras de amor a una herramienta que amo.</p>
+<div class="archive-audio-player">
   <iframe
     src="https://archive.org/embed/lento-es-normal-miercoles-29-10-25_202608"
     width="100%"
@@ -844,20 +896,19 @@ que mañana puede ser mejor.</p>
 }
 </style>
 
-<p>Emacs es un editor de textos, una reliquia de un mundo mágico.
-Vale la pena preguntarnos Qué herramientas elegimos usar en nuestro día a día. Estas son palabras de amor a una herramienta que amo.</p>
 <p>Podcast disponible en:</p>
 <div style="display:flex;gap:1rem;flex-wrap:wrap;justify-content:center;align-items:center;">
-<a href="https://archive.org/details/@amaciel" rel="noopener" target="_blank">
-  <img class="nozoom" src="/images/internet-archive-podcast-badge.svg" alt="Escuchalo en Internet Archive" width="165" height="40">
-</a> | 
-<a href="https://open.spotify.com/show/5hJVg8ZiQIfBk8hHxNlpOS" rel="noopener" target="_blank">
-  <img class="nozoom" src="/images/spotify-podcast-badge.svg" alt="Escuchalo en Spotify" width="165" height="40">
-</a> | 
-<a href="/media/lento_es_normal/index.xml" rel="noopener" target="_blank">
-  <img class="nozoom" src="/images/rss-podcast-badge.svg" alt="Conectalo a tu reproductor (RSS)" width="165" height="40">
+<a href="https://archive.org/details/@amaciel" rel="noopener noreferrer" target="_blank">
+  <img class="nozoom" src="https://alvarmaciel.github.io/images/internet-archive-podcast-badge.svg" alt="Escuchalo en Internet Archive" width="165" height="40">
+</a> |
+<a href="https://open.spotify.com/show/5hJVg8ZiQIfBk8hHxNlpOS" rel="noopener noreferrer" target="_blank">
+  <img class="nozoom" src="https://alvarmaciel.github.io/images/spotify-podcast-badge.svg" alt="Escuchalo en Spotify" width="165" height="40">
+</a> |
+<a href="https://alvarmaciel.github.io/media/lento_es_normal/index.xml" rel="noopener noreferrer" target="_blank">
+  <img class="nozoom" src="https://alvarmaciel.github.io/images/rss-podcast-badge.svg" alt="Conectalo a tu reproductor (RSS)" width="165" height="40">
 </a>
 </div>
+
 <p>Me gusta conectar textos. Tender puentes entre personas e ideas. Me gusta <a href="https://www.421.news/"  target="_blank" rel="noreferrer">421</a> porque se mete entre otras lecturas y pone en juego pasiones, ideas y temores que me convocan. Y además, nos permite interactuar, y al menos responder,  o iniciar un diálogo que puede florecer o no. Pero que esta dado. Abierto.
 El artículo <a href="https://www.421.news/low-tech-high-life-cottagecore-cyberpunk/"  target="_blank" rel="noreferrer">Low Tech Hig Life</a> da mucha tela para cortar. Una de ellas: Qué herramientas elegimos usar en nuestro día a día.</p>
 <p>En mi caso, necesito una para editar y leer textos. Ya sea para programar algo o para volcar mis ideas cuando no tengo un papel a mono. Y nada más low tech para esto que el texto plano. Nada más high life que Emacs.</p>
@@ -949,7 +1000,16 @@ Queriendo que funcione apenas lo saco de la caja.</p>
 </blockquote><blockquote><p>Cada vez que me siento en mi computadora y abro Emacs entro en el futuro desvanecido de un pasado desvanecido en lugar de al futuro, y se me otorga acceso a un poder inigualable, y me rompe el puto corazón.</p>
 </blockquote><ul>
 <li>imagen: Senshi, preparando la comida, tomandose tiempos para descubrise cocinando.</li>
-</ul>]]></content:encoded><itunes:title>Low Tech High Life: Emacs magia y liberación</itunes:title><itunes:author>Alvar</itunes:author><itunes:explicit>no</itunes:explicit><itunes:summary>Emacs es un editor de textos, una reliquia de un mundo mágico estas son palabras de amor a una herramienta que amo. Columna emitida 2025-11-29</itunes:summary><itunes:subtitle>Emacs es un editor de textos, una reliquia de un mundo mágico estas son palabras de amor a una herramienta que amo. Columna emitida 2025-11-29</itunes:subtitle><itunes:image href="https://alvarmaciel.github.io/media/lento_es_normal/low_tech_high_life_emacs_magia_y_liberacion/featured_hu_a8afd2617cd8429a.png"/><enclosure url="https://archive.org/download/lento-es-normal-miercoles-29-10-25_202608/LENTO_ES_NORMAL-MIERCOLES-29-10-25.mp3" length="0" type="audio/mpeg"/></item><item><title>Fallas en la nube y una vuelta a tecnologías básicas</title><link>https://alvarmaciel.github.io/media/lento_es_normal/fallas_en_la_nube_y_una_vuelta_a_tecnologia_basica/</link><guid isPermaLink="true">https://alvarmaciel.github.io/media/lento_es_normal/fallas_en_la_nube_y_una_vuelta_a_tecnologia_basica/</guid><pubDate>Fri, 21 Nov 2025 00:00:00 +0000</pubDate><description>Se cayó AWS y charlamos sobre teléfonos básicos para los pibes. Columna emitida el 2025-10-22</description><content:encoded><![CDATA[<div class="archive-audio-player">
+</ul>]]></content:encoded><itunes:title>Low Tech High Life: Emacs magia y liberación</itunes:title><itunes:author>Alvar</itunes:author><itunes:explicit>no</itunes:explicit><itunes:summary>Emacs es un editor de textos, una reliquia de un mundo mágico estas son palabras de amor a una herramienta que amo. Columna emitida 2025-11-29</itunes:summary><itunes:subtitle>Emacs es un editor de textos, una reliquia de un mundo mágico estas son palabras de amor a una herramienta que amo. Columna emitida 2025-11-29</itunes:subtitle><itunes:duration>13:36</itunes:duration><itunes:image href="https://alvarmaciel.github.io/media/lento_es_normal/low_tech_high_life_emacs_magia_y_liberacion/featured_hu_a8afd2617cd8429a.png"/><enclosure url="https://archive.org/download/lento-es-normal-miercoles-29-10-25_202608/LENTO_ES_NORMAL-MIERCOLES-29-10-25.mp3" length="16399419" type="audio/mpeg"/></item><item><title>Fallas en la nube y una vuelta a tecnologías básicas</title><link>https://alvarmaciel.github.io/media/lento_es_normal/fallas_en_la_nube_y_una_vuelta_a_tecnologia_basica/</link><guid isPermaLink="true">https://alvarmaciel.github.io/media/lento_es_normal/fallas_en_la_nube_y_una_vuelta_a_tecnologia_basica/</guid><pubDate>Fri, 21 Nov 2025 00:00:00 +0000</pubDate><description>Se cayó AWS y charlamos sobre teléfonos básicos para los pibes. Columna emitida el 2025-10-22</description><content:encoded><![CDATA[<p class="text-sm text-neutral-500 dark:text-neutral-400">
+  
+    Emitido el <time datetime="2025-10-22">22 de octubre de 2025</time> ·
+  
+  Publicado el <time datetime="2025-11-21">21 de noviembre de 2025</time>.
+</p>
+
+<p>Retomamos el libro de Jean M. Twenge sobre crianza digital, pero al calor de la caida de AWS.
+Hablamos sobre teléfonos básicos y celulares liberados a partir de la columna de Soldan en 421.news</p>
+<div class="archive-audio-player">
   <iframe
     src="https://archive.org/embed/lento-es-normal-miercoles-22-10-25"
     width="100%"
@@ -985,20 +1045,19 @@ Queriendo que funcione apenas lo saco de la caja.</p>
 }
 </style>
 
-<p>Retomamos el libro de Jean M. Twenge sobre crianza digital, pero al calor de la caida de AWS.
-Hablamos sobre teléfonos básicos y celulares liberados a partir de la columna de Soldan en 421.news</p>
 <p>Podcast disponible en:</p>
 <div style="display:flex;gap:1rem;flex-wrap:wrap;justify-content:center;align-items:center;">
-<a href="https://archive.org/details/@amaciel" rel="noopener" target="_blank">
-  <img class="nozoom" src="/images/internet-archive-podcast-badge.svg" alt="Escuchalo en Internet Archive" width="165" height="40">
-</a> | 
-<a href="https://open.spotify.com/show/5hJVg8ZiQIfBk8hHxNlpOS" rel="noopener" target="_blank">
-  <img class="nozoom" src="/images/spotify-podcast-badge.svg" alt="Escuchalo en Spotify" width="165" height="40">
-</a> | 
-<a href="/media/lento_es_normal/index.xml" rel="noopener" target="_blank">
-  <img class="nozoom" src="/images/rss-podcast-badge.svg" alt="Conectalo a tu reproductor (RSS)" width="165" height="40">
+<a href="https://archive.org/details/@amaciel" rel="noopener noreferrer" target="_blank">
+  <img class="nozoom" src="https://alvarmaciel.github.io/images/internet-archive-podcast-badge.svg" alt="Escuchalo en Internet Archive" width="165" height="40">
+</a> |
+<a href="https://open.spotify.com/show/5hJVg8ZiQIfBk8hHxNlpOS" rel="noopener noreferrer" target="_blank">
+  <img class="nozoom" src="https://alvarmaciel.github.io/images/spotify-podcast-badge.svg" alt="Escuchalo en Spotify" width="165" height="40">
+</a> |
+<a href="https://alvarmaciel.github.io/media/lento_es_normal/index.xml" rel="noopener noreferrer" target="_blank">
+  <img class="nozoom" src="https://alvarmaciel.github.io/images/rss-podcast-badge.svg" alt="Conectalo a tu reproductor (RSS)" width="165" height="40">
 </a>
 </div>
+
 
 <h3 class="relative group">Enlaces y referencias
     <div id="enlaces-y-referencias" class="anchor"></div>
@@ -1022,7 +1081,16 @@ Hablamos sobre teléfonos básicos y celulares liberados a partir de la columna 
 <li>
 <p>imagen: Ed frente a sus cosas</p>
 </li>
-</ul>]]></content:encoded><itunes:title>Fallas en la nube y una vuelta a tecnologías básicas</itunes:title><itunes:author>Alvar</itunes:author><itunes:explicit>no</itunes:explicit><itunes:summary>Se cayó AWS y charlamos sobre teléfonos básicos para los pibes. Columna emitida el 2025-10-22</itunes:summary><itunes:subtitle>Se cayó AWS y charlamos sobre teléfonos básicos para los pibes. Columna emitida el 2025-10-22</itunes:subtitle><itunes:image href="https://alvarmaciel.github.io/media/lento_es_normal/fallas_en_la_nube_y_una_vuelta_a_tecnologia_basica/featured_hu_c8ebf9a6d575eea8.jpg"/><enclosure url="https://archive.org/download/lento-es-normal-miercoles-22-10-25/LENTO_ES_NORMAL-MIERCOLES-22-10-25.mp3" length="0" type="audio/mpeg"/></item><item><title>Pantallas, hábitos nocturnos y las opinones de Eva</title><link>https://alvarmaciel.github.io/media/lento_es_normal/pantallas_habitos_nocturnos_y_las_opiniones_de_eva/</link><guid isPermaLink="true">https://alvarmaciel.github.io/media/lento_es_normal/pantallas_habitos_nocturnos_y_las_opiniones_de_eva/</guid><pubDate>Wed, 08 Oct 2025 00:00:00 +0000</pubDate><description>Pantallas, hábitos nocturnos y las opiniones de Eva</description><content:encoded><![CDATA[<div class="archive-audio-player">
+</ul>]]></content:encoded><itunes:title>Fallas en la nube y una vuelta a tecnologías básicas</itunes:title><itunes:author>Alvar</itunes:author><itunes:explicit>no</itunes:explicit><itunes:summary>Se cayó AWS y charlamos sobre teléfonos básicos para los pibes. Columna emitida el 2025-10-22</itunes:summary><itunes:subtitle>Se cayó AWS y charlamos sobre teléfonos básicos para los pibes. Columna emitida el 2025-10-22</itunes:subtitle><itunes:duration>31:03</itunes:duration><itunes:image href="https://alvarmaciel.github.io/media/lento_es_normal/fallas_en_la_nube_y_una_vuelta_a_tecnologia_basica/featured_hu_c8ebf9a6d575eea8.jpg"/><enclosure url="https://archive.org/download/lento-es-normal-miercoles-22-10-25/LENTO_ES_NORMAL-MIERCOLES-22-10-25.mp3" length="36953206" type="audio/mpeg"/></item><item><title>Pantallas, hábitos nocturnos y las opinones de Eva</title><link>https://alvarmaciel.github.io/media/lento_es_normal/pantallas_habitos_nocturnos_y_las_opiniones_de_eva/</link><guid isPermaLink="true">https://alvarmaciel.github.io/media/lento_es_normal/pantallas_habitos_nocturnos_y_las_opiniones_de_eva/</guid><pubDate>Wed, 08 Oct 2025 00:00:00 +0000</pubDate><description>Pantallas, hábitos nocturnos y las opiniones de Eva</description><content:encoded><![CDATA[<p class="text-sm text-neutral-500 dark:text-neutral-400">
+  
+    Emitido el <time datetime="2025-10-08">8 de octubre de 2025</time> ·
+  
+  Publicado el <time datetime="2025-10-08">8 de octubre de 2025</time>.
+</p>
+
+<p>Retomamos el libro de Jean M. Twenge sobre crianza digital, pero el eje en esta entregaes que pasó Eva, mi hija, por la radio.</p>
+<p>El tema inicial —la regla de no dormir con pantallas en la habitación— se nos mezcla con algo mucho mas valioso: escuchar directamente cómo vive un adolescente la relación con el celular, las redes y la inteligencia artificial.</p>
+<div class="archive-audio-player">
   <iframe
     src="https://archive.org/embed/lento-es-normal-miercoles-8-10-25"
     width="100%"
@@ -1058,20 +1126,19 @@ Hablamos sobre teléfonos básicos y celulares liberados a partir de la columna 
 }
 </style>
 
-<p>Retomamos el libro de Jean M. Twenge sobre crianza digital, pero el eje en esta entregaes que pasó Eva, mi hija, por la radio.</p>
-<p>El tema inicial —la regla de no dormir con pantallas en la habitación— se nos mezcla con algo mucho mas valioso: escuchar directamente cómo vive un adolescente la relación con el celular, las redes y la inteligencia artificial.</p>
-<p>Disponible en:</p>
+<p>Podcast disponible en:</p>
 <div style="display:flex;gap:1rem;flex-wrap:wrap;justify-content:center;align-items:center;">
-<a href="https://archive.org/details/@amaciel" rel="noopener" target="_blank">
-  <img class="nozoom" src="/images/internet-archive-podcast-badge.svg" alt="Escuchalo en Internet Archive" width="165" height="40">
-</a> | 
-<a href="https://open.spotify.com/show/5hJVg8ZiQIfBk8hHxNlpOS" rel="noopener" target="_blank">
-  <img class="nozoom" src="/images/spotify-podcast-badge.svg" alt="Escuchalo en Spotify" width="165" height="40">
-</a> | 
-<a href="/media/lento_es_normal/index.xml" rel="noopener" target="_blank">
-  <img class="nozoom" src="/images/rss-podcast-badge.svg" alt="Conectalo a tu reproductor (RSS)" width="165" height="40">
+<a href="https://archive.org/details/@amaciel" rel="noopener noreferrer" target="_blank">
+  <img class="nozoom" src="https://alvarmaciel.github.io/images/internet-archive-podcast-badge.svg" alt="Escuchalo en Internet Archive" width="165" height="40">
+</a> |
+<a href="https://open.spotify.com/show/5hJVg8ZiQIfBk8hHxNlpOS" rel="noopener noreferrer" target="_blank">
+  <img class="nozoom" src="https://alvarmaciel.github.io/images/spotify-podcast-badge.svg" alt="Escuchalo en Spotify" width="165" height="40">
+</a> |
+<a href="https://alvarmaciel.github.io/media/lento_es_normal/index.xml" rel="noopener noreferrer" target="_blank">
+  <img class="nozoom" src="https://alvarmaciel.github.io/images/rss-podcast-badge.svg" alt="Conectalo a tu reproductor (RSS)" width="165" height="40">
 </a>
 </div>
+
 
 <h3 class="relative group">Enlaces y referencias
     <div id="enlaces-y-referencias" class="anchor"></div>
@@ -1088,7 +1155,15 @@ Hablamos sobre teléfonos básicos y celulares liberados a partir de la columna 
 <li><a href="https://www.bbc.com/news/articles/c89vjj0lxx9o"  target="_blank" rel="noreferrer">Australia approves social media ban on under-16s</a></li>
 <li><a href="https://www.health.harvard.edu/staying-healthy/blue-light-has-a-dark-side"  target="_blank" rel="noreferrer">Blue light has a dark side</a></li>
 </ul>
-<p>Imagen: Greg y Steven</p>]]></content:encoded><itunes:title>Pantallas, hábitos nocturnos y las opinones de Eva</itunes:title><itunes:author>Alvar</itunes:author><itunes:explicit>no</itunes:explicit><itunes:summary>Pantallas, hábitos nocturnos y las opiniones de Eva</itunes:summary><itunes:subtitle>Pasó Eva, mi hija, a charlar sobre estos temas</itunes:subtitle><itunes:image href="https://alvarmaciel.github.io/media/lento_es_normal/pantallas_habitos_nocturnos_y_las_opiniones_de_eva/featured_hu_575cd33d7fcf32ec.jpg"/><enclosure url="https://archive.org/download/lento-es-normal-miercoles-8-10-25/LENTO_ES_NORMAL-MIERCOLES-8-10-25.mp3" length="0" type="audio/mpeg"/></item><item><title>Psicosis de IA y salud mental</title><link>https://alvarmaciel.github.io/media/lento_es_normal/psicosis-de-ia-y-salud-mental/</link><guid isPermaLink="true">https://alvarmaciel.github.io/media/lento_es_normal/psicosis-de-ia-y-salud-mental/</guid><pubDate>Thu, 25 Sep 2025 00:00:00 +0000</pubDate><description>Salud mental, inteligencia artificial, Brainrot</description><content:encoded><![CDATA[<div class="archive-audio-player">
+<p>Imagen: Greg y Steven</p>]]></content:encoded><itunes:title>Pantallas, hábitos nocturnos y las opinones de Eva</itunes:title><itunes:author>Alvar</itunes:author><itunes:explicit>no</itunes:explicit><itunes:summary>Pantallas, hábitos nocturnos y las opiniones de Eva</itunes:summary><itunes:subtitle>Pasó Eva, mi hija, a charlar sobre estos temas</itunes:subtitle><itunes:duration>33:31</itunes:duration><itunes:image href="https://alvarmaciel.github.io/media/lento_es_normal/pantallas_habitos_nocturnos_y_las_opiniones_de_eva/featured_hu_575cd33d7fcf32ec.jpg"/><enclosure url="https://archive.org/download/lento-es-normal-miercoles-8-10-25/LENTO_ES_NORMAL-MIERCOLES-8-10-25.mp3" length="39634672" type="audio/mpeg"/></item><item><title>Psicosis de IA y salud mental</title><link>https://alvarmaciel.github.io/media/lento_es_normal/psicosis-de-ia-y-salud-mental/</link><guid isPermaLink="true">https://alvarmaciel.github.io/media/lento_es_normal/psicosis-de-ia-y-salud-mental/</guid><pubDate>Thu, 25 Sep 2025 00:00:00 +0000</pubDate><description>Salud mental, inteligencia artificial, Brainrot</description><content:encoded><![CDATA[<p class="text-sm text-neutral-500 dark:text-neutral-400">
+  
+  Publicado el <time datetime="2025-09-25">25 de septiembre de 2025</time>.
+</p>
+
+<p>Esta semana charlamos sobre los trastornos mentales vinculados al uso intensivo de modelos de lenguaje, especialmente los casos de usuarios que desarrollan delirios sostenidos en conversación con chatbots como ChatGPT.</p>
+<p>Abordamos un poco el concepto de Brainrot (“cerebro podrido”) y neutralidad de la tecnología:
+¿sigue siendo neutral la tecnología cuando su diseño refuerza vulnerabilidades psicológicas?</p>
+<div class="archive-audio-player">
   <iframe
     src="https://archive.org/embed/lento-es-normal-miercoles-24-9-25"
     width="100%"
@@ -1124,21 +1199,19 @@ Hablamos sobre teléfonos básicos y celulares liberados a partir de la columna 
 }
 </style>
 
-<p>Esta semana charlamos sobre los trastornos mentales vinculados al uso intensivo de modelos de lenguaje, especialmente los casos de usuarios que desarrollan delirios sostenidos en conversación con chatbots como ChatGPT.</p>
-<p>Abordamos un poco el concepto de Brainrot (“cerebro podrido”) y neutralidad de la tecnología:
-¿sigue siendo neutral la tecnología cuando su diseño refuerza vulnerabilidades psicológicas?</p>
-<p>Disponible en:</p>
+<p>Podcast disponible en:</p>
 <div style="display:flex;gap:1rem;flex-wrap:wrap;justify-content:center;align-items:center;">
-<a href="https://archive.org/details/@amaciel" rel="noopener" target="_blank">
-  <img class="nozoom" src="/images/internet-archive-podcast-badge.svg" alt="Escuchalo en Internet Archive" width="165" height="40">
-</a> | 
-<a href="https://open.spotify.com/show/5hJVg8ZiQIfBk8hHxNlpOS" rel="noopener" target="_blank">
-  <img class="nozoom" src="/images/spotify-podcast-badge.svg" alt="Escuchalo en Spotify" width="165" height="40">
-</a> | 
-<a href="/media/lento_es_normal/index.xml" rel="noopener" target="_blank">
-  <img class="nozoom" src="/images/rss-podcast-badge.svg" alt="Conectalo a tu reproductor (RSS)" width="165" height="40">
+<a href="https://archive.org/details/@amaciel" rel="noopener noreferrer" target="_blank">
+  <img class="nozoom" src="https://alvarmaciel.github.io/images/internet-archive-podcast-badge.svg" alt="Escuchalo en Internet Archive" width="165" height="40">
+</a> |
+<a href="https://open.spotify.com/show/5hJVg8ZiQIfBk8hHxNlpOS" rel="noopener noreferrer" target="_blank">
+  <img class="nozoom" src="https://alvarmaciel.github.io/images/spotify-podcast-badge.svg" alt="Escuchalo en Spotify" width="165" height="40">
+</a> |
+<a href="https://alvarmaciel.github.io/media/lento_es_normal/index.xml" rel="noopener noreferrer" target="_blank">
+  <img class="nozoom" src="https://alvarmaciel.github.io/images/rss-podcast-badge.svg" alt="Conectalo a tu reproductor (RSS)" width="165" height="40">
 </a>
 </div>
+
 
 <h3 class="relative group">Enlaces y referencias
     <div id="enlaces-y-referencias" class="anchor"></div>
@@ -1173,7 +1246,19 @@ Libro sobre cómo los algoritmos amplifican desigualdades y riesgos sociales.</p
 Guía sobre crianza digital y salud mental infantil.</p>
 </li>
 </ul>
-<p>Imagen: <a href="https://www.cbr.com/soul-eater-crona-best-worst-things-trivia/"  target="_blank" rel="noreferrer">Crona. Soul Eater</a></p>]]></content:encoded><itunes:title>Psicosis de IA y salud mental</itunes:title><itunes:author>Alvar</itunes:author><itunes:explicit>no</itunes:explicit><itunes:summary>Salud mental, inteligencia artificial, Brainrot</itunes:summary><itunes:subtitle>Salud mental, inteligencia artificial, Brainrot</itunes:subtitle><itunes:image href="https://alvarmaciel.github.io/media/lento_es_normal/psicosis-de-ia-y-salud-mental/featured_hu_399d9b70d2b4af21.jpg"/><enclosure url="https://archive.org/download/lento-es-normal-miercoles-24-9-25/LENTO_ES_NORMAL-MIERCOLES-24-9-25.mp3" length="0" type="audio/mpeg"/></item><item><title>Pantallas y patrones de uso adictivo</title><link>https://alvarmaciel.github.io/media/lento_es_normal/pantallas-y-patrones-de-uso-adictivos/</link><guid isPermaLink="true">https://alvarmaciel.github.io/media/lento_es_normal/pantallas-y-patrones-de-uso-adictivos/</guid><pubDate>Wed, 17 Sep 2025 00:00:00 +0000</pubDate><description>Cómo el uso adictivo de pantallas afecta la salud mental y nuestra capacidad de decidir.</description><content:encoded><![CDATA[<div class="archive-audio-player">
+<p>Imagen: <a href="https://www.cbr.com/soul-eater-crona-best-worst-things-trivia/"  target="_blank" rel="noreferrer">Crona. Soul Eater</a></p>]]></content:encoded><itunes:title>Psicosis de IA y salud mental</itunes:title><itunes:author>Alvar</itunes:author><itunes:explicit>no</itunes:explicit><itunes:summary>Salud mental, inteligencia artificial, Brainrot</itunes:summary><itunes:subtitle>Salud mental, inteligencia artificial, Brainrot</itunes:subtitle><itunes:duration>29:14</itunes:duration><itunes:image href="https://alvarmaciel.github.io/media/lento_es_normal/psicosis-de-ia-y-salud-mental/featured_hu_399d9b70d2b4af21.jpg"/><enclosure url="https://archive.org/download/lento-es-normal-miercoles-24-9-25/LENTO_ES_NORMAL-MIERCOLES-24-9-25.mp3" length="35145691" type="audio/mpeg"/></item><item><title>Pantallas y patrones de uso adictivo</title><link>https://alvarmaciel.github.io/media/lento_es_normal/pantallas-y-patrones-de-uso-adictivos/</link><guid isPermaLink="true">https://alvarmaciel.github.io/media/lento_es_normal/pantallas-y-patrones-de-uso-adictivos/</guid><pubDate>Wed, 17 Sep 2025 00:00:00 +0000</pubDate><description>Cómo el uso adictivo de pantallas afecta la salud mental y nuestra capacidad de decidir.</description><content:encoded><![CDATA[<p class="text-sm text-neutral-500 dark:text-neutral-400">
+  
+    Emitido el <time datetime="2025-09-17">17 de septiembre de 2025</time> ·
+  
+  Publicado el <time datetime="2025-09-17">17 de septiembre de 2025</time>.
+</p>
+
+<p>En esta columna hablamos sobre los <strong>efectos del uso adictivo de pantallas en la salud mental adolescente</strong>, a partir de un estudio reciente publicado en <em>JAMA</em> por equipos de las universidades de Nueva York, Columbia y Berkeley.
+El hallazgo central: <strong>no es el tiempo frente a la pantalla lo que predice daño psicológico, sino los patrones adictivos de uso</strong> —la imposibilidad de desconectarse, la ansiedad al interrumpir, la interferencia con la vida cotidiana.</p>
+<p>La conversación enlaza además con el libro de <strong>Jean M. Twenge</strong>, <em>10 Rules for Raising Kids in a High-Tech World</em>, que propone pautas familiares y sociales para preparar a los chicos antes de entregarles su primer celular.<br>
+La conclusión: <strong>las reglas individuales no bastan sin acción colectiva</strong> —debate entre adultos, regulación del diseño adictivo y aprendizaje de tecnologías alternativas.</p>
+ <!--more -->
+<div class="archive-audio-player">
   <iframe
     src="https://archive.org/embed/lento-es-normal-miercoles-17-9-25"
     width="100%"
@@ -1209,23 +1294,19 @@ Guía sobre crianza digital y salud mental infantil.</p>
 }
 </style>
 
-<p>En esta columna hablamos sobre los <strong>efectos del uso adictivo de pantallas en la salud mental adolescente</strong>, a partir de un estudio reciente publicado en <em>JAMA</em> por equipos de las universidades de Nueva York, Columbia y Berkeley.
-El hallazgo central: <strong>no es el tiempo frente a la pantalla lo que predice daño psicológico, sino los patrones adictivos de uso</strong> —la imposibilidad de desconectarse, la ansiedad al interrumpir, la interferencia con la vida cotidiana.</p>
-<p>La conversación enlaza además con el libro de <strong>Jean M. Twenge</strong>, <em>10 Rules for Raising Kids in a High-Tech World</em>, que propone pautas familiares y sociales para preparar a los chicos antes de entregarles su primer celular.<br>
-La conclusión: <strong>las reglas individuales no bastan sin acción colectiva</strong> —debate entre adultos, regulación del diseño adictivo y aprendizaje de tecnologías alternativas.</p>
- <!--more -->
-<p>Disponible en:</p>
+<p>Podcast disponible en:</p>
 <div style="display:flex;gap:1rem;flex-wrap:wrap;justify-content:center;align-items:center;">
-<a href="https://archive.org/details/@amaciel" rel="noopener" target="_blank">
-  <img class="nozoom" src="/images/internet-archive-podcast-badge.svg" alt="Escuchalo en Internet Archive" width="165" height="40">
-</a> | 
-<a href="https://open.spotify.com/show/5hJVg8ZiQIfBk8hHxNlpOS" rel="noopener" target="_blank">
-  <img class="nozoom" src="/images/spotify-podcast-badge.svg" alt="Escuchalo en Spotify" width="165" height="40">
-</a> | 
-<a href="/media/lento_es_normal/index.xml" rel="noopener" target="_blank">
-  <img class="nozoom" src="/images/rss-podcast-badge.svg" alt="Conectalo a tu reproductor (RSS)" width="165" height="40">
+<a href="https://archive.org/details/@amaciel" rel="noopener noreferrer" target="_blank">
+  <img class="nozoom" src="https://alvarmaciel.github.io/images/internet-archive-podcast-badge.svg" alt="Escuchalo en Internet Archive" width="165" height="40">
+</a> |
+<a href="https://open.spotify.com/show/5hJVg8ZiQIfBk8hHxNlpOS" rel="noopener noreferrer" target="_blank">
+  <img class="nozoom" src="https://alvarmaciel.github.io/images/spotify-podcast-badge.svg" alt="Escuchalo en Spotify" width="165" height="40">
+</a> |
+<a href="https://alvarmaciel.github.io/media/lento_es_normal/index.xml" rel="noopener noreferrer" target="_blank">
+  <img class="nozoom" src="https://alvarmaciel.github.io/images/rss-podcast-badge.svg" alt="Conectalo a tu reproductor (RSS)" width="165" height="40">
 </a>
 </div>
+
 
 <h3 class="relative group">Enlaces citados
     <div id="enlaces-citados" class="anchor"></div>
@@ -1248,8 +1329,15 @@ La conclusión: <strong>las reglas individuales no bastan sin acción colectiva<
 <li>Revisión: <a href="https://en.wikipedia.org/wiki/Problematic_smartphone_use"  target="_blank" rel="noreferrer">Problematic smartphone use — Wikipedia</a></li>
 <li>Diseño persuasivo y adicción: <a href="https://arxiv.org/abs/2106.02604"  target="_blank" rel="noreferrer">“Do Persuasive Designs Make Smartphones More Addictive?” — arXiv</a></li>
 </ul>
-<p>Imagen: <a href="https://static.fandomspot.com/images/12/11168/08-talisman-psycho-pass-anime.jpg"  target="_blank" rel="noreferrer">Talisman. Psycho Pass</a></p>
-]]></content:encoded><itunes:title>Pantallas y patrones de uso adictivo</itunes:title><itunes:author>Alvar</itunes:author><itunes:explicit>no</itunes:explicit><itunes:summary>Cómo el uso adictivo de pantallas afecta la salud mental y nuestra capacidad de decidir.</itunes:summary><itunes:subtitle>Cómo el uso adictivo de pantallas afecta la salud mental y nuestra capacidad de decidir.</itunes:subtitle><itunes:image href="https://alvarmaciel.github.io/media/lento_es_normal/pantallas-y-patrones-de-uso-adictivos/featured_hu_dab53a4d05e41b53.jpg"/><enclosure url="https://archive.org/download/lento-es-normal-miercoles-17-9-25/LENTO_ES_NORMAL-MIERCOLES-17-9-25.mp3" length="0" type="audio/mpeg"/></item><item><title>Privacidad y resistencia tecnológica</title><link>https://alvarmaciel.github.io/media/lento_es_normal/privacidad-y-resistencia-tecnologia/</link><guid isPermaLink="true">https://alvarmaciel.github.io/media/lento_es_normal/privacidad-y-resistencia-tecnologia/</guid><pubDate>Wed, 03 Sep 2025 00:00:00 +0000</pubDate><description>Privacidad y resistencia tecnológica</description><content:encoded><![CDATA[<div class="archive-audio-player">
+<p>Imagen: <a href="https://static.fandomspot.com/images/12/11168/08-talisman-psycho-pass-anime.jpg"  target="_blank" rel="noreferrer">Talisman. Psycho Pass</a></p>]]></content:encoded><itunes:title>Pantallas y patrones de uso adictivo</itunes:title><itunes:author>Alvar</itunes:author><itunes:explicit>no</itunes:explicit><itunes:summary>Cómo el uso adictivo de pantallas afecta la salud mental y nuestra capacidad de decidir.</itunes:summary><itunes:subtitle>Cómo el uso adictivo de pantallas afecta la salud mental y nuestra capacidad de decidir.</itunes:subtitle><itunes:duration>29:48</itunes:duration><itunes:image href="https://alvarmaciel.github.io/media/lento_es_normal/pantallas-y-patrones-de-uso-adictivos/featured_hu_dab53a4d05e41b53.jpg"/><enclosure url="https://archive.org/download/lento-es-normal-miercoles-17-9-25/LENTO_ES_NORMAL-MIERCOLES-17-9-25.mp3" length="34694335" type="audio/mpeg"/></item><item><title>Privacidad y resistencia tecnológica</title><link>https://alvarmaciel.github.io/media/lento_es_normal/privacidad-y-resistencia-tecnologia/</link><guid isPermaLink="true">https://alvarmaciel.github.io/media/lento_es_normal/privacidad-y-resistencia-tecnologia/</guid><pubDate>Wed, 03 Sep 2025 00:00:00 +0000</pubDate><description>Privacidad y resistencia tecnológica</description><content:encoded><![CDATA[<p class="text-sm text-neutral-500 dark:text-neutral-400">
+  
+    Emitido el <time datetime="2025-09-03">3 de septiembre de 2025</time> ·
+  
+  Publicado el <time datetime="2025-09-03">3 de septiembre de 2025</time>.
+</p>
+
+<p>Continuamos con la reflexión de la semana anterior sobre la vigilancia digital y sus efectos sociales. Charlamos sobre cómo los dispositivos móviles, en especial los teclados de los celulares, recolectan datos personales sin consentimiento explícito.</p>
+<div class="archive-audio-player">
   <iframe
     src="https://archive.org/embed/lento-es-normal-miercoles-3-9-25"
     width="100%"
@@ -1285,19 +1373,19 @@ La conclusión: <strong>las reglas individuales no bastan sin acción colectiva<
 }
 </style>
 
-<p>Continuamos con la reflexión de la semana anterior sobre la vigilancia digital y sus efectos sociales. Charlamos sobre cómo los dispositivos móviles, en especial los teclados de los celulares, recolectan datos personales sin consentimiento explícito.</p>
-<p>Disponible en:</p>
+<p>Podcast disponible en:</p>
 <div style="display:flex;gap:1rem;flex-wrap:wrap;justify-content:center;align-items:center;">
-<a href="https://archive.org/details/@amaciel" rel="noopener" target="_blank">
-  <img class="nozoom" src="/images/internet-archive-podcast-badge.svg" alt="Escuchalo en Internet Archive" width="165" height="40">
-</a> | 
-<a href="https://open.spotify.com/show/5hJVg8ZiQIfBk8hHxNlpOS" rel="noopener" target="_blank">
-  <img class="nozoom" src="/images/spotify-podcast-badge.svg" alt="Escuchalo en Spotify" width="165" height="40">
-</a> | 
-<a href="/media/lento_es_normal/index.xml" rel="noopener" target="_blank">
-  <img class="nozoom" src="/images/rss-podcast-badge.svg" alt="Conectalo a tu reproductor (RSS)" width="165" height="40">
+<a href="https://archive.org/details/@amaciel" rel="noopener noreferrer" target="_blank">
+  <img class="nozoom" src="https://alvarmaciel.github.io/images/internet-archive-podcast-badge.svg" alt="Escuchalo en Internet Archive" width="165" height="40">
+</a> |
+<a href="https://open.spotify.com/show/5hJVg8ZiQIfBk8hHxNlpOS" rel="noopener noreferrer" target="_blank">
+  <img class="nozoom" src="https://alvarmaciel.github.io/images/spotify-podcast-badge.svg" alt="Escuchalo en Spotify" width="165" height="40">
+</a> |
+<a href="https://alvarmaciel.github.io/media/lento_es_normal/index.xml" rel="noopener noreferrer" target="_blank">
+  <img class="nozoom" src="https://alvarmaciel.github.io/images/rss-podcast-badge.svg" alt="Conectalo a tu reproductor (RSS)" width="165" height="40">
 </a>
 </div>
+
 <!-- more -->
 
 <h3 class="relative group">1. <strong>FUTO y el teclado FUTO</strong>
@@ -1369,8 +1457,18 @@ Su teclado <strong>ejecuta autocorrección, predicción y dictado de voz localme
 <ul>
 <li><strong><a href="https://www.olauncher.app/"  target="_blank" rel="noreferrer">Olauncher</a></strong>,<br>
 que elimina íconos, notificaciones y distracciones, dejando solo texto y las apps esenciales.</li>
-</ul>
-]]></content:encoded><itunes:title>Privacidad y resistencia tecnológica</itunes:title><itunes:author>Alvar</itunes:author><itunes:explicit>no</itunes:explicit><itunes:summary>Privacidad y resistencia tecnológica</itunes:summary><itunes:subtitle>Alternativas tecnológicas orientadas a la privacidad</itunes:subtitle><itunes:image href="https://alvarmaciel.github.io/media/lento_es_normal/privacidad-y-resistencia-tecnologia/featured_hu_9532b633ededa2c7.jpg"/><enclosure url="https://archive.org/download/lento-es-normal-miercoles-3-9-25/LENTO_ES_NORMAL-MIERCOLES-3-9-25.mp3" length="0" type="audio/mpeg"/></item><item><title>Cory Doctorow, vigilancia e injusticias cotidianas</title><link>https://alvarmaciel.github.io/media/lento_es_normal/cory_doctorw_vigilancia_e_injusticias_cotidianas/</link><guid isPermaLink="true">https://alvarmaciel.github.io/media/lento_es_normal/cory_doctorw_vigilancia_e_injusticias_cotidianas/</guid><pubDate>Fri, 15 Aug 2025 00:00:00 +0000</pubDate><description>La privacidad es lo primero</description><content:encoded><![CDATA[<div class="archive-audio-player">
+</ul>]]></content:encoded><itunes:title>Privacidad y resistencia tecnológica</itunes:title><itunes:author>Alvar</itunes:author><itunes:explicit>no</itunes:explicit><itunes:summary>Privacidad y resistencia tecnológica</itunes:summary><itunes:subtitle>Alternativas tecnológicas orientadas a la privacidad</itunes:subtitle><itunes:duration>29:58</itunes:duration><itunes:image href="https://alvarmaciel.github.io/media/lento_es_normal/privacidad-y-resistencia-tecnologia/featured_hu_9532b633ededa2c7.jpg"/><enclosure url="https://archive.org/download/lento-es-normal-miercoles-3-9-25/LENTO_ES_NORMAL-MIERCOLES-3-9-25.mp3" length="35820238" type="audio/mpeg"/></item><item><title>Cory Doctorow, vigilancia e injusticias cotidianas</title><link>https://alvarmaciel.github.io/media/lento_es_normal/cory_doctorw_vigilancia_e_injusticias_cotidianas/</link><guid isPermaLink="true">https://alvarmaciel.github.io/media/lento_es_normal/cory_doctorw_vigilancia_e_injusticias_cotidianas/</guid><pubDate>Fri, 15 Aug 2025 00:00:00 +0000</pubDate><description>La privacidad es lo primero</description><content:encoded><![CDATA[<p class="text-sm text-neutral-500 dark:text-neutral-400">
+  
+    Emitido el <time datetime="2025-08-27">27 de agosto de 2025</time> ·
+  
+  Publicado el <time datetime="2025-08-15">15 de agosto de 2025</time>.
+</p>
+
+<p>Hoy es hora de presentar a Cory Doctorow. Una gran influiencia en esta columna.</p>
+<p>Trajo uno de las ideas fuerzas más interesantes de los
+últimos tiempos, Enshitification o como a <a href="https://www.421.news/author/juan-brodersen/"  target="_blank" rel="noreferrer">Juan Brodersen</a> supo describir muy bien
+en un artículo de <a href="https://www.421.news/"  target="_blank" rel="noreferrer">421</a>. <a href="https://www.421.news/ingenieria-inversa-a-la-mierdificacion-de-internet/"  target="_blank" rel="noreferrer">La mierdificación de Internet</a>. Busquenló, está bueno.</p>
+<div class="archive-audio-player">
   <iframe
     src="https://archive.org/embed/lento-es-normal-miercoles-27-8-25"
     width="100%"
@@ -1406,13 +1504,30 @@ que elimina íconos, notificaciones y distracciones, dejando solo texto y las ap
 }
 </style>
 
-<p>Hoy es hora de presentar a Cory Doctorow. Una gran influiencia en esta columna.</p>
-<p>Trajo uno de las ideas fuerzas más interesantes de los
-últimos tiempos, Enshitification o como a <a href="https://www.421.news/author/juan-brodersen/"  target="_blank" rel="noreferrer">Juan Brodersen</a> supo describir muy bien
-en un artículo de <a href="https://www.421.news/"  target="_blank" rel="noreferrer">421</a>. <a href="https://www.421.news/ingenieria-inversa-a-la-mierdificacion-de-internet/"  target="_blank" rel="noreferrer">La mierdificación de Internet</a>. Busquenló, está bueno.</p>
+<p>Podcast disponible en:</p>
+<div style="display:flex;gap:1rem;flex-wrap:wrap;justify-content:center;align-items:center;">
+<a href="https://archive.org/details/@amaciel" rel="noopener noreferrer" target="_blank">
+  <img class="nozoom" src="https://alvarmaciel.github.io/images/internet-archive-podcast-badge.svg" alt="Escuchalo en Internet Archive" width="165" height="40">
+</a> |
+<a href="https://open.spotify.com/show/5hJVg8ZiQIfBk8hHxNlpOS" rel="noopener noreferrer" target="_blank">
+  <img class="nozoom" src="https://alvarmaciel.github.io/images/spotify-podcast-badge.svg" alt="Escuchalo en Spotify" width="165" height="40">
+</a> |
+<a href="https://alvarmaciel.github.io/media/lento_es_normal/index.xml" rel="noopener noreferrer" target="_blank">
+  <img class="nozoom" src="https://alvarmaciel.github.io/images/rss-podcast-badge.svg" alt="Conectalo a tu reproductor (RSS)" width="165" height="40">
+</a>
+</div>
+
 <ul>
 <li><a href="https://pluralistic.net/2025/08/20/billionaireism/#surveillance-infantalism"  target="_blank" rel="noreferrer">Nota sobre survillance infantilism</a></li>
-</ul>]]></content:encoded><itunes:title>Cory Doctorow, vigilancia e injusticias cotidianas</itunes:title><itunes:author>Alvar</itunes:author><itunes:explicit>no</itunes:explicit><itunes:summary>La privacidad es lo primero</itunes:summary><itunes:subtitle>La privacidad es lo primero</itunes:subtitle><itunes:image href="https://alvarmaciel.github.io/media/lento_es_normal/cory_doctorw_vigilancia_e_injusticias_cotidianas/featured_hu_13a7dc0b193c1e2.png"/><enclosure url="https://archive.org/download/lento-es-normal-miercoles-27-8-25/LENTO_ES_NORMAL-MIERCOLES-27-8-25.mp3" length="0" type="audio/mpeg"/></item><item><title>Filtraciones de datos y apps de citas</title><link>https://alvarmaciel.github.io/media/lento_es_normal/data_breach_y_apps_de_citas/</link><guid isPermaLink="true">https://alvarmaciel.github.io/media/lento_es_normal/data_breach_y_apps_de_citas/</guid><pubDate>Wed, 30 Jul 2025 00:00:00 +0000</pubDate><description>La privacidad es importante. Muy importante</description><content:encoded><![CDATA[<div class="archive-audio-player">
+</ul>]]></content:encoded><itunes:title>Cory Doctorow, vigilancia e injusticias cotidianas</itunes:title><itunes:author>Alvar</itunes:author><itunes:explicit>no</itunes:explicit><itunes:summary>La privacidad es lo primero</itunes:summary><itunes:subtitle>La privacidad es lo primero</itunes:subtitle><itunes:duration>20:45</itunes:duration><itunes:image href="https://alvarmaciel.github.io/media/lento_es_normal/cory_doctorw_vigilancia_e_injusticias_cotidianas/featured_hu_13a7dc0b193c1e2.png"/><enclosure url="https://archive.org/download/lento-es-normal-miercoles-27-8-25/LENTO_ES_NORMAL-MIERCOLES-27-8-25.mp3" length="22590280" type="audio/mpeg"/></item><item><title>Filtraciones de datos y apps de citas</title><link>https://alvarmaciel.github.io/media/lento_es_normal/data_breach_y_apps_de_citas/</link><guid isPermaLink="true">https://alvarmaciel.github.io/media/lento_es_normal/data_breach_y_apps_de_citas/</guid><pubDate>Wed, 30 Jul 2025 00:00:00 +0000</pubDate><description>La privacidad es importante. Muy importante</description><content:encoded><![CDATA[<p class="text-sm text-neutral-500 dark:text-neutral-400">
+  
+    Emitido el <time datetime="2025-07-30">30 de julio de 2025</time> ·
+  
+  Publicado el <time datetime="2025-07-30">30 de julio de 2025</time>.
+</p>
+
+<p>Consecuencias inesperadas a partir de la filtracion de datos. Y una charla sobre aplicaciones de citas</p>
+<div class="archive-audio-player">
   <iframe
     src="https://archive.org/embed/lento-es-normal-miercoles-30-7-25"
     width="100%"
@@ -1448,12 +1563,32 @@ en un artículo de <a href="https://www.421.news/"  target="_blank" rel="norefer
 }
 </style>
 
-<p>Consecuencias inesperadas a partir de la filtracion de datos. Y una charla sobre aplicaciones de citas
-Links Sobre lo que hablamos:</p>
+<p>Podcast disponible en:</p>
+<div style="display:flex;gap:1rem;flex-wrap:wrap;justify-content:center;align-items:center;">
+<a href="https://archive.org/details/@amaciel" rel="noopener noreferrer" target="_blank">
+  <img class="nozoom" src="https://alvarmaciel.github.io/images/internet-archive-podcast-badge.svg" alt="Escuchalo en Internet Archive" width="165" height="40">
+</a> |
+<a href="https://open.spotify.com/show/5hJVg8ZiQIfBk8hHxNlpOS" rel="noopener noreferrer" target="_blank">
+  <img class="nozoom" src="https://alvarmaciel.github.io/images/spotify-podcast-badge.svg" alt="Escuchalo en Spotify" width="165" height="40">
+</a> |
+<a href="https://alvarmaciel.github.io/media/lento_es_normal/index.xml" rel="noopener noreferrer" target="_blank">
+  <img class="nozoom" src="https://alvarmaciel.github.io/images/rss-podcast-badge.svg" alt="Conectalo a tu reproductor (RSS)" width="165" height="40">
+</a>
+</div>
+
+<p>Links Sobre lo que hablamos:</p>
 <ul>
 <li><a href="https://cybersecurefox.com/es/plataforma-tea-filtracion-masiva-datos-personales-59gb/"  target="_blank" rel="noreferrer">Nota sobre la filtración de Tea</a></li>
 <li>La imagen es de Serial Experiments Lain. Gran Anime.</li>
-</ul>]]></content:encoded><itunes:title>Filtraciones de datos y apps de citas</itunes:title><itunes:author>Alvar</itunes:author><itunes:explicit>no</itunes:explicit><itunes:summary>La privacidad es importante. Muy importante</itunes:summary><itunes:subtitle>La privacidad es importante. Muy importante</itunes:subtitle><itunes:image href="https://alvarmaciel.github.io/media/lento_es_normal/data_breach_y_apps_de_citas/featured_hu_7b4a6d7ccba5f2df.jpg"/><enclosure url="https://archive.org/download/lento-es-normal-miercoles-30-7-25/LENTO-ES-NORMAL-MIERCOLES-30-7-25.mp3" length="0" type="audio/mpeg"/></item><item><title>Comodidad, servicios y algo de rant</title><link>https://alvarmaciel.github.io/media/lento_es_normal/una_charla_con_enojo/</link><guid isPermaLink="true">https://alvarmaciel.github.io/media/lento_es_normal/una_charla_con_enojo/</guid><pubDate>Wed, 23 Jul 2025 00:00:00 +0000</pubDate><description>Sobre la comodidad de los servicios</description><content:encoded><![CDATA[<div class="archive-audio-player">
+</ul>]]></content:encoded><itunes:title>Filtraciones de datos y apps de citas</itunes:title><itunes:author>Alvar</itunes:author><itunes:explicit>no</itunes:explicit><itunes:summary>La privacidad es importante. Muy importante</itunes:summary><itunes:subtitle>La privacidad es importante. Muy importante</itunes:subtitle><itunes:duration>23:44</itunes:duration><itunes:image href="https://alvarmaciel.github.io/media/lento_es_normal/data_breach_y_apps_de_citas/featured_hu_7b4a6d7ccba5f2df.jpg"/><enclosure url="https://archive.org/download/lento-es-normal-miercoles-30-7-25/LENTO-ES-NORMAL-MIERCOLES-30-7-25.mp3" length="37737650" type="audio/mpeg"/></item><item><title>Comodidad, servicios y algo de rant</title><link>https://alvarmaciel.github.io/media/lento_es_normal/una_charla_con_enojo/</link><guid isPermaLink="true">https://alvarmaciel.github.io/media/lento_es_normal/una_charla_con_enojo/</guid><pubDate>Wed, 23 Jul 2025 00:00:00 +0000</pubDate><description>Sobre la comodidad de los servicios</description><content:encoded><![CDATA[<p class="text-sm text-neutral-500 dark:text-neutral-400">
+  
+    Emitido el <time datetime="2025-07-23">23 de julio de 2025</time> ·
+  
+  Publicado el <time datetime="2025-07-23">23 de julio de 2025</time>.
+</p>
+
+<p>Una charla con enojo, un poco de rant y algunas reflexiones con Nestor y el Chato.</p>
+<div class="archive-audio-player">
   <iframe
     src="https://archive.org/embed/lento-es-normal-miercoles-23-7-25"
     width="100%"
@@ -1489,14 +1624,44 @@ Links Sobre lo que hablamos:</p>
 }
 </style>
 
-<p>Una charla con enojo, un poco de rant y algunas reflexiones con Nestor y el Chato.</p>
+<p>Podcast disponible en:</p>
+<div style="display:flex;gap:1rem;flex-wrap:wrap;justify-content:center;align-items:center;">
+<a href="https://archive.org/details/@amaciel" rel="noopener noreferrer" target="_blank">
+  <img class="nozoom" src="https://alvarmaciel.github.io/images/internet-archive-podcast-badge.svg" alt="Escuchalo en Internet Archive" width="165" height="40">
+</a> |
+<a href="https://open.spotify.com/show/5hJVg8ZiQIfBk8hHxNlpOS" rel="noopener noreferrer" target="_blank">
+  <img class="nozoom" src="https://alvarmaciel.github.io/images/spotify-podcast-badge.svg" alt="Escuchalo en Spotify" width="165" height="40">
+</a> |
+<a href="https://alvarmaciel.github.io/media/lento_es_normal/index.xml" rel="noopener noreferrer" target="_blank">
+  <img class="nozoom" src="https://alvarmaciel.github.io/images/rss-podcast-badge.svg" alt="Conectalo a tu reproductor (RSS)" width="165" height="40">
+</a>
+</div>
+
 <p>Links Sobre lo que hablamos:</p>
 <ul>
 <li><a href="https://www.vialibre.org.ar/"  target="_blank" rel="noreferrer">Fundación Vía Libre</a></li>
 <li><a href="https://odia.ar/"  target="_blank" rel="noreferrer">Observatorio de Derecho Informático Argentino</a></li>
 <li><a href="https://mpd.readthedocs.io/en/stable/user.html"  target="_blank" rel="noreferrer">Cómo usar MPD</a></li>
-</ul>]]></content:encoded><itunes:title>Comodidad, servicios y algo de rant</itunes:title><itunes:author>Alvar</itunes:author><itunes:explicit>no</itunes:explicit><itunes:summary>Sobre la comodidad de los servicios</itunes:summary><itunes:subtitle>Sobre la comodidad de los servicios</itunes:subtitle><itunes:image href="https://alvarmaciel.github.io/media/lento_es_normal/una_charla_con_enojo/featured_hu_5d97611e0d8f2fdf.jpg"/><enclosure url="https://archive.org/download/lento-es-normal-miercoles-23-7-25/LENTO_ES_NORMAL-%20MIERCOLES%20-%2023-7-25.mp3" length="0" type="audio/mpeg"/></item><item><title>Baja intensidad tecnológica, alta intensidad de vida</title><link>https://alvarmaciel.github.io/media/lento_es_normal/baja_alta_intensidad/</link><guid isPermaLink="true">https://alvarmaciel.github.io/media/lento_es_normal/baja_alta_intensidad/</guid><pubDate>Wed, 02 Jul 2025 00:00:00 +0000</pubDate><description>Low Tech, High Life</description><content:encoded><![CDATA[<p>Aclaración: No hay audio hoy. Este es el texto usado para la columna. Por las cosas de la vida, aquello que pronostiqué al final del texto se hizo realidad y el audio se perdió.</p>
+</ul>]]></content:encoded><itunes:title>Comodidad, servicios y algo de rant</itunes:title><itunes:author>Alvar</itunes:author><itunes:explicit>no</itunes:explicit><itunes:summary>Sobre la comodidad de los servicios</itunes:summary><itunes:subtitle>Sobre la comodidad de los servicios</itunes:subtitle><itunes:duration>33:20</itunes:duration><itunes:image href="https://alvarmaciel.github.io/media/lento_es_normal/una_charla_con_enojo/featured_hu_5d97611e0d8f2fdf.jpg"/><enclosure url="https://archive.org/download/lento-es-normal-miercoles-23-7-25/LENTO_ES_NORMAL-%20MIERCOLES%20-%2023-7-25.mp3" length="54301009" type="audio/mpeg"/></item><item><title>Baja intensidad tecnológica, alta intensidad de vida</title><link>https://alvarmaciel.github.io/media/lento_es_normal/baja_alta_intensidad/</link><guid isPermaLink="true">https://alvarmaciel.github.io/media/lento_es_normal/baja_alta_intensidad/</guid><pubDate>Wed, 02 Jul 2025 00:00:00 +0000</pubDate><description>Low Tech, High Life</description><content:encoded><![CDATA[<p class="text-sm text-neutral-500 dark:text-neutral-400">
+  
+  Publicado el <time datetime="2025-07-02">2 de julio de 2025</time>.
+</p>
+
+<p>Aclaración: No hay audio hoy. Este es el texto usado para la columna. Por las cosas de la vida, aquello que pronostiqué al final del texto se hizo realidad y el audio se perdió.</p>
 <p>Vamos a profundizar en al idea de soberanía cognitiva. Esta columna está fuertemente influenciada por la revista digital <a href="https://cuatroveintiuno.com"  target="_blank" rel="noreferrer">cuatroveintiuno</a> y <a href="https://linktr.ee/cybercirujas"  target="_blank" rel="noreferrer">Cibercirujas</a>, amigos que ya son frecuentes de la casa.</p>
+<p>Podcast disponible en:</p>
+<div style="display:flex;gap:1rem;flex-wrap:wrap;justify-content:center;align-items:center;">
+<a href="https://archive.org/details/@amaciel" rel="noopener noreferrer" target="_blank">
+  <img class="nozoom" src="https://alvarmaciel.github.io/images/internet-archive-podcast-badge.svg" alt="Escuchalo en Internet Archive" width="165" height="40">
+</a> |
+<a href="https://open.spotify.com/show/5hJVg8ZiQIfBk8hHxNlpOS" rel="noopener noreferrer" target="_blank">
+  <img class="nozoom" src="https://alvarmaciel.github.io/images/spotify-podcast-badge.svg" alt="Escuchalo en Spotify" width="165" height="40">
+</a> |
+<a href="https://alvarmaciel.github.io/media/lento_es_normal/index.xml" rel="noopener noreferrer" target="_blank">
+  <img class="nozoom" src="https://alvarmaciel.github.io/images/rss-podcast-badge.svg" alt="Conectalo a tu reproductor (RSS)" width="165" height="40">
+</a>
+</div>
+
 <p>El título de la nota que inspira la columna parte de un ejercició que creo es importante: imaginar nuevos futuros donde no se vaya todo al demonio. Es difícil, lo sé, más en el contexto actual. De todas maneras, creo fuertemente en la idea de la profecía autocumplida.</p>
 <p>Una idea o profecía, que nos condiciona a hacer todo lo posible para que esta se cumpla. Siendo un ejemplo típico, un pensamiento rumiante como: Seguro que me deja, o ya no le gusto. Pensamientos que, sin que haya evidencia real de estos, nos impulsan a hacer cosas que, sin darnos cuenta, aportan a que nos deje o dejemos de gustarle. Al final nos dejan y aliviados podemos decir: Lo sabía, no le gustaba.</p>
 <p>Ese mecanismo personal para autocumplir profecías creo que opera también a nivel social. Y si rumiamos todo el día con como todo se va a al demonio, como las tecnologías nos depredan la vida. Es probable que entre todos, hagamos todo para que se cumpla.
@@ -1573,7 +1738,15 @@ Ni que hablar que lo mismo podemos hacer con la música. Bajar, guardar, escucha
 <p>Para cerrar, voy a citar a Juan de nuevo</p>
 <blockquote><p>En definitiva, Low Tech High Life no es una postura dogmática que rechaza el avance tecnológico ni la aceleración que conlleva. Se trata de una estrategia de supervivencia para modular el ritmo al cual queremos exponernos a la tecnología, priorizando el bienestar por sobre la obsolescencia programada y la dependencia de sistemas externos. No es una cuestión de nostalgia ni de romanticismo tecnológico, sino de encontrar un balance realista entre lo que nos facilita la vida y lo que nos complica innecesariamente. De la robustez de la mecánica sobre la fragilidad y obsolescencia de la electrónica.</p>
 </blockquote><hr>
-<p>Pd: perdimos el audio, asi que lo que se charló en la radio, ahi quedó. En ese momento y en estas notas finales a las que por decision no les pasé el corrector, ni lo filtré por chatgpt para que me corrija la gramática. Unas relecturas y a la calle.</p>]]></content:encoded><itunes:title>Baja intensidad tecnológica, alta intensidad de vida</itunes:title><itunes:author>Alvar</itunes:author><itunes:explicit>no</itunes:explicit><itunes:summary>Low Tech, High Life</itunes:summary><itunes:subtitle>Low tech, High Life</itunes:subtitle><itunes:image href="https://alvarmaciel.github.io/media/lento_es_normal/baja_alta_intensidad/featured_hu_98993d28c9ec0e31.jpg"/></item><item><title>Ciberseguridad para todos #2</title><link>https://alvarmaciel.github.io/media/lento_es_normal/ciberseguridad_para_todos_2/</link><guid isPermaLink="true">https://alvarmaciel.github.io/media/lento_es_normal/ciberseguridad_para_todos_2/</guid><pubDate>Wed, 11 Jun 2025 00:00:00 +0000</pubDate><description>Como andar seguros por la Internet</description><content:encoded><![CDATA[<div class="archive-audio-player">
+<p>Pd: perdimos el audio, asi que lo que se charló en la radio, ahi quedó. En ese momento y en estas notas finales a las que por decision no les pasé el corrector, ni lo filtré por chatgpt para que me corrija la gramática. Unas relecturas y a la calle.</p>]]></content:encoded><itunes:title>Baja intensidad tecnológica, alta intensidad de vida</itunes:title><itunes:author>Alvar</itunes:author><itunes:explicit>no</itunes:explicit><itunes:summary>Low Tech, High Life</itunes:summary><itunes:subtitle>Low tech, High Life</itunes:subtitle><itunes:image href="https://alvarmaciel.github.io/media/lento_es_normal/baja_alta_intensidad/featured_hu_98993d28c9ec0e31.jpg"/></item><item><title>Ciberseguridad para todos #2</title><link>https://alvarmaciel.github.io/media/lento_es_normal/ciberseguridad_para_todos_2/</link><guid isPermaLink="true">https://alvarmaciel.github.io/media/lento_es_normal/ciberseguridad_para_todos_2/</guid><pubDate>Wed, 11 Jun 2025 00:00:00 +0000</pubDate><description>Como andar seguros por la Internet</description><content:encoded><![CDATA[<p class="text-sm text-neutral-500 dark:text-neutral-400">
+  
+    Emitido el <time datetime="2025-06-11">11 de junio de 2025</time> ·
+  
+  Publicado el <time datetime="2025-06-11">11 de junio de 2025</time>.
+</p>
+
+<p>Dejo en este post una lista de vpn gratuitas, pagas y tailscale.</p>
+<div class="archive-audio-player">
   <iframe
     src="https://archive.org/embed/lento-es-normal-miercoles-11-6-25"
     width="100%"
@@ -1609,7 +1782,19 @@ Ni que hablar que lo mismo podemos hacer con la música. Bajar, guardar, escucha
 }
 </style>
 
-<p>Dejo en este post una lista de vpn gratuitas, pagas y tailscale.</p>
+<p>Podcast disponible en:</p>
+<div style="display:flex;gap:1rem;flex-wrap:wrap;justify-content:center;align-items:center;">
+<a href="https://archive.org/details/@amaciel" rel="noopener noreferrer" target="_blank">
+  <img class="nozoom" src="https://alvarmaciel.github.io/images/internet-archive-podcast-badge.svg" alt="Escuchalo en Internet Archive" width="165" height="40">
+</a> |
+<a href="https://open.spotify.com/show/5hJVg8ZiQIfBk8hHxNlpOS" rel="noopener noreferrer" target="_blank">
+  <img class="nozoom" src="https://alvarmaciel.github.io/images/spotify-podcast-badge.svg" alt="Escuchalo en Spotify" width="165" height="40">
+</a> |
+<a href="https://alvarmaciel.github.io/media/lento_es_normal/index.xml" rel="noopener noreferrer" target="_blank">
+  <img class="nozoom" src="https://alvarmaciel.github.io/images/rss-podcast-badge.svg" alt="Conectalo a tu reproductor (RSS)" width="165" height="40">
+</a>
+</div>
+
 
 <h3 class="relative group">VPN Gratuitas (con limitaciones)
     <div id="vpn-gratuitas-con-limitaciones" class="anchor"></div>
@@ -1659,7 +1844,15 @@ Ni que hablar que lo mismo podemos hacer con la música. Bajar, guardar, escucha
 <li><em>Streaming</em> → NordVPN/ExpressVPN.</li>
 <li><em>Redes privadas/autohospedado</em> → <strong>Tailscale</strong>.</li>
 <li><em>Pruebas rápidas</em> → ProtonVPN.</li>
-</ul>]]></content:encoded><itunes:title>Ciberseguridad para todos #2</itunes:title><itunes:author>Alvar</itunes:author><itunes:explicit>no</itunes:explicit><itunes:summary>Como andar seguros por la Internet</itunes:summary><itunes:subtitle>Como andar seguros por la Internet</itunes:subtitle><enclosure url="https://archive.org/download/lento-es-normal-miercoles-11-6-25/LENTO_ES_NORMAL-MIERCOLES-11-6-25.mp3" length="0" type="audio/mpeg"/></item><item><title>Ciberseguridad para todos #1</title><link>https://alvarmaciel.github.io/media/lento_es_normal/ciberseguridad_para_todos_1/</link><guid isPermaLink="true">https://alvarmaciel.github.io/media/lento_es_normal/ciberseguridad_para_todos_1/</guid><pubDate>Wed, 04 Jun 2025 00:00:00 +0000</pubDate><description>Como andar seguros por la Internet</description><content:encoded><![CDATA[<div class="archive-audio-player">
+</ul>]]></content:encoded><itunes:title>Ciberseguridad para todos #2</itunes:title><itunes:author>Alvar</itunes:author><itunes:explicit>no</itunes:explicit><itunes:summary>Como andar seguros por la Internet</itunes:summary><itunes:subtitle>Como andar seguros por la Internet</itunes:subtitle><itunes:duration>31:58</itunes:duration><enclosure url="https://archive.org/download/lento-es-normal-miercoles-11-6-25/LENTO_ES_NORMAL-MIERCOLES-11-6-25.mp3" length="47230523" type="audio/mpeg"/></item><item><title>Ciberseguridad para todos #1</title><link>https://alvarmaciel.github.io/media/lento_es_normal/ciberseguridad_para_todos_1/</link><guid isPermaLink="true">https://alvarmaciel.github.io/media/lento_es_normal/ciberseguridad_para_todos_1/</guid><pubDate>Wed, 04 Jun 2025 00:00:00 +0000</pubDate><description>Como andar seguros por la Internet</description><content:encoded><![CDATA[<p class="text-sm text-neutral-500 dark:text-neutral-400">
+  
+    Emitido el <time datetime="2025-06-04">4 de junio de 2025</time> ·
+  
+  Publicado el <time datetime="2025-06-04">4 de junio de 2025</time>.
+</p>
+
+<p>Dejo en este post una lista de gestores de contraseñas, Autenticadores y Llaves biométricas</p>
+<div class="archive-audio-player">
   <iframe
     src="https://archive.org/embed/lento-es-normal-miercoles-4-6-25"
     width="100%"
@@ -1695,7 +1888,19 @@ Ni que hablar que lo mismo podemos hacer con la música. Bajar, guardar, escucha
 }
 </style>
 
-<p>Dejo en este post una lista de gestores de contraseñas, Autenticadores y Llaves biométricas</p>
+<p>Podcast disponible en:</p>
+<div style="display:flex;gap:1rem;flex-wrap:wrap;justify-content:center;align-items:center;">
+<a href="https://archive.org/details/@amaciel" rel="noopener noreferrer" target="_blank">
+  <img class="nozoom" src="https://alvarmaciel.github.io/images/internet-archive-podcast-badge.svg" alt="Escuchalo en Internet Archive" width="165" height="40">
+</a> |
+<a href="https://open.spotify.com/show/5hJVg8ZiQIfBk8hHxNlpOS" rel="noopener noreferrer" target="_blank">
+  <img class="nozoom" src="https://alvarmaciel.github.io/images/spotify-podcast-badge.svg" alt="Escuchalo en Spotify" width="165" height="40">
+</a> |
+<a href="https://alvarmaciel.github.io/media/lento_es_normal/index.xml" rel="noopener noreferrer" target="_blank">
+  <img class="nozoom" src="https://alvarmaciel.github.io/images/rss-podcast-badge.svg" alt="Conectalo a tu reproductor (RSS)" width="165" height="40">
+</a>
+</div>
+
 
 <h2 class="relative group">Gestores de contraseñas
     <div id="gestores-de-contraseñas" class="anchor"></div>
@@ -1867,7 +2072,14 @@ Ni que hablar que lo mismo podemos hacer con la música. Bajar, guardar, escucha
 <li><a href="https://www.ftsafe.com/Products/FIDO/Bio"  target="_blank" rel="noreferrer">Feitian BioPass K26/K27</a></li>
 <li><a href="https://store.google.com/product/titan_security_key"  target="_blank" rel="noreferrer">Google Titan Security Key</a></li>
 </ul>
-<p>Podés escucharlo también desde <a href="https://archive.org/details/lento-es-normal-miercoles-4-6-25"  target="_blank" rel="noreferrer">archive.org</a>.</p>]]></content:encoded><itunes:title>Ciberseguridad para todos #1</itunes:title><itunes:author>Alvar</itunes:author><itunes:explicit>no</itunes:explicit><itunes:summary>Como andar seguros por la Internet</itunes:summary><itunes:subtitle>Como andar seguros por la Internet</itunes:subtitle><enclosure url="https://archive.org/download/lento-es-normal-miercoles-4-6-25/LENTO_ES_NORMAL_MIERCOLES-4-6-25.mp3" length="0" type="audio/mpeg"/></item><item><title>Soberanía Cognitiva Toma #1</title><link>https://alvarmaciel.github.io/media/lento_es_normal/soberania_cognitiva_toma_1/</link><guid isPermaLink="true">https://alvarmaciel.github.io/media/lento_es_normal/soberania_cognitiva_toma_1/</guid><pubDate>Wed, 28 May 2025 00:00:00 +0000</pubDate><description>Sobre una crísis personal y colectiva. Y una salida.</description><content:encoded><![CDATA[<div class="archive-audio-player">
+<p>Podés escucharlo también desde <a href="https://archive.org/details/lento-es-normal-miercoles-4-6-25"  target="_blank" rel="noreferrer">archive.org</a>.</p>]]></content:encoded><itunes:title>Ciberseguridad para todos #1</itunes:title><itunes:author>Alvar</itunes:author><itunes:explicit>no</itunes:explicit><itunes:summary>Como andar seguros por la Internet</itunes:summary><itunes:subtitle>Como andar seguros por la Internet</itunes:subtitle><itunes:duration>38:04</itunes:duration><enclosure url="https://archive.org/download/lento-es-normal-miercoles-4-6-25/LENTO_ES_NORMAL_MIERCOLES-4-6-25.mp3" length="57081080" type="audio/mpeg"/></item><item><title>Soberanía Cognitiva Toma #1</title><link>https://alvarmaciel.github.io/media/lento_es_normal/soberania_cognitiva_toma_1/</link><guid isPermaLink="true">https://alvarmaciel.github.io/media/lento_es_normal/soberania_cognitiva_toma_1/</guid><pubDate>Wed, 28 May 2025 00:00:00 +0000</pubDate><description>Sobre una crísis personal y colectiva. Y una salida.</description><content:encoded><![CDATA[<p class="text-sm text-neutral-500 dark:text-neutral-400">
+  
+    Emitido el <time datetime="2025-05-28">28 de mayo de 2025</time> ·
+  
+  Publicado el <time datetime="2025-05-28">28 de mayo de 2025</time>.
+</p>
+
+<div class="archive-audio-player">
   <iframe
     src="https://archive.org/embed/lento-es-normal-miercoles-28-5-25"
     width="100%"
@@ -1903,9 +2115,28 @@ Ni que hablar que lo mismo podemos hacer con la música. Bajar, guardar, escucha
 }
 </style>
 
+<p>Podcast disponible en:</p>
+<div style="display:flex;gap:1rem;flex-wrap:wrap;justify-content:center;align-items:center;">
+<a href="https://archive.org/details/@amaciel" rel="noopener noreferrer" target="_blank">
+  <img class="nozoom" src="https://alvarmaciel.github.io/images/internet-archive-podcast-badge.svg" alt="Escuchalo en Internet Archive" width="165" height="40">
+</a> |
+<a href="https://open.spotify.com/show/5hJVg8ZiQIfBk8hHxNlpOS" rel="noopener noreferrer" target="_blank">
+  <img class="nozoom" src="https://alvarmaciel.github.io/images/spotify-podcast-badge.svg" alt="Escuchalo en Spotify" width="165" height="40">
+</a> |
+<a href="https://alvarmaciel.github.io/media/lento_es_normal/index.xml" rel="noopener noreferrer" target="_blank">
+  <img class="nozoom" src="https://alvarmaciel.github.io/images/rss-podcast-badge.svg" alt="Conectalo a tu reproductor (RSS)" width="165" height="40">
+</a>
+</div>
+
 <p><a href="https://www.cuatroveintiuno.com/soberania-cognitiva-introduccion-autonomia-psiquica/"  target="_blank" rel="noreferrer">Para leer mas, este es el artículo de 421 sbre soberanía cognitiva</a></p>
-<p>Podés escucharlo también desde <a href="https://archive.org/details/lento-es-normal-miercoles-28-5-25"  target="_blank" rel="noreferrer">archive.org</a>.</p>
-]]></content:encoded><itunes:title>Soberanía Cognitiva Toma #1</itunes:title><itunes:author>Alvar</itunes:author><itunes:explicit>no</itunes:explicit><itunes:summary>Sobre una crísis personal y colectiva. Y una salida.</itunes:summary><itunes:subtitle>Sobre una crísis personal y colectiva. Y una salida.</itunes:subtitle><enclosure url="https://archive.org/download/lento-es-normal-miercoles-28-5-25/LENTO_ES_NORMAL-MIERCOLES-28-5-25.mp3" length="0" type="audio/mpeg"/></item><item><title>confundidos y aturdidos</title><link>https://alvarmaciel.github.io/media/lento_es_normal/confundidos_y_aturdidos/</link><guid isPermaLink="true">https://alvarmaciel.github.io/media/lento_es_normal/confundidos_y_aturdidos/</guid><pubDate>Wed, 21 May 2025 00:00:00 +0000</pubDate><description>Charla sobre el estado de la tecnología y como impacta en nostros.</description><content:encoded><![CDATA[<div class="archive-audio-player">
+]]></content:encoded><itunes:title>Soberanía Cognitiva Toma #1</itunes:title><itunes:author>Alvar</itunes:author><itunes:explicit>no</itunes:explicit><itunes:summary>Sobre una crísis personal y colectiva. Y una salida.</itunes:summary><itunes:subtitle>Sobre una crísis personal y colectiva. Y una salida.</itunes:subtitle><itunes:duration>7:54</itunes:duration><enclosure url="https://archive.org/download/lento-es-normal-miercoles-28-5-25/LENTO_ES_NORMAL-MIERCOLES-28-5-25.mp3" length="12521112" type="audio/mpeg"/></item><item><title>confundidos y aturdidos</title><link>https://alvarmaciel.github.io/media/lento_es_normal/confundidos_y_aturdidos/</link><guid isPermaLink="true">https://alvarmaciel.github.io/media/lento_es_normal/confundidos_y_aturdidos/</guid><pubDate>Wed, 21 May 2025 00:00:00 +0000</pubDate><description>Charla sobre el estado de la tecnología y como impacta en nostros.</description><content:encoded><![CDATA[<p class="text-sm text-neutral-500 dark:text-neutral-400">
+  
+    Emitido el <time datetime="2025-05-21">21 de mayo de 2025</time> ·
+  
+  Publicado el <time datetime="2025-05-21">21 de mayo de 2025</time>.
+</p>
+
+<div class="archive-audio-player">
   <iframe
     src="https://archive.org/embed/lento-es-normal-miercoles-21-5-25"
     width="100%"
@@ -1941,10 +2172,29 @@ Ni que hablar que lo mismo podemos hacer con la música. Bajar, guardar, escucha
 }
 </style>
 
-<p>Podés escucharlo también desde <a href="https://archive.org/details/lento-es-normal-miercoles-21-5-25"  target="_blank" rel="noreferrer">archive.org</a>.</p>
-]]></content:encoded><itunes:title>confundidos y aturdidos</itunes:title><itunes:author>Alvar</itunes:author><itunes:explicit>no</itunes:explicit><itunes:summary>Charla sobre el estado de la tecnología y como impacta en nostros.</itunes:summary><itunes:subtitle>Charla sobre el estado de la tecnología y como impacta en nosotros</itunes:subtitle><enclosure url="https://archive.org/download/lento-es-normal-miercoles-21-5-25/LENTO_ES_%20NORMAL-MIERCOLES-21-5-25.mp3" length="0" type="audio/mpeg"/></item><item><title>Sobre Cibercirujas y la obsolescencia programada</title><link>https://alvarmaciel.github.io/media/lento_es_normal/sobre_cibercirujas_y_la_obsolescencia_programada/</link><guid isPermaLink="true">https://alvarmaciel.github.io/media/lento_es_normal/sobre_cibercirujas_y_la_obsolescencia_programada/</guid><pubDate>Wed, 30 Apr 2025 00:00:00 +0000</pubDate><description>Columna grabada, había dolor de muelas y previa al dentista. Hablamos un poco de obsolescencia programada y Cibercirujas</description><content:encoded><![CDATA[<div class="archive-audio-player">
+<p>Podcast disponible en:</p>
+<div style="display:flex;gap:1rem;flex-wrap:wrap;justify-content:center;align-items:center;">
+<a href="https://archive.org/details/@amaciel" rel="noopener noreferrer" target="_blank">
+  <img class="nozoom" src="https://alvarmaciel.github.io/images/internet-archive-podcast-badge.svg" alt="Escuchalo en Internet Archive" width="165" height="40">
+</a> |
+<a href="https://open.spotify.com/show/5hJVg8ZiQIfBk8hHxNlpOS" rel="noopener noreferrer" target="_blank">
+  <img class="nozoom" src="https://alvarmaciel.github.io/images/spotify-podcast-badge.svg" alt="Escuchalo en Spotify" width="165" height="40">
+</a> |
+<a href="https://alvarmaciel.github.io/media/lento_es_normal/index.xml" rel="noopener noreferrer" target="_blank">
+  <img class="nozoom" src="https://alvarmaciel.github.io/images/rss-podcast-badge.svg" alt="Conectalo a tu reproductor (RSS)" width="165" height="40">
+</a>
+</div>
+
+]]></content:encoded><itunes:title>confundidos y aturdidos</itunes:title><itunes:author>Alvar</itunes:author><itunes:explicit>no</itunes:explicit><itunes:summary>Charla sobre el estado de la tecnología y como impacta en nostros.</itunes:summary><itunes:subtitle>Charla sobre el estado de la tecnología y como impacta en nosotros</itunes:subtitle><itunes:duration>21:17</itunes:duration><enclosure url="https://archive.org/download/lento-es-normal-miercoles-21-5-25/LENTO_ES_%20NORMAL-MIERCOLES-21-5-25.mp3" length="33842496" type="audio/mpeg"/></item><item><title>Sobre Cibercirujas y la obsolescencia programada</title><link>https://alvarmaciel.github.io/media/lento_es_normal/sobre_cibercirujas_y_la_obsolescencia_programada/</link><guid isPermaLink="true">https://alvarmaciel.github.io/media/lento_es_normal/sobre_cibercirujas_y_la_obsolescencia_programada/</guid><pubDate>Wed, 30 Apr 2025 00:00:00 +0000</pubDate><description>Columna grabada, había dolor de muelas y previa al dentista. Hablamos un poco de obsolescencia programada y Cibercirujas</description><content:encoded><![CDATA[<p class="text-sm text-neutral-500 dark:text-neutral-400">
+  
+    Emitido el <time datetime="2025-04-30">30 de abril de 2025</time> ·
+  
+  Publicado el <time datetime="2025-04-30">30 de abril de 2025</time>.
+</p>
+
+<div class="archive-audio-player">
   <iframe
-    src="https://archive.org/embed/lento_es_normal_2025_04_30_202508%22"
+    src="https://archive.org/embed/lento_es_normal_2025_04_30_202508"
     width="100%"
     height="60"
     frameborder="0"
@@ -1954,7 +2204,7 @@ Ni que hablar que lo mismo podemos hacer con la música. Bajar, guardar, escucha
     loading="lazy"
     title="Reproductor de Archive.org"></iframe>
   <p class="archive-audio-link">
-    <a href="https://archive.org/details/lento_es_normal_2025_04_30_202508%22" target="_blank" rel="noopener noreferrer">
+    <a href="https://archive.org/details/lento_es_normal_2025_04_30_202508" target="_blank" rel="noopener noreferrer">
       Ver en Archive.org
     </a>
   </p>
@@ -1978,8 +2228,25 @@ Ni que hablar que lo mismo podemos hacer con la música. Bajar, guardar, escucha
 }
 </style>
 
-<p>Podés escucharlo también desde <a href="https://archive.org/details/lento_es_normal_2025_04_30_202508"  target="_blank" rel="noreferrer">archive.org</a>.</p>
-]]></content:encoded><itunes:title>Sobre Cibercirujas y la obsolescencia programada</itunes:title><itunes:author>Alvar</itunes:author><itunes:explicit>no</itunes:explicit><itunes:summary>Columna grabada, había dolor de muelas y previa al dentista. Hablamos un poco de obsolescencia programada y Cibercirujas</itunes:summary><itunes:subtitle>Columna grabada, había dolor de muelas y previa al dentista. Hablamos un poco de obsolescencia programada y Cibercirujas</itunes:subtitle><enclosure url="https://archive.org/download/lento_es_normal_2025_04_30_202508/lento_es_normal_2025_04_30.mp3" length="0" type="audio/mpeg"/></item><item><title>Sobre Libre Pollo. Soberanía tecnológica y alimentaria</title><link>https://alvarmaciel.github.io/media/lento_es_normal/sobre_libre_pollo/</link><guid isPermaLink="true">https://alvarmaciel.github.io/media/lento_es_normal/sobre_libre_pollo/</guid><pubDate>Fri, 25 Apr 2025 00:00:00 +0000</pubDate><description>Entrevista a Fabricio Puzio de la CTO y AlterMundi sobre LibreIncu incubadora de pollos hecha con soft y hardware libre.</description><content:encoded><![CDATA[<div class="archive-audio-player">
+<p>Podcast disponible en:</p>
+<div style="display:flex;gap:1rem;flex-wrap:wrap;justify-content:center;align-items:center;">
+<a href="https://archive.org/details/@amaciel" rel="noopener noreferrer" target="_blank">
+  <img class="nozoom" src="https://alvarmaciel.github.io/images/internet-archive-podcast-badge.svg" alt="Escuchalo en Internet Archive" width="165" height="40">
+</a> |
+<a href="https://open.spotify.com/show/5hJVg8ZiQIfBk8hHxNlpOS" rel="noopener noreferrer" target="_blank">
+  <img class="nozoom" src="https://alvarmaciel.github.io/images/spotify-podcast-badge.svg" alt="Escuchalo en Spotify" width="165" height="40">
+</a> |
+<a href="https://alvarmaciel.github.io/media/lento_es_normal/index.xml" rel="noopener noreferrer" target="_blank">
+  <img class="nozoom" src="https://alvarmaciel.github.io/images/rss-podcast-badge.svg" alt="Conectalo a tu reproductor (RSS)" width="165" height="40">
+</a>
+</div>
+
+]]></content:encoded><itunes:title>Sobre Cibercirujas y la obsolescencia programada</itunes:title><itunes:author>Alvar</itunes:author><itunes:explicit>no</itunes:explicit><itunes:summary>Columna grabada, había dolor de muelas y previa al dentista. Hablamos un poco de obsolescencia programada y Cibercirujas</itunes:summary><itunes:subtitle>Columna grabada, había dolor de muelas y previa al dentista. Hablamos un poco de obsolescencia programada y Cibercirujas</itunes:subtitle><itunes:duration>6:29</itunes:duration><enclosure url="https://archive.org/download/lento_es_normal_2025_04_30_202508/lento_es_normal_2025_04_30.mp3" length="3109134" type="audio/mpeg"/></item><item><title>Sobre Libre Pollo. Soberanía tecnológica y alimentaria</title><link>https://alvarmaciel.github.io/media/lento_es_normal/sobre_libre_pollo/</link><guid isPermaLink="true">https://alvarmaciel.github.io/media/lento_es_normal/sobre_libre_pollo/</guid><pubDate>Fri, 25 Apr 2025 00:00:00 +0000</pubDate><description>Entrevista a Fabricio Puzio de la CTO y AlterMundi sobre LibreIncu incubadora de pollos hecha con soft y hardware libre.</description><content:encoded><![CDATA[<p class="text-sm text-neutral-500 dark:text-neutral-400">
+  
+  Publicado el <time datetime="2025-04-25">25 de abril de 2025</time>.
+</p>
+
+<div class="archive-audio-player">
   <iframe
     src="https://archive.org/embed/lento-es-normal-miercoles-23-4-25"
     width="100%"
@@ -2015,8 +2282,27 @@ Ni que hablar que lo mismo podemos hacer con la música. Bajar, guardar, escucha
 }
 </style>
 
-<p>Podés escucharlo también desde <a href="https://archive.org/details/lento-es-normal-miercoles-23-4-25"  target="_blank" rel="noreferrer">archive.org</a>.</p>
-]]></content:encoded><itunes:title>Sobre Libre Pollo. Soberanía tecnológica y alimentaria</itunes:title><itunes:author>Alvar</itunes:author><itunes:explicit>no</itunes:explicit><itunes:summary>Entrevista a Fabricio Puzio de la CTO y AlterMundi sobre LibreIncu incubadora de pollos hecha con soft y hardware libre.</itunes:summary><itunes:subtitle>Entrevista a Fabricio Puzio de la CTO y AlterMundi sobre LibreIncu incubadora de pollos hecha con soft y hardware libre.</itunes:subtitle><enclosure url="https://archive.org/download/lento-es-normal-miercoles-23-4-25/LENTO%20ES%20NORMAL%20-%20MIERCOLES%20-%2023-4-25.mp3" length="0" type="audio/mpeg"/></item><item><title>Sobre la IA 2 y cierre del 2024</title><link>https://alvarmaciel.github.io/media/lento_es_normal/sobre_ai_y_cierre_del_anio/</link><guid isPermaLink="true">https://alvarmaciel.github.io/media/lento_es_normal/sobre_ai_y_cierre_del_anio/</guid><pubDate>Tue, 24 Dec 2024 00:00:00 +0000</pubDate><description>Inteligencia Artifical, cierre del año</description><content:encoded><![CDATA[<div class="archive-audio-player">
+<p>Podcast disponible en:</p>
+<div style="display:flex;gap:1rem;flex-wrap:wrap;justify-content:center;align-items:center;">
+<a href="https://archive.org/details/@amaciel" rel="noopener noreferrer" target="_blank">
+  <img class="nozoom" src="https://alvarmaciel.github.io/images/internet-archive-podcast-badge.svg" alt="Escuchalo en Internet Archive" width="165" height="40">
+</a> |
+<a href="https://open.spotify.com/show/5hJVg8ZiQIfBk8hHxNlpOS" rel="noopener noreferrer" target="_blank">
+  <img class="nozoom" src="https://alvarmaciel.github.io/images/spotify-podcast-badge.svg" alt="Escuchalo en Spotify" width="165" height="40">
+</a> |
+<a href="https://alvarmaciel.github.io/media/lento_es_normal/index.xml" rel="noopener noreferrer" target="_blank">
+  <img class="nozoom" src="https://alvarmaciel.github.io/images/rss-podcast-badge.svg" alt="Conectalo a tu reproductor (RSS)" width="165" height="40">
+</a>
+</div>
+
+]]></content:encoded><itunes:title>Sobre Libre Pollo. Soberanía tecnológica y alimentaria</itunes:title><itunes:author>Alvar</itunes:author><itunes:explicit>no</itunes:explicit><itunes:summary>Entrevista a Fabricio Puzio de la CTO y AlterMundi sobre LibreIncu incubadora de pollos hecha con soft y hardware libre.</itunes:summary><itunes:subtitle>Entrevista a Fabricio Puzio de la CTO y AlterMundi sobre LibreIncu incubadora de pollos hecha con soft y hardware libre.</itunes:subtitle><itunes:duration>23:42</itunes:duration><enclosure url="https://archive.org/download/lento-es-normal-miercoles-23-4-25/LENTO%20ES%20NORMAL%20-%20MIERCOLES%20-%2023-4-25.mp3" length="41201264" type="audio/mpeg"/></item><item><title>Sobre la IA 2 y cierre del 2024</title><link>https://alvarmaciel.github.io/media/lento_es_normal/sobre_ai_y_cierre_del_anio/</link><guid isPermaLink="true">https://alvarmaciel.github.io/media/lento_es_normal/sobre_ai_y_cierre_del_anio/</guid><pubDate>Tue, 24 Dec 2024 00:00:00 +0000</pubDate><description>Inteligencia Artifical, cierre del año</description><content:encoded><![CDATA[<p class="text-sm text-neutral-500 dark:text-neutral-400">
+  
+    Emitido el <time datetime="2024-12-20">20 de diciembre de 2024</time> ·
+  
+  Publicado el <time datetime="2024-12-24">24 de diciembre de 2024</time>.
+</p>
+
+<div class="archive-audio-player">
   <iframe
     src="https://archive.org/embed/lento-es-normal-viernes-20-12-24"
     width="100%"
@@ -2052,8 +2338,27 @@ Ni que hablar que lo mismo podemos hacer con la música. Bajar, guardar, escucha
 }
 </style>
 
-<p>Podés escucharlo también desde <a href="https://archive.org/details/lento-es-normal-viernes-20-12-24"  target="_blank" rel="noreferrer">archive.org</a>.</p>
-]]></content:encoded><itunes:title>Sobre la IA 2 y cierre del 2024</itunes:title><itunes:author>Alvar</itunes:author><itunes:explicit>no</itunes:explicit><itunes:summary>Inteligencia Artifical, cierre del año</itunes:summary><itunes:subtitle>Inteligencia Artifical, cierre del año</itunes:subtitle><enclosure url="https://archive.org/download/lento-es-normal-viernes-20-12-24/LENTO%20ES%20NORMAL%20VIERNES%2020-12-24.mp3" length="0" type="audio/mpeg"/></item><item><title>Sobre las cookies</title><link>https://alvarmaciel.github.io/media/lento_es_normal/sobre_las_cookies/</link><guid isPermaLink="true">https://alvarmaciel.github.io/media/lento_es_normal/sobre_las_cookies/</guid><pubDate>Fri, 30 Aug 2024 00:00:00 +0000</pubDate><description>Reflexión sobre qué aceptamos cuando navegamos, con audio desde archive.org</description><content:encoded><![CDATA[<div class="archive-audio-player">
+<p>Podcast disponible en:</p>
+<div style="display:flex;gap:1rem;flex-wrap:wrap;justify-content:center;align-items:center;">
+<a href="https://archive.org/details/@amaciel" rel="noopener noreferrer" target="_blank">
+  <img class="nozoom" src="https://alvarmaciel.github.io/images/internet-archive-podcast-badge.svg" alt="Escuchalo en Internet Archive" width="165" height="40">
+</a> |
+<a href="https://open.spotify.com/show/5hJVg8ZiQIfBk8hHxNlpOS" rel="noopener noreferrer" target="_blank">
+  <img class="nozoom" src="https://alvarmaciel.github.io/images/spotify-podcast-badge.svg" alt="Escuchalo en Spotify" width="165" height="40">
+</a> |
+<a href="https://alvarmaciel.github.io/media/lento_es_normal/index.xml" rel="noopener noreferrer" target="_blank">
+  <img class="nozoom" src="https://alvarmaciel.github.io/images/rss-podcast-badge.svg" alt="Conectalo a tu reproductor (RSS)" width="165" height="40">
+</a>
+</div>
+
+]]></content:encoded><itunes:title>Sobre la IA 2 y cierre del 2024</itunes:title><itunes:author>Alvar</itunes:author><itunes:explicit>no</itunes:explicit><itunes:summary>Inteligencia Artifical, cierre del año</itunes:summary><itunes:subtitle>Inteligencia Artifical, cierre del año</itunes:subtitle><itunes:duration>23:58</itunes:duration><enclosure url="https://archive.org/download/lento-es-normal-viernes-20-12-24/LENTO%20ES%20NORMAL%20VIERNES%2020-12-24.mp3" length="37415907" type="audio/mpeg"/></item><item><title>Sobre las cookies</title><link>https://alvarmaciel.github.io/media/lento_es_normal/sobre_las_cookies/</link><guid isPermaLink="true">https://alvarmaciel.github.io/media/lento_es_normal/sobre_las_cookies/</guid><pubDate>Fri, 30 Aug 2024 00:00:00 +0000</pubDate><description>Reflexión sobre qué aceptamos cuando navegamos, con audio desde archive.org</description><content:encoded><![CDATA[<p class="text-sm text-neutral-500 dark:text-neutral-400">
+  
+    Emitido el <time datetime="2024-08-30">30 de agosto de 2024</time> ·
+  
+  Publicado el <time datetime="2024-08-30">30 de agosto de 2024</time>.
+</p>
+
+<div class="archive-audio-player">
   <iframe
     src="https://archive.org/embed/columna-30-de-agosto-lento-es-normal"
     width="100%"
@@ -2089,8 +2394,27 @@ Ni que hablar que lo mismo podemos hacer con la música. Bajar, guardar, escucha
 }
 </style>
 
-<p>Podés escucharlo también desde <a href="https://archive.org/details/columna-30-de-agosto-lento-es-normal"  target="_blank" rel="noreferrer">archive.org</a>.</p>
-]]></content:encoded><itunes:title>Sobre las cookies</itunes:title><itunes:author>Alvar</itunes:author><itunes:explicit>no</itunes:explicit><itunes:summary>Reflexión sobre qué aceptamos cuando navegamos, con audio desde archive.org</itunes:summary><itunes:subtitle>Qué autorizamos y por qué</itunes:subtitle><enclosure url="https://archive.org/download/columna-30-de-agosto-lento-es-normal/Columna%2030%20de%20agosto%20lento%20es%20normal.m4a" length="0" type="audio/x-m4a"/></item><item><title>Sobre el grooming</title><link>https://alvarmaciel.github.io/media/lento_es_normal/sobre_el_grooming/</link><guid isPermaLink="true">https://alvarmaciel.github.io/media/lento_es_normal/sobre_el_grooming/</guid><pubDate>Sun, 14 Jul 2024 00:00:00 +0000</pubDate><description>Entrevista en Radio San Javier</description><content:encoded><![CDATA[<div class="archive-audio-player">
+<p>Podcast disponible en:</p>
+<div style="display:flex;gap:1rem;flex-wrap:wrap;justify-content:center;align-items:center;">
+<a href="https://archive.org/details/@amaciel" rel="noopener noreferrer" target="_blank">
+  <img class="nozoom" src="https://alvarmaciel.github.io/images/internet-archive-podcast-badge.svg" alt="Escuchalo en Internet Archive" width="165" height="40">
+</a> |
+<a href="https://open.spotify.com/show/5hJVg8ZiQIfBk8hHxNlpOS" rel="noopener noreferrer" target="_blank">
+  <img class="nozoom" src="https://alvarmaciel.github.io/images/spotify-podcast-badge.svg" alt="Escuchalo en Spotify" width="165" height="40">
+</a> |
+<a href="https://alvarmaciel.github.io/media/lento_es_normal/index.xml" rel="noopener noreferrer" target="_blank">
+  <img class="nozoom" src="https://alvarmaciel.github.io/images/rss-podcast-badge.svg" alt="Conectalo a tu reproductor (RSS)" width="165" height="40">
+</a>
+</div>
+
+]]></content:encoded><itunes:title>Sobre las cookies</itunes:title><itunes:author>Alvar</itunes:author><itunes:explicit>no</itunes:explicit><itunes:summary>Reflexión sobre qué aceptamos cuando navegamos, con audio desde archive.org</itunes:summary><itunes:subtitle>Qué autorizamos y por qué</itunes:subtitle><itunes:duration>8:32</itunes:duration><enclosure url="https://archive.org/download/columna-30-de-agosto-lento-es-normal/Columna%2030%20de%20agosto%20lento%20es%20normal.m4a" length="8392746" type="audio/mp4"/></item><item><title>Sobre el grooming</title><link>https://alvarmaciel.github.io/media/lento_es_normal/sobre_el_grooming/</link><guid isPermaLink="true">https://alvarmaciel.github.io/media/lento_es_normal/sobre_el_grooming/</guid><pubDate>Sun, 14 Jul 2024 00:00:00 +0000</pubDate><description>Entrevista en Radio San Javier</description><content:encoded><![CDATA[<p class="text-sm text-neutral-500 dark:text-neutral-400">
+  
+    Emitido el <time datetime="2024-07-14">14 de julio de 2024</time> ·
+  
+  Publicado el <time datetime="2024-07-14">14 de julio de 2024</time>.
+</p>
+
+<div class="archive-audio-player">
   <iframe
     src="https://archive.org/embed/piso-alvar-maciel-por-grooming-con-separador"
     width="100%"
@@ -2126,5 +2450,17 @@ Ni que hablar que lo mismo podemos hacer con la música. Bajar, guardar, escucha
 }
 </style>
 
-<p>Podés escucharlo también desde <a href="https://archive.org/details/piso-alvar-maciel-por-grooming-con-separador"  target="_blank" rel="noreferrer">archive.org</a>.</p>
-]]></content:encoded><itunes:title>Sobre el grooming</itunes:title><itunes:author>Alvar</itunes:author><itunes:explicit>no</itunes:explicit><itunes:summary>Entrevista en Radio San Javier</itunes:summary><itunes:subtitle>Entrevista en Radio San Javier</itunes:subtitle><enclosure url="https://archive.org/download/piso-alvar-maciel-por-grooming-con-separador/PISO%20Alvar%20Maciel%20por%20grooming%20-con%20separador.mp3" length="0" type="audio/mpeg"/></item></channel></rss>
+<p>Podcast disponible en:</p>
+<div style="display:flex;gap:1rem;flex-wrap:wrap;justify-content:center;align-items:center;">
+<a href="https://archive.org/details/@amaciel" rel="noopener noreferrer" target="_blank">
+  <img class="nozoom" src="https://alvarmaciel.github.io/images/internet-archive-podcast-badge.svg" alt="Escuchalo en Internet Archive" width="165" height="40">
+</a> |
+<a href="https://open.spotify.com/show/5hJVg8ZiQIfBk8hHxNlpOS" rel="noopener noreferrer" target="_blank">
+  <img class="nozoom" src="https://alvarmaciel.github.io/images/spotify-podcast-badge.svg" alt="Escuchalo en Spotify" width="165" height="40">
+</a> |
+<a href="https://alvarmaciel.github.io/media/lento_es_normal/index.xml" rel="noopener noreferrer" target="_blank">
+  <img class="nozoom" src="https://alvarmaciel.github.io/images/rss-podcast-badge.svg" alt="Conectalo a tu reproductor (RSS)" width="165" height="40">
+</a>
+</div>
+
+]]></content:encoded><itunes:title>Sobre el grooming</itunes:title><itunes:author>Alvar</itunes:author><itunes:explicit>no</itunes:explicit><itunes:summary>Entrevista en Radio San Javier</itunes:summary><itunes:subtitle>Entrevista en Radio San Javier</itunes:subtitle><itunes:duration>24:09</itunes:duration><enclosure url="https://archive.org/download/piso-alvar-maciel-por-grooming-con-separador/PISO%20Alvar%20Maciel%20por%20grooming%20-con%20separador.mp3" length="21421470" type="audio/mpeg"/></item></channel></rss>
