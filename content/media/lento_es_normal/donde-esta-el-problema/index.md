@@ -1,13 +1,12 @@
 ---
 title: "¿Qué pasa con los viejos?"
-date: "2026-12-29"
+date: "2026-12-30"
 emission_date: "2026-06-17"
 description: "La Tecnología como Espejo de Nuestras Decisiones"
 rss_description: "La Tecnología como Espejo de Nuestras Decisiones"
 duration: "18:01"
 featureimage: "featured.jpg"
-draft: true
-# TODO: agregá las etiquetas específicas del episodio.
+draft: false
 tags: ["radio"]
 categories: ["lento es normal"]
 archive:
