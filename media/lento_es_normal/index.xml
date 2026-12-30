@@ -1,4 +1,205 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"><channel><title>Lento es normal</title><link>https://alvarmaciel.github.io/media/lento_es_normal/</link><description>Lento es normal: una columna sobre tecnología, cultura y vida cotidiana. Miércoles 10 AM por Radio San Javier 89.3Mhz</description><language>es</language><generator>Hugo</generator><lastBuildDate>Wed, 30 Dec 2026 09:49:03 +0000</lastBuildDate><atom:link href="https://alvarmaciel.github.io/media/lento_es_normal/index.xml" rel="self" type="application/rss+xml"/><itunes:type>episodic</itunes:type><itunes:author>Alvar</itunes:author><itunes:summary>Lento es normal: una columna sobre tecnología, cultura y vida cotidiana. Miércoles 10 AM por Radio San Javier 89.3Mhz</itunes:summary><itunes:explicit>no</itunes:explicit><itunes:category text="Technology"/><itunes:owner><itunes:name>Alvar</itunes:name><itunes:email>alvarmaciel@gmail.com</itunes:email></itunes:owner><itunes:image href="https://alvarmaciel.github.io/images/con_compu.png"/><image><url>https://alvarmaciel.github.io/images/con_compu.png</url><title>Lento es normal</title><link>https://alvarmaciel.github.io/media/lento_es_normal/</link></image><item><title>¿Qué pasa con los viejos?</title><link>https://alvarmaciel.github.io/media/lento_es_normal/donde-esta-el-problema/</link><guid isPermaLink="true">https://alvarmaciel.github.io/media/lento_es_normal/donde-esta-el-problema/</guid><pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate><description>La Tecnología como Espejo de Nuestras Decisiones</description><content:encoded><![CDATA[<p>A veces pienso que nos entregamos a las distracciones porque hacernos cargo de
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"><channel><title>Lento es normal</title><link>https://alvarmaciel.github.io/media/lento_es_normal/</link><description>Lento es normal: una columna sobre tecnología, cultura y vida cotidiana. Miércoles 10 AM por Radio San Javier 89.3Mhz</description><language>es</language><generator>Hugo</generator><lastBuildDate>Wed, 30 Dec 2026 10:28:57 +0000</lastBuildDate><atom:link href="https://alvarmaciel.github.io/media/lento_es_normal/index.xml" rel="self" type="application/rss+xml"/><itunes:type>episodic</itunes:type><itunes:author>Alvar</itunes:author><itunes:summary>Lento es normal: una columna sobre tecnología, cultura y vida cotidiana. Miércoles 10 AM por Radio San Javier 89.3Mhz</itunes:summary><itunes:explicit>no</itunes:explicit><itunes:category text="Technology"/><itunes:owner><itunes:name>Alvar</itunes:name><itunes:email>alvarmaciel@gmail.com</itunes:email></itunes:owner><itunes:image href="https://alvarmaciel.github.io/images/con_compu.png"/><image><url>https://alvarmaciel.github.io/images/con_compu.png</url><title>Lento es normal</title><link>https://alvarmaciel.github.io/media/lento_es_normal/</link></image><item><title>18 años</title><link>https://alvarmaciel.github.io/media/lento_es_normal/18-anos/</link><guid isPermaLink="true">https://alvarmaciel.github.io/media/lento_es_normal/18-anos/</guid><pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate><description>A veces me siento como esos dibujos animados de personajes que se lanzan al espacio y quedan pegados a sus asientos. Incapaces de tomar los mandos, pero sometidos a las fuerzas del vehículo en movimiento.</description><content:encoded><![CDATA[<p>A veces me siento como esos dibujos animados de personajes que se lanzan al espacio y quedan pegados a sus asientos. Incapaces de tomar los mandos, pero sometidos a las fuerzas del vehículo en movimiento.</p>
+<div class="archive-audio-player">
+  <iframe
+    src="https://archive.org/embed/lento-es-normal-26-07-08"
+    width="100%"
+    height="60"
+    frameborder="0"
+    webkitallowfullscreen="true"
+    mozallowfullscreen="true"
+    allowfullscreen
+    loading="lazy"
+    title="Reproductor de Archive.org"></iframe>
+  <p class="archive-audio-link">
+    <a href="https://archive.org/details/lento-es-normal-26-07-08" target="_blank" rel="noopener noreferrer">
+      Ver en Archive.org
+    </a>
+  </p>
+</div>
+
+<style>
+.archive-audio-player {
+  margin: 1rem 0;
+  padding: 0.6rem;
+  border: 1px solid #3f3f46;
+  border-radius: 10px;
+  background: rgba(24,24,27,0.55);
+}
+.archive-audio-player iframe {
+  display: block;
+  border-radius: 6px;
+}
+.archive-audio-link {
+  margin: 0.35rem 0 0;
+  font-size: 0.8rem;
+}
+</style>
+
+<p>Ayer Eva, mi hija, cumplió 18 años y no puedo negar que me afectó. una mezcla de alegría y tristeza se colaron por el día y no podía evitar ponerme nostalgioso o de mínima memorioso. Parece ayer que la tenía a upa y la revolaba por los aires y hoy ya se sienta a discutir y tensionar muchas de las cosas que charlamos acá mismo en la columna.</p>
+<p>Y pensando en eso me puse a repasar que pasó en estos dieciocho años en relación a la tecnología. A diferencia de la crianza de mis hijos, donde tengo la sensación de que cada etapa nos preparaba para la siguiente, las cosas cambiaban, cambian. Y de alguna forma podemos ver un hacia donde, aunque ese dónde sea acá nomás.</p>
+<p>En el campo tecnológico las sensación es de una aceleración creciente.
+¿Pero que es la aceleración? En física, la aceleración es una magnitud derivada vectorial que nos indica la variación de velocidad por unidad de tiempo.
+Magnitud es como representamos una cantidad, cuanto en este caso. Vectorial, nos dá idea de dirección, de sentido, hacia donde. y la velocidad es el cambio de posición de un objeto en relación al tiempo.
+En definitiva, la aceleración es cuanto cambia el movimiento de algo en una dirección en un un tiempo determinado.
+Y en el campo tecnológico esos cuantos son muchos y la dirección no la vislumbro y los cambios parecen darse en tiempos cada vez más cortos.</p>
+<p>A veces me siento como esos dibujos animados de personajes que se lanzan al espacio y quedan pegados a sus asientos. Incapaces de tomar los mandos, pero sometidos a las fuerzas del vehículo en movimiento.</p>
+<p>Mucho cambió en el panorama técnico tecnológico durante estos 18 años. Hoy voy a hacer un repaso de eso avances y los cambios que supusieron. No se muy bien hacia donde vamos pero podríamos al menos saber de donde venimos:</p>
+<p>*** Convenciones</p>
+<ul>
+<li>=[OSS]= :: código abierto (licencia abierta o pesos abiertos según el caso).</li>
+<li>=[AR]= :: forma o intensidad de adopción particular en Argentina / LatAm.</li>
+<li>Dos ejes cruzan la lista: tecnología de /infraestructura/ (mayormente abierta,
+invisible para el usuario) y tecnología de /consumo/ (mayormente cerrada, lo
+único que el usuario ve). Se combinan aquí en orden cronológico.</li>
+</ul>
+<p>*** 2008–2010 — Cimientos de la nube, lo distribuido y el smartphone
+**** Infraestructura</p>
+<ul>
+<li><em>Git / GitHub</em> (2005 / 2008) — Git es [OSS]; GitHub centraliza la colaboración.
+Cambia el modelo de desarrollo.</li>
+<li><em>Android / AOSP</em> (2008) [OSS] — base del móvil abierto.</li>
+<li><em>Chromium</em> (2008) [OSS] — motor que termina dominando la web (Blink deriva de aquí).</li>
+<li><em>Bitcoin</em> (whitepaper 2008, génesis 2009) [OSS] — primer blockchain funcional.</li>
+<li><em>Node.js</em> (2009) [OSS] — JS en el servidor, event loop.</li>
+<li><em>Go</em> (2009) [OSS] — concurrencia y binarios estáticos; lenguaje de la infra cloud.</li>
+<li><em>Redis</em> (2009) [OSS], <em>MongoDB</em> (2009), <em>Cassandra</em> (2008) [OSS] — ola NoSQL.</li>
+<li><em>Nginx</em> se consolida [OSS].</li>
+<li><em>OpenStack</em> (2010) [OSS] — IaaS abierta.
+**** Consumo</li>
+<li><em>App Store / ecosistema de apps</em> (2008) — el teléfono deja de ser teléfono.
+Habilitador de casi todo lo que sigue.</li>
+<li><em>WhatsApp</em> (2009) [AR] — reemplaza el SMS y buena parte de la llamada. En
+Argentina se vuelve la capa de comunicación por defecto, incluso institucional.</li>
+<li><em>Spotify</em> (2008) — fin de la posesión de música, inicio del acceso por suscripción.</li>
+<li><em>Android barato</em> (2009–2010) — democratiza el smartphone fuera de altos ingresos.</li>
+<li><em>4G / LTE</em> (2010) — hace viable el video y el tiempo real en el bolsillo.</li>
+<li><em>Instagram</em> (2010) — la imagen como lenguaje cotidiano.</li>
+</ul>
+<p>*** 2011–2013 — Datos, contenedores, front reactivo y economía de plataformas
+**** Infraestructura</p>
+<ul>
+<li><em>Kafka</em> (2011, Apache) [OSS] — log distribuido, columna vertebral de streaming.</li>
+<li><em>Elasticsearch</em> (2010) [OSS] — búsqueda / observabilidad.</li>
+<li><em>Ansible</em> (2012) [OSS] — automatización sin agente.</li>
+<li><em>Docker</em> (2013) [OSS] — populariza contenedores Linux (cgroups / namespaces).
+Punto de inflexión operativo.</li>
+<li><em>React</em> (2013) [OSS] — UI declarativa.</li>
+<li><em>Rust</em> madura (1.0 en 2015) [OSS] — seguridad de memoria sin GC.
+**** Consumo</li>
+<li><em>Uber</em> (2009, expansión 2012+) — rehace el transporte urbano y el trabajo por app.</li>
+<li><em>Airbnb</em> (escala 2011+) — cambia alojamiento y turismo.</li>
+<li><em>Netflix streaming + contenido propio</em> (2013, /House of Cards/) — rompe la grilla televisiva.</li>
+<li><em>Nube de consumo</em> — iCloud (2011), Google Drive (2012), Dropbox. Los archivos
+dejan de vivir en un solo dispositivo.</li>
+<li><em>Telegram</em> (2013) [AR] — relevante en momentos de saturación o caída de otras redes.</li>
+</ul>
+<p>*** 2014–2016 — Orquestación, arranque del ML moderno, pagos y voz
+**** Infraestructura</p>
+<ul>
+<li><em>Kubernetes</em> (2014, Google / CNCF) [OSS] — estándar de orquestación.</li>
+<li><em>Terraform</em> (2014, HashiCorp) — IaC. Cambió a licencia BSL en 2023 → fork
+<em>OpenTofu</em> [OSS].</li>
+<li><em>TensorFlow</em> (2015) [OSS] y <em>PyTorch</em> (2016) [OSS] — definen el deep learning práctico.</li>
+<li><em>Let&rsquo;s Encrypt</em> (2015) [OSS] — TLS gratis y automatizado; TLS ubicuo.</li>
+<li><em>Prometheus</em> (2015, CNCF) [OSS] — métricas / monitoreo.</li>
+<li><em>gRPC</em> (2015) [OSS] — RPC sobre HTTP/2.</li>
+<li><em>Ethereum</em> (mainnet 2015) — contratos inteligentes.
+**** Consumo</li>
+<li><em>Pagos móviles / NFC</em> — Apple Pay (2014), luego el ecosistema de wallets.</li>
+<li><em>QR de pago / Mercado Pago</em> [AR] — impacto mayor que las tarjetas contactless.
+Bancariza y digitaliza al pequeño comercio y al informal.</li>
+<li><em>Asistentes de voz</em> (Alexa / Echo, 2014) — la conversación como interfaz doméstica.</li>
+<li><em>Apps de citas mainstream</em> (Tinder 2012→) — reordenan cómo se conoce gente.</li>
+<li><em>Auriculares inalámbricos</em> (AirPods 2016) — normalizan el audio permanente.</li>
+</ul>
+<p>*** 2017–2019 — Transformers, kernel programable, algoritmo y fintech
+**** Infraestructura</p>
+<ul>
+<li><em>Transformer</em> (paper 2017) — arquitectura que habilita todos los LLM posteriores.
+El evento técnico más consecuente del período.</li>
+<li><em>WebAssembly</em> (MVP 2017) — estándar abierto, cómputo portable dentro y fuera del navegador.</li>
+<li><em>eBPF</em> madura — programabilidad del kernel Linux (redes, seguridad, observabilidad).</li>
+<li><em>WireGuard</em> (2017–2020, fusionado al kernel 5.6) [OSS] — VPN moderna, criptografía minimalista.</li>
+<li><em>BERT</em> (2018) [OSS] — NLP preentrenado.</li>
+<li><em>Podman</em> (2019) [OSS] — contenedores sin daemon ni root.</li>
+<li><em>Flutter</em> (2018) [OSS].
+**** Consumo</li>
+<li><em>TikTok</em> (2016–2018) — el feed puramente algorítmico, sin grafo social previo.
+Cambia el modelo de atención de toda la industria.</li>
+<li><em>Neobancos / fintech</em> [AR] — cuentas sin sucursal; la billetera virtual como
+cuenta principal de mucha gente sin banco.</li>
+<li><em>Delivery de todo</em> (Rappi, PedidosYa) [AR] — reconfigura consumo urbano y crea
+una capa de trabajo repartidor.</li>
+<li><em>5G</em> (2019) — más promesa que cambio inmediato de hábito.</li>
+<li><em>Casa conectada</em> (Ring, cámaras, enchufes) — vigilancia y control doméstico de consumo.</li>
+</ul>
+<p>*** 2020–2022 — LLM al público, pesos abiertos y la pandemia como acelerador
+**** Infraestructura</p>
+<ul>
+<li><em>GPT-3</em> (2020) — escala como capacidad emergente.</li>
+<li><em>GitHub Copilot</em> (2021) — asistencia de código con LLM.</li>
+<li><em>Log4Shell</em> (dic 2021) — vulnerabilidad que redefine la conversación sobre supply chain.</li>
+<li><em>ChatGPT</em> (nov 2022) — adopción masiva.</li>
+<li><em>Stable Diffusion</em> (2022) [OSS] — generación de imágenes con pesos abiertos.</li>
+<li><em>Whisper</em> (2022) [OSS] — ASR abierto.</li>
+<li><em>Ethereum Merge</em> (2022) — transición a Proof-of-Stake.</li>
+<li><em>Mastodon / ActivityPub</em> resurgen (2022) [OSS] — Fediverso.
+**** Consumo</li>
+<li><em>Zoom / videollamada</em> (2020) — trabajo remoto, clases y trámites migran a la
+pantalla. El cambio de hábito más brusco del período.</li>
+<li><em>Telemedicina</em> — la consulta médica a distancia deja de ser marginal.</li>
+<li><em>QR en todo</em> (menús, ingresos, certificados) — el código que existía hace una
+década se vuelve cotidiano por necesidad sanitaria.</li>
+<li><em>Explosión del delivery y el pago digital</em> [AR] — la billetera virtual se
+consolida como infraestructura, no como comodidad.</li>
+</ul>
+<p>*** 2023–2025 — Inferencia local, modelos abiertos serios e IA de consumo
+**** Infraestructura</p>
+<ul>
+<li><em>LLaMA / LLaMA 2</em> (2023, pesos abiertos) — habilita todo el ecosistema local.</li>
+<li><em>llama.cpp</em> (2023) [OSS] — inferencia en CPU / hardware modesto. Clave para
+self-hosting de IA.</li>
+<li><em>Ollama</em> (2023) [OSS] — correr modelos locales de forma trivial.</li>
+<li><em>Mistral / Mixtral</em> (2023–2024, pesos abiertos) — MoE competitivo y abierto.</li>
+<li><em>Vector DBs</em> [OSS] — Qdrant, Weaviate, Chroma; base de RAG.</li>
+<li><em>Bun</em> (2023) [OSS] — runtime JS alternativo.</li>
+<li><em>MCP — Model Context Protocol</em> (Anthropic, fines 2024) — especificación abierta
+para conectar LLMs a herramientas / datos. Superficie de ataque nueva.</li>
+<li><em>OpenTofu</em> (2024) [OSS] — fork abierto de Terraform tras el cambio de licencia.</li>
+<li><em>DeepSeek R1</em> (ene 2025, pesos abiertos) — razonamiento a costo bajo.</li>
+<li><em>Qwen</em> (Alibaba, pesos abiertos) — familia competitiva y abierta.
+**** Consumo</li>
+<li><em>ChatGPT y asistentes conversacionales</em> (nov 2022→) — la gente usa IA para
+escribir, buscar, traducir y decidir. Adopción más rápida que cualquier
+tecnología previa de la lista.</li>
+<li><em>IA dentro del teléfono</em> — traducción en tiempo real, edición de fotos
+generativa, transcripción. Función invisible, no producto aparte.</li>
+<li><em>Salud portable</em> — el reloj / wearable como monitor continuo (ritmo, sueño,
+oxígeno), empujando datos médicos al día a día.</li>
+</ul>
+<p>*** ¿Hacia dónde?
+En todo este listado: La infra es lo que /no vemos/; el consumo es lo que /vemos/.
+Ambos se desarrollan juntos, crecen y cambian interconectados e interdependientes. Y junto con ellos se entrelazan nuestro día a día y cambia nuestra autonomía, nuestras relaciones y las dinámicas diárias de construcción de poder individual y colectivo.
+Pasaron muchas cosas en estos 18 años. Y si bien la sensación es la de estar pegado al asiento, sin poder tomar el volante es este vehículo en marcha. No me desespero. Sigo creyendo en que es importante saber como funcionan las cosas como fue su historia. Así poder decidir y al menos especular en que dirección vamos en esta historia</p>
+<p class="text-sm text-neutral-500 dark:text-neutral-400">
+  
+    Emitido el <time datetime="2026-07-08">8 de julio de 2026</time> ·
+  
+  Publicado el <time datetime="2026-12-30">30 de diciembre de 2026</time>.
+</p>
+
+<p>Podcast disponible en:</p>
+<div style="display:flex;gap:0.5rem;flex-wrap:wrap;justify-content:center;align-items:center;">
+<a href="https://archive.org/details/@amaciel" rel="noopener noreferrer" target="_blank">
+  <img class="nozoom" style="display:block;margin:0;" src="https://alvarmaciel.github.io/images/internet-archive-podcast-badge.svg" alt="Escuchalo en Internet Archive" width="165" height="40">
+</a>
+<a href="https://open.spotify.com/show/5hJVg8ZiQIfBk8hHxNlpOS" rel="noopener noreferrer" target="_blank">
+  <img class="nozoom" style="display:block;margin:0;" src="https://alvarmaciel.github.io/images/spotify-podcast-badge.svg" alt="Escuchalo en Spotify" width="165" height="40">
+</a>
+<a href="https://alvarmaciel.github.io/media/lento_es_normal/index.xml" rel="noopener noreferrer" target="_blank">
+  <img class="nozoom" style="display:block;margin:0;" src="https://alvarmaciel.github.io/images/rss-podcast-badge.svg" alt="Conectalo a tu reproductor (RSS)" width="165" height="40">
+</a>
+</div>]]></content:encoded><itunes:title>18 años</itunes:title><itunes:author>Alvar</itunes:author><itunes:explicit>no</itunes:explicit><itunes:summary>A veces me siento como esos dibujos animados de personajes que se lanzan al espacio y quedan pegados a sus asientos. Incapaces de tomar los mandos, pero sometidos a las fuerzas del vehículo en movimiento.</itunes:summary><itunes:subtitle>A veces me siento como esos dibujos animados de personajes que se lanzan al espacio y quedan pegados a sus asientos. Incapaces de tomar los mandos, pero sometidos a las fuerzas del vehículo en movimiento.</itunes:subtitle><itunes:duration>15:50</itunes:duration><itunes:image href="https://alvarmaciel.github.io/media/lento_es_normal/18-anos/featured_hu_2ef1da27049db95.jpg"/><enclosure url="https://archive.org/download/lento-es-normal-26-07-08/LENTO_ES_NORMAL-26-07-08.mp3" length="20033477" type="audio/mpeg"/></item><item><title>¿Qué pasa con los viejos?</title><link>https://alvarmaciel.github.io/media/lento_es_normal/donde-esta-el-problema/</link><guid isPermaLink="true">https://alvarmaciel.github.io/media/lento_es_normal/donde-esta-el-problema/</guid><pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate><description>La Tecnología como Espejo de Nuestras Decisiones</description><content:encoded><![CDATA[<p>A veces pienso que nos entregamos a las distracciones porque hacernos cargo de
 los problemas implica mucho esfuerzo.</p>
 <div class="archive-audio-player">
   <iframe
