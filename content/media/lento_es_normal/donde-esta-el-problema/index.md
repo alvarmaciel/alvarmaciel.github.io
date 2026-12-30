@@ -1,6 +1,6 @@
 ---
 title: "¿Qué pasa con los viejos?"
-date: "2026-12-30"
+date: "2026-12-30T01:30:00-03:00"
 emission_date: "2026-06-17"
 description: "La Tecnología como Espejo de Nuestras Decisiones"
 rss_description: "La Tecnología como Espejo de Nuestras Decisiones"

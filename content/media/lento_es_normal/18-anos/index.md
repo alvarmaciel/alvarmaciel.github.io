@@ -1,6 +1,6 @@
 ---
 title: "18 años"
-date: "2026-12-30"
+date: "2026-12-30T03:30:00-03:00"
 emission_date: "2026-07-08"
 description: "A veces me siento como esos dibujos animados de personajes que se lanzan al espacio y quedan pegados a sus asientos. Incapaces de tomar los mandos, pero sometidos a las fuerzas del vehículo en movimiento."
 rss_description: "A veces me siento como esos dibujos animados de personajes que se lanzan al espacio y quedan pegados a sus asientos. Incapaces de tomar los mandos, pero sometidos a las fuerzas del vehículo en movimiento."
