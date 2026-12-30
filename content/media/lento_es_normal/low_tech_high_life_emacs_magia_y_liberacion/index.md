@@ -1,38 +1,35 @@
 ---
 title: "Low Tech High Life: Emacs magia y liberación"
 date: 2026-03-13
+# emission_date pendiente: hay fechas contradictorias; ver docs/archive-audio.md.
 draft: false
 description: "Emacs es un editor de textos, una reliquia de un mundo mágico estas son palabras de amor a una herramienta que amo. Columna emitida 2025-11-29"
 rss_description: "Emacs es un editor de textos, una reliquia de un mundo mágico estas son palabras de amor a una herramienta que amo. Columna emitida 2025-11-29"
 tags: ["radio", "emacs", "magia","herramientas"]
 categories: ["lento es normal"]
 featureimage: featured.png
+duration: "13:36"
+archive:
+  id: "lento-es-normal-miercoles-29-10-25_202608"
+  url: "https://archive.org/details/lento-es-normal-miercoles-29-10-25_202608"
 audio:
   - "https://archive.org/download/lento-es-normal-miercoles-29-10-25_202608/LENTO_ES_NORMAL-MIERCOLES-29-10-25.mp3"
+enclosures:
+  - url: "https://archive.org/download/lento-es-normal-miercoles-29-10-25_202608/LENTO_ES_NORMAL-MIERCOLES-29-10-25.mp3"
+    type: "audio/mpeg"
+    length: 16399419
 ---
 
-{{< archiveaudio id="lento-es-normal-miercoles-29-10-25_202608" >}}
+{{< episodedates >}}
 
 Emacs es un editor de textos, una reliquia de un mundo mágico.
 Vale la pena preguntarnos Qué herramientas elegimos usar en nuestro día a día. Estas son palabras de amor a una herramienta que amo.
 
+{{< archiveaudio id="lento-es-normal-miercoles-29-10-25_202608" >}}
+
 <!--more-->
 
-Podcast disponible en:
-
-<div style="display:flex;gap:1rem;flex-wrap:wrap;justify-content:center;align-items:center;">
-<a href="https://archive.org/details/@amaciel" rel="noopener" target="_blank">
-  <img class="nozoom" src="/images/internet-archive-podcast-badge.svg" alt="Escuchalo en Internet Archive" width="165" height="40">
-</a> | 
-
-<a href="https://open.spotify.com/show/5hJVg8ZiQIfBk8hHxNlpOS" rel="noopener" target="_blank">
-  <img class="nozoom" src="/images/spotify-podcast-badge.svg" alt="Escuchalo en Spotify" width="165" height="40">
-</a> | 
-
-<a href="/media/lento_es_normal/index.xml" rel="noopener" target="_blank">
-  <img class="nozoom" src="/images/rss-podcast-badge.svg" alt="Conectalo a tu reproductor (RSS)" width="165" height="40">
-</a>
-</div>
+{{< podcastlinks >}}
 
 
 

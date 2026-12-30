@@ -1,17 +1,26 @@
 ---
 title: "Pantallas y patrones de uso adictivo"
 date: 2025-09-17
+emission_date: "2025-09-17"
 draft: false
 description: "Cómo el uso adictivo de pantallas afecta la salud mental y nuestra capacidad de decidir."
 rss_description: "Cómo el uso adictivo de pantallas afecta la salud mental y nuestra capacidad de decidir."
 tags: ["radio", "sociedad", "adicciones", "pantallas"]
 categories: ["lento es normal"]
-featureimage: featured.png
+featureimage: featured.jpg
+duration: "29:48"
+archive:
+  id: "lento-es-normal-miercoles-17-9-25"
+  url: "https://archive.org/details/lento-es-normal-miercoles-17-9-25"
 audio:
   - "https://archive.org/download/lento-es-normal-miercoles-17-9-25/LENTO_ES_NORMAL-MIERCOLES-17-9-25.mp3"
+enclosures:
+  - url: "https://archive.org/download/lento-es-normal-miercoles-17-9-25/LENTO_ES_NORMAL-MIERCOLES-17-9-25.mp3"
+    type: "audio/mpeg"
+    length: 34694335
 ---
 
-{{< archiveaudio id="lento-es-normal-miercoles-17-9-25" >}}
+{{< episodedates >}}
 
 En esta columna hablamos sobre los **efectos del uso adictivo de pantallas en la salud mental adolescente**, a partir de un estudio reciente publicado en *JAMA* por equipos de las universidades de Nueva York, Columbia y Berkeley. 
 El hallazgo central: **no es el tiempo frente a la pantalla lo que predice daño psicológico, sino los patrones adictivos de uso** —la imposibilidad de desconectarse, la ansiedad al interrumpir, la interferencia con la vida cotidiana.
@@ -19,21 +28,12 @@ El hallazgo central: **no es el tiempo frente a la pantalla lo que predice daño
 La conversación enlaza además con el libro de **Jean M. Twenge**, *10 Rules for Raising Kids in a High-Tech World*, que propone pautas familiares y sociales para preparar a los chicos antes de entregarles su primer celular.  
 La conclusión: **las reglas individuales no bastan sin acción colectiva** —debate entre adultos, regulación del diseño adictivo y aprendizaje de tecnologías alternativas.
  <!--more -->
-Disponible en:
 
-<div style="display:flex;gap:1rem;flex-wrap:wrap;justify-content:center;align-items:center;">
-<a href="https://archive.org/details/@amaciel" rel="noopener" target="_blank">
-  <img class="nozoom" src="/images/internet-archive-podcast-badge.svg" alt="Escuchalo en Internet Archive" width="165" height="40">
-</a> | 
+{{< archiveaudio id="lento-es-normal-miercoles-17-9-25" >}}
 
-<a href="https://open.spotify.com/show/5hJVg8ZiQIfBk8hHxNlpOS" rel="noopener" target="_blank">
-  <img class="nozoom" src="/images/spotify-podcast-badge.svg" alt="Escuchalo en Spotify" width="165" height="40">
-</a> | 
+<!--more-->
 
-<a href="/media/lento_es_normal/index.xml" rel="noopener" target="_blank">
-  <img class="nozoom" src="/images/rss-podcast-badge.svg" alt="Conectalo a tu reproductor (RSS)" width="165" height="40">
-</a>
-</div>
+{{< podcastlinks >}}
 
 
  

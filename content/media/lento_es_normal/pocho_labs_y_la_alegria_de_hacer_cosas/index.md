@@ -1,38 +1,34 @@
 ---
 title: "Pocho labs y la alegría de hacer cosas"
 date: 2026-07-15
+emission_date: "2026-05-06"
 draft: false
 description: "Un recorrido por Pocho labs, Porque La alegría no es solo brasilera - Columna emitida 2026-05-06"
 rss_description: "Un recorrido por Pocho labs, Porque La alegría no es solo brasilera - Columna emitida 2026-05-06"
 tags: ["radio", "low tech", "high life", "pocho"]
 categories: ["lento es normal"]
-featureimage: featured.png
+featureimage: featured.jpg
+duration: "24:15"
+archive:
+  id: "lento-es-normal-26-05-06"
+  url: "https://archive.org/details/lento-es-normal-26-05-06"
 audio:
   - "https://archive.org/download/lento-es-normal-26-05-06/LENTO_ES_NORMAL-26-05-06.mp3"
+enclosures:
+  - url: "https://archive.org/download/lento-es-normal-26-05-06/LENTO_ES_NORMAL-26-05-06.mp3"
+    type: "audio/mpeg"
+    length: 28575569
 ---
 
+{{< episodedates >}}
 
-Es importante encontrar cosas buenas en esta coyuntura. Porque parecería ser que el único camino que nos deja la crítica es la de la angustia frente a un futuro oscuro. Y eso nos inmoviliza. 
+Es importante encontrar cosas buenas en esta coyuntura. Porque parecería ser que el único camino que nos deja la crítica es la de la angustia frente a un futuro oscuro. Y eso nos inmoviliza.
 
 {{< archiveaudio id="lento-es-normal-26-05-06" >}}
 
 <!--more-->
 
-Podcast disponible en:
-
-<div style="display:flex;gap:1rem;flex-wrap:wrap;justify-content:center;align-items:center;">
-<a href="https://archive.org/details/@amaciel" rel="noopener" target="_blank">
-  <img class="nozoom" src="/images/internet-archive-podcast-badge.svg" alt="Escuchalo en Internet Archive" width="165" height="40">
-</a> | 
-
-<a href="https://open.spotify.com/show/5hJVg8ZiQIfBk8hHxNlpOS" rel="noopener" target="_blank">
-  <img class="nozoom" src="/images/spotify-podcast-badge.svg" alt="Escuchalo en Spotify" width="165" height="40">
-</a> | 
-
-<a href="/media/lento_es_normal/index.xml" rel="noopener" target="_blank">
-  <img class="nozoom" src="/images/rss-podcast-badge.svg" alt="Conectalo a tu reproductor (RSS)" width="165" height="40">
-</a>
-</div>
+{{< podcastlinks >}}
 
 
 Desde acá, en esta columna, reflexionamos periódicamente sobre tecnologías y lo que nos pasa con eso. Esta reflexión está muchas veces teñida de angustias, preocupaciones y advertencias. Pero pasan cosas lindas, hay algo que me tracciona, que nos tracciona a muchos de nosotros a probar, testear y meternos a producir, o probar tecnologías. Esa pulsión de vida también está ahí. Y como la semana pasada, hoy vengo a comentar algunas de  esas cosas lindas que me emocionan. 

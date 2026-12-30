@@ -1,16 +1,26 @@
 ---
 title: "Ama la Libertad"
 date: 2026-08-28
+# emission_date pendiente: hay fechas contradictorias; ver docs/archive-audio.md.
 draft: false
 description: "Vamos hablar a de la libertad. Pensar algunas derivas sobre la libertad y que implica ser libres - Columna emitida 2026-05-26"
 rss_description: "Vamos a hablar de la libertad. Pensar algunas derivas sobre la libertad y que implica ser libres - Columna emitida 2026-05-26"
 tags: ["radio", "home server", "libertad", "raspberry"]
 categories: ["lento es normal"]
-featureimage: featured.png
+featureimage: featured.jpg
+duration: "17:26"
+archive:
+  id: "lento-es-normal-26-05-26"
+  url: "https://archive.org/details/lento-es-normal-26-05-26"
 audio:
   - "https://archive.org/download/lento-es-normal-26-05-26/LENTO_ES_NORMAL-26-05-26.mp3"
+enclosures:
+  - url: "https://archive.org/download/lento-es-normal-26-05-26/LENTO_ES_NORMAL-26-05-26.mp3"
+    type: "audio/mpeg"
+    length: 20134976
 ---
 
+{{< episodedates >}}
 
 Vamos a hablar de la libertad. Pensar algunas derivas sobre la libertad y que implica ser libres
 
@@ -18,21 +28,7 @@ Vamos a hablar de la libertad. Pensar algunas derivas sobre la libertad y que im
 
 <!--more-->
 
-Podcast disponible en:
-
-<div style="display:flex;gap:1rem;flex-wrap:wrap;justify-content:center;align-items:center;">
-<a href="https://archive.org/details/@amaciel" rel="noopener" target="_blank">
-  <img class="nozoom" src="/images/internet-archive-podcast-badge.svg" alt="Escuchalo en Internet Archive" width="165" height="40">
-</a> | 
-
-<a href="https://open.spotify.com/show/5hJVg8ZiQIfBk8hHxNlpOS" rel="noopener" target="_blank">
-  <img class="nozoom" src="/images/spotify-podcast-badge.svg" alt="Escuchalo en Spotify" width="165" height="40">
-</a> | 
-
-<a href="/media/lento_es_normal/index.xml" rel="noopener" target="_blank">
-  <img class="nozoom" src="/images/rss-podcast-badge.svg" alt="Conectalo a tu reproductor (RSS)" width="165" height="40">
-</a>
-</div>
+{{< podcastlinks >}}
 
 
 Vamos a hablar de la libertad. Pensar juntos algunas derivas sobre libertad y que implica ser libres.

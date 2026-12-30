@@ -1,37 +1,34 @@
 ---
 title: "Una vida sin miedo"
 date: 2026-05-13
+# emission_date pendiente: hay fechas contradictorias; ver docs/archive-audio.md.
 draft: false
 description: "Hay un camino de salida al fomo y las emociones algoritmizadas  - Columna emitida 2026-04-07"
 rss_description: "Hay un camino de salida al fomo y las emociones algoritmizadas  - Columna emitida 2026-04-07"
 tags: ["radio", "algoritmos", "emociones"]
 categories: ["lento es normal"]
-featureimage: featured.png
+featureimage: featured.jpg
+duration: "9:59"
+archive:
+  id: "lento-es-normal-26-04-07"
+  url: "https://archive.org/details/lento-es-normal-26-04-07"
 audio:
   - "https://archive.org/download/lento-es-normal-26-04-07/LENTO_ES_NORMAL-26-04-07.mp3"
+enclosures:
+  - url: "https://archive.org/download/lento-es-normal-26-04-07/LENTO_ES_NORMAL-26-04-07.mp3"
+    type: "audio/mpeg"
+    length: 12421507
 ---
 
-{{< archiveaudio id="lento-es-normal-26-04-07" >}}
+{{< episodedates >}}
 
 ... Los algoritmos, su aplicación en nuestra vida diaria hablan mucho sobre como las empresas conciben la cultura y a los usuarios. Pero también hablan sobre cómo somos nosotros, lo que permitimos, lo que toleramos y lo todo lo que amparado bajo la excusa de la comodidad, evitamos modificar.
 
+{{< archiveaudio id="lento-es-normal-26-04-07" >}}
+
 <!--more-->
 
-Podcast disponible en:
-
-<div style="display:flex;gap:1rem;flex-wrap:wrap;justify-content:center;align-items:center;">
-<a href="https://archive.org/details/@amaciel" rel="noopener" target="_blank">
-  <img class="nozoom" src="/images/internet-archive-podcast-badge.svg" alt="Escuchalo en Internet Archive" width="165" height="40">
-</a> | 
-
-<a href="https://open.spotify.com/show/5hJVg8ZiQIfBk8hHxNlpOS" rel="noopener" target="_blank">
-  <img class="nozoom" src="/images/spotify-podcast-badge.svg" alt="Escuchalo en Spotify" width="165" height="40">
-</a> | 
-
-<a href="/media/lento_es_normal/index.xml" rel="noopener" target="_blank">
-  <img class="nozoom" src="/images/rss-podcast-badge.svg" alt="Conectalo a tu reproductor (RSS)" width="165" height="40">
-</a>
-</div>
+{{< podcastlinks >}}
 
 Con esta idea [me fui]({{< relref "/media/lento_es_normal/lo_estas_haciendo_mal" >}}) y con esta idea vuelvo, qué emociones son las que se premian o cuáles son las que se trigerean para tenernos enganchados.
 

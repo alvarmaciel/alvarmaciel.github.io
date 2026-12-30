@@ -1,40 +1,37 @@
 ---
 title: "Una alerta sobre asistentes IA"
 date: 2026-03-18
+emission_date: "2026-03-10"
 draft: false
 description: "Como una reacción en cadena que solo se puede observar, avanzamos ciegamente hacia algún tipo de adelante un tanto incierto. Columna emitida 2026-03-10"
 rss_description: "Como una reacción en cadena que solo se puede observar avanzamos ciegamente hacia algún tipo de adelante un tanto incierto. Columna emitida 2026-03-10"
 tags: ["radio", "IA", "asistentes","agencia"]
 categories: ["lento es normal"]
 featureimage: featured.png
+duration: "18:47"
+archive:
+  id: "lento-es-normal-26-03-10-1"
+  url: "https://archive.org/details/lento-es-normal-26-03-10-1"
 audio:
   - "https://archive.org/download/lento-es-normal-26-03-10-1/LENTO_ES_NORMAL-26-03-10_1.mp3"
+enclosures:
+  - url: "https://archive.org/download/lento-es-normal-26-03-10-1/LENTO_ES_NORMAL-26-03-10_1.mp3"
+    type: "audio/mpeg"
+    length: 20208033
 ---
 
-{{< archiveaudio id="lento-es-normal-26-03-10-1" >}}
+{{< episodedates >}}
 
 Los primeros meses del año no dieron respiro, nada estuvo tranquilo, todo siguió
 la tendencia al parecer indetenible de la aceleración. Como una reacción en
 cadena que solo se puede observar, avanzamos ciegamente hacia algún tipo de
 adelante un tanto incierto.
 
+{{< archiveaudio id="lento-es-normal-26-03-10-1" >}}
+
 <!--more-->
 
-Podcast disponible en:
-
-<div style="display:flex;gap:1rem;flex-wrap:wrap;justify-content:center;align-items:center;">
-<a href="https://archive.org/details/@amaciel" rel="noopener" target="_blank">
-  <img class="nozoom" src="/images/internet-archive-podcast-badge.svg" alt="Escuchalo en Internet Archive" width="165" height="40">
-</a> | 
-
-<a href="https://open.spotify.com/show/5hJVg8ZiQIfBk8hHxNlpOS" rel="noopener" target="_blank">
-  <img class="nozoom" src="/images/spotify-podcast-badge.svg" alt="Escuchalo en Spotify" width="165" height="40">
-</a> | 
-
-<a href="/media/lento_es_normal/index.xml" rel="noopener" target="_blank">
-  <img class="nozoom" src="/images/rss-podcast-badge.svg" alt="Conectalo a tu reproductor (RSS)" width="165" height="40">
-</a>
-</div>
+{{< podcastlinks >}}
 
 
 A fines de Enero, en los mundillos tecnológicos la aparición de lo que ahora es

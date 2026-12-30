@@ -1,38 +1,34 @@
 ---
 title: "Lo estás haciendo mal"
 date: 2026-04-08
+emission_date: "2026-03-17"
 draft: false
 description: "Algoritmos que funcionan demasiado bien y las emociones de las que se alimentan - Columna emitida 2026-03-17"
 rss_description: "Algoritmos que funcionan demasiado bien y las emociones de las que se alimentan - Columna emitida 2026-03-17"
 tags: ["radio", "algoritmos", "emociones"]
 categories: ["lento es normal"]
 featureimage: featured.png
+duration: "18:01"
+archive:
+  id: "lento-es-normal-26-03-17"
+  url: "https://archive.org/details/lento-es-normal-26-03-17"
 audio:
   - "https://archive.org/download/lento-es-normal-26-03-17/LENTO%20ES%20NORMAL-26-03-17.mp3"
+enclosures:
+  - url: "https://archive.org/download/lento-es-normal-26-03-17/LENTO%20ES%20NORMAL-26-03-17.mp3"
+    type: "audio/mpeg"
+    length: 20598628
 ---
 
-{{< archiveaudio id="lento-es-normal-26-03-17" >}}
+{{< episodedates >}}
 
 Aveces creo que rompí mi algoritmo para luego darme cuenta que funcionan demasiado bien. O peor: que la optimización se ancla en las emociones menos virtuosas.
 
+{{< archiveaudio id="lento-es-normal-26-03-17" >}}
 
 <!--more-->
 
-Podcast disponible en:
-
-<div style="display:flex;gap:1rem;flex-wrap:wrap;justify-content:center;align-items:center;">
-<a href="https://archive.org/details/@amaciel" rel="noopener" target="_blank">
-  <img class="nozoom" src="/images/internet-archive-podcast-badge.svg" alt="Escuchalo en Internet Archive" width="165" height="40">
-</a> | 
-
-<a href="https://open.spotify.com/show/5hJVg8ZiQIfBk8hHxNlpOS" rel="noopener" target="_blank">
-  <img class="nozoom" src="/images/spotify-podcast-badge.svg" alt="Escuchalo en Spotify" width="165" height="40">
-</a> | 
-
-<a href="/media/lento_es_normal/index.xml" rel="noopener" target="_blank">
-  <img class="nozoom" src="/images/rss-podcast-badge.svg" alt="Conectalo a tu reproductor (RSS)" width="165" height="40">
-</a>
-</div>
+{{< podcastlinks >}}
 
 Me voy a detener en el primer caso, particularmente en los algoritmos de plataformas musicales. Yo no se, si es que soy yo que "corrompo el algoritmo", o es que spotify entró en un loop.
 

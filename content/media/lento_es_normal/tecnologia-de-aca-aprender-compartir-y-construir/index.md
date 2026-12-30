@@ -25,25 +25,13 @@ enclosures:
 {{< episodedates >}}
 
 Un recorrido por iniciativas argentinas para aprender y construir tecnología en
-comunidad. 
+comunidad.
 
 {{< archiveaudio id="lento-es-normal-26-06-03" >}}
 
 <!--more-->
 
-Podcast disponible en:
-
-<div style="display:flex;gap:1rem;flex-wrap:wrap;justify-content:center;align-items:center;">
-<a href="https://archive.org/details/@amaciel" rel="noopener noreferrer" target="_blank">
-  <img class="nozoom" src="/images/internet-archive-podcast-badge.svg" alt="Escuchalo en Internet Archive" width="165" height="40">
-</a> |
-<a href="https://open.spotify.com/show/5hJVg8ZiQIfBk8hHxNlpOS" rel="noopener noreferrer" target="_blank">
-  <img class="nozoom" src="/images/spotify-podcast-badge.svg" alt="Escuchalo en Spotify" width="165" height="40">
-</a> |
-<a href="/media/lento_es_normal/index.xml" rel="noopener noreferrer" target="_blank">
-  <img class="nozoom" src="/images/rss-podcast-badge.svg" alt="Conectalo a tu reproductor (RSS)" width="165" height="40">
-</a>
-</div>
+{{< podcastlinks >}}
 
 
 Vamos a hablar de la producción tecnológica local en Argentina y cómo las comunidades están adoptando tecnologías avanzadas, desde una perspectiva de soberanía y desde el contexto local.

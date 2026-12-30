@@ -1,6 +1,6 @@
-{{ with .Page.Params.emission_date }}
 <p class="text-sm text-neutral-500 dark:text-neutral-400">
-  Emitido el <time datetime="{{ time.Format "2006-01-02" . }}">{{ time.Format ":date_long" . }}</time>
-  · Publicado el <time datetime="{{ $.Page.Date.Format "2006-01-02" }}">{{ time.Format ":date_long" $.Page.Date }}</time>.
+  {{ with .Page.Params.emission_date }}
+    Emitido el <time datetime="{{ time.Format "2006-01-02" . }}">{{ time.Format ":date_long" . }}</time> ·
+  {{ end }}
+  Publicado el <time datetime="{{ .Page.Date.Format "2006-01-02" }}">{{ time.Format ":date_long" .Page.Date }}</time>.
 </p>
-{{ end }}

@@ -1,21 +1,33 @@
 ---
 title: "Ciberseguridad para todos #2"
 date: 2025-06-11
+emission_date: "2025-06-11"
 draft: false
 description: "Como andar seguros por la Internet"
 rss_description: "Como andar seguros por la Internet"
 tags: ["radio", "tecnologia","ciberseguridad"]
 categories: ["lento es normal"]
+duration: "31:58"
+archive:
+  id: "lento-es-normal-miercoles-11-6-25"
+  url: "https://archive.org/details/lento-es-normal-miercoles-11-6-25"
 audio:
   - "https://archive.org/download/lento-es-normal-miercoles-11-6-25/LENTO_ES_NORMAL-MIERCOLES-11-6-25.mp3"
+enclosures:
+  - url: "https://archive.org/download/lento-es-normal-miercoles-11-6-25/LENTO_ES_NORMAL-MIERCOLES-11-6-25.mp3"
+    type: "audio/mpeg"
+    length: 47230523
 ---
 
-
-{{< archiveaudio id="lento-es-normal-miercoles-11-6-25" >}}
+{{< episodedates >}}
 
 Dejo en este post una lista de vpn gratuitas, pagas y tailscale.
 
+{{< archiveaudio id="lento-es-normal-miercoles-11-6-25" >}}
+
 <!--more-->
+
+{{< podcastlinks >}}
 
 
 ### VPN Gratuitas (con limitaciones)

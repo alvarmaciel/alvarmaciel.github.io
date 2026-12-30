@@ -2,64 +2,211 @@
 
 Esta guía documenta cómo publicar un post/episodio con audio alojado en Archive.org y que también funcione bien en el RSS de podcast.
 
-## Preparar un episodio local, antes de subirlo
+## Primero: subir el audio y una imagen opcional a Archive.org
 
-`scripts/prepare_episode.py` prepara **un único MP3** sin transcribir, subir archivos,
-modificar el sitio ni ejecutar Git. Requiere Python 3.10+ y las herramientas locales:
+`scripts/upload_episode.py` recibe directamente **MP3, título, descripción y fecha de emisión**.
+Podés agregar una imagen con `--image`; si lo omitís, sube solo el audio.
+No necesita un borrador: no lee ni modifica archivos de Hugo.
+Usa el cliente oficial `internetarchive`, ejecutado con `uv` y Python 3.11+ en un entorno aislado.
+Necesita `ffprobe` para validar los archivos y `ffmpeg` si la imagen es WebP.
+Ambas herramientas se instalan con FFmpeg.
 
-```bash
-brew install ffmpeg librsvg harfbuzz fontconfig
-```
+### 1. Probar sin subir nada
 
-Space Grotesk y JetBrains Mono están incluidas en `scripts/podcast/fonts/`, con sus
-licencias OFL. No hace falta instalarlas en macOS ni se descargan al ejecutar el script.
-La plantilla elegida está en `scripts/podcast/cover.svg`; los SVG de Pictures no se modifican.
-Las fuentes provienen de [Google Fonts](https://github.com/google/fonts/tree/main/ofl)
-(`spacegrotesk` y `jetbrainsmono`).
-
-Ejemplo desde la raíz del repo:
+Desde la raíz del repo:
 
 ```bash
-python3 scripts/prepare_episode.py \
-  "$HOME/Music/Lento es normal/LENTO_ES_NORMAL-26-05-26.mp3" \
-  --title "Ama la Libertad" \
-  --description "Una reflexión sobre libertad, servidores propios y herramientas para compartir." \
-  --date 2026-05-26 \
-  --image content/media/lento_es_normal/ama_la_libertad/featured.jpg
+uv run scripts/upload_episode.py \
+  "$HOME/Music/Lento es normal/ARCHIVO.mp3" \
+  --title "Título del episodio" \
+  --description "Descripción del episodio." \
+  --date 2026-06-03 \
+  --image "$HOME/Pictures/imagen.webp"
 ```
 
-La fecha es **la de emisión**, indicada por vos, no deducida del nombre del MP3.
-La imagen debe ser JPEG o PNG; se recorta al centro de la franja de la portada.
-El título se ajusta a una o dos líneas; si no entra de forma legible, se pide acortarlo.
+Reemplazá los datos del ejemplo; omití `--image` si querés solo audio.
+Sin `--upload`, el comando **no consulta Archive.org, no sube nada ni modifica archivos**.
+Muestra metadatos, duración, tamaños y checksums de los archivos.
+La fecha es la de emisión; no se deduce del nombre del archivo.
 
-Por defecto genera, junto al audio, `preparados/2026-05-26-ama-la-libertad/`:
+Usa `mediatype=audio`, la colección Community Audio (`opensource_audio`), idioma español,
+autor `Alvar` y tema `Lento es normal`. No asigna una licencia automáticamente.
+El identificador por defecto es `lento-es-normal-AA-MM-DD`.
+`--identifier IDENTIFICADOR` permite elegir otro; su disponibilidad se comprueba al subir.
 
-- `featured.png`: portada oscura con dial, de 3000 × 3000 px.
-- `index.md`: borrador Hugo (`draft: true`) con título, descripción, fecha y duración.
-- `preview.html`: vista previa sencilla de los materiales, no una réplica del tema Hugo.
-  Incluye tamaño del audio y un reproductor que referencia el MP3 original, sin copiarlo.
+### 2. Configurar la cuenta una sola vez
 
-Abrí el HTML desde Finder o con:
+Ejecutá vos, de forma interactiva:
 
 ```bash
-open "$HOME/Music/Lento es normal/preparados/2026-05-26-ama-la-libertad/preview.html"
+uvx --from internetarchive==5.13.0 ia configure
 ```
 
-`--output /ruta/a/una/carpeta-nueva` permite elegir otra carpeta **fuera del repo**.
-Si ya existe, el comando se niega a sobrescribirla. Ante un error de generación, elimina
-solo la carpeta nueva que acaba de crear. Los originales quedan intactos.
-Para reproducir el audio en la vista previa, el MP3 debe seguir en su ubicación original.
+La herramienta oficial pide tus credenciales y las guarda fuera del repo, normalmente
+en `~/.config/internetarchive/ia.ini`. No pegues contraseñas ni claves en el chat
+ni en los argumentos. Ver la
+[configuración oficial](https://archive.org/developers/internetarchive/configuration.html).
 
-**Todavía no es un episodio listo para publicar:** faltan los enlaces reales de
-Archive.org, los campos `audio`/`enclosures` y el reproductor definitivo. No se inventan
-URLs ni se modifica el RSS. Una vez subido, el helper de abajo permite obtener esos datos.
-No copies `preview.html` a `content/`; es solo una revisión local.
+### 3. Confirmar la subida pública
+
+Repetí el comando agregando `--upload`:
+
+```bash
+uv run scripts/upload_episode.py \
+  "$HOME/Music/Lento es normal/ARCHIVO.mp3" \
+  --title "Título del episodio" \
+  --description "Descripción del episodio." \
+  --date 2026-06-03 \
+  --image "$HOME/Pictures/imagen.webp" \
+  --upload
+```
+
+**Esto publica el MP3 y, si la indicás, la imagen en Archive.org.** No crea ni modifica
+nada en `content/`. Devuelve el enlace al ítem y enlaces directos a los archivos.
+La imagen se sube como `featured.jpg` o `featured.png`, sin plantilla, textos ni recortes:
+los JPEG/PNG mantienen sus bytes y dimensiones; los WebP se convierten en memoria a un
+PNG estático, conservando dimensiones y transparencia. Los originales quedan intactos.
+Archive.org puede demorar en procesar los archivos y servir los enlaces nuevos.
+No hace commit, push ni cambios de credenciales.
+
+Antes del primer envío guarda, junto al MP3, un registro en
+`.archive-uploads/IDENTIFICADOR.json`: identificador, metadatos, duración y checksums/tamaños.
+No contiene credenciales ni rutas locales. Conservá ese registro para reintentar el mismo comando.
+El registro se crea antes de enviar: su existencia sola no confirma que el audio haya sido subido.
+
+- Si la transferencia se corta, reintentá con el mismo audio, imagen y metadatos.
+- Si un archivo remoto ya coincide con el registro, no vuelve a enviarlo.
+- Agregar o cambiar la imagen después de un primer envío cambia el registro: se rechaza en vez de reemplazar archivos automáticamente.
+- Rechaza archivos remotos distintos o no verificables y cambios respecto del registro local.
+- Rechaza identificadores existentes sin registro local de esa subida, en vez de reemplazarlos.
+- Si el ítem todavía no puede consultarse, esperá antes de reintentar.
+- No ejecutes subidas del mismo audio en paralelo. No borra originales ni archivos remotos.
+
+Pruebas locales, sin acceder a una cuenta ni subir archivos:
+
+```bash
+uv run --no-project --with internetarchive==5.13.0 \
+  python -m unittest discover -s scripts -p 'test_*.py' -v
+```
+
+## Después: crear el borrador para Hugo
+
+`scripts/prepare_episode.py` recibe **el identificador de Archive.org**, no el MP3.
+Solo crea el borrador cuando vos ejecutás el comando. Consulta los metadatos públicos,
+no usa credenciales, no descarga el audio, no sube archivos ni ejecuta Git.
+Se puede ejecutar con `uv`; usa Python 3.10+ y solo la biblioteca estándar.
+Para validar imágenes necesita `ffprobe`; para convertir WebP, también `ffmpeg`:
+
+```bash
+brew install ffmpeg
+```
+
+Desde la raíz del repo, después de subir el audio:
+
+```bash
+uv run scripts/prepare_episode.py lento-es-normal-26-06-03
+```
+
+Usá el identificador real del ítem. Si Archive.org todavía no informa la duración o el
+archivo original, el comando se detiene y pide esperar; no inventa datos técnicos.
+Se admite un único MP3 original por ítem y se ignoran los derivados y archivos WAV.
+
+Por defecto genera `content/media/lento_es_normal/<titulo-del-episodio>/` con:
+
+- `index.md`, siempre con `draft: true`.
+- La imagen original subida a Archive.org, si existe, como `featured.jpg` o `featured.png`.
+
+Las fechas se guardan por separado:
+
+- `emission_date`: fecha de emisión cargada en Archive.org.
+- `date`: fecha de publicación del post. Por defecto es el día en que generás el borrador;
+  determina el orden entre los últimos posts y el `pubDate` del RSS.
+
+Para indicar otra fecha de publicación al preparar el borrador, agregá
+`--publication-date AAAA-MM-DD` al comando. Si terminás publicando otro día, actualizá
+`date` en el YAML antes de quitar `draft: true`. No cambies `emission_date` para subir el post en la lista.
+
+El YAML también incluye título y descripción ya cargados en Archive.org, `rss_description`,
+duración, `featureimage`, `archive`, `audio` como lista de URLs y `enclosures` con tipo
+`audio/mpeg` y tamaño real. Usa **`tags: ["radio"]`** y **`categories: ["lento es normal"]`**,
+como los episodios anteriores. Las etiquetas específicas las agregás vos.
+Si falta la descripción, deja un TODO editable. No se generan etiquetas temáticas ni texto editorial.
+
+Al principio del cuerpo, `{{< episodedates >}}` muestra «Emitido el … · Publicado el …»
+a partir de esas dos fechas. Si falta una emisión confirmada, muestra solamente la publicación.
+No modifica los metadatos del tema.
+Para usarlo en un borrador existente, separá las dos fechas en el YAML y agregá ese shortcode
+al comienzo del cuerpo; no vuelvas a generar ni sobrescribas el borrador.
+
+El resto del cuerpo contiene solamente placeholders para introducción y desarrollo, el shortcode
+`archiveaudio`, `<!--more-->` y `{{< podcastlinks >}}`, que centraliza los enlaces/badges
+habituales de Archive.org, Spotify y RSS. El bloque usa URLs absolutas para que sus
+imágenes y el enlace al feed también funcionen fuera del sitio, en lectores RSS.
+**No copia la descripción al cuerpo ni redacta un artículo o resumen.**
+
+Las imágenes no reciben plantilla, textos, recortes ni cambios de tamaño. JPEG y PNG se
+copian sin recompresión. WebP se convierte a PNG estático, preservando dimensiones y transparencia.
+Si preferís otra imagen local, podés usar `--image "$HOME/Pictures/imagen.webp"`.
+Si no hay imagen subida y no indicás una local, deja `featureimage` vacío con un TODO;
+no descarga una miniatura derivada ni inventa una portada.
+
+No se genera `preview.html` ni una carpeta `preparados/`.
+Para revisar el borrador, con Hugo Extended instalado:
+
+```bash
+hugo server --buildDrafts
+```
+
+Abrí `http://localhost:1313/media/lento_es_normal/titulo-del-episodio/`.
+Sin `--buildDrafts`, el borrador queda excluido de la compilación normal.
+
+`--output` permite elegir otra carpeta nueva. Dentro del repo solo se admite la sección
+`content/media/lento_es_normal/`; también se permite una ruta externa para pruebas,
+pero esa salida externa no aparecerá en Hugo hasta moverla a `content/`.
+Si la carpeta ya existe, el comando se niega a sobrescribirla.
+Los preparados anteriores no se modifican ni se migran automáticamente.
+Ante un error de generación, elimina solo la carpeta nueva que acaba de crear.
+Los originales quedan intactos.
+
+**Antes de publicar:** completá los placeholders, revisá título/descripción, etiquetas e imagen.
+Los enlaces y el reproductor quedan listos, pero el borrador sigue con `draft: true`.
+El script no cambia ese estado ni publica el sitio. El helper manual de abajo sigue disponible
+para consultar metadatos, pero no hace falta copiar su salida para este flujo.
 
 Comprobaciones:
 
 ```bash
 python3 -m unittest discover -s scripts -p 'test_prepare_episode.py' -v
 ```
+
+## Normalización de los episodios existentes
+
+Los 26 posts usan los mismos shortcodes de fechas y suscripción. Los 25 con audio
+conservan su URL original y tienen `archive`, duración y `enclosures` con tamaño
+consultado en Archive.org. «Sobre las cookies» conserva su M4A con tipo `audio/mp4`.
+Las referencias a portadas apuntan a los archivos existentes; no se modificaron imágenes.
+Los posts breves sin introducción o desarrollo no reciben texto nuevo ni un corte artificial.
+
+Se conservaron las fechas de publicación, títulos, descripciones, etiquetas, URLs y estados
+`draft` existentes. Los cambios de contenido y metadatos se reflejan en los RSS al publicar;
+no se ejecuta ninguna actualización directa en Spotify, Apple Podcasts ni YouTube.
+
+### Fechas pendientes de confirmación
+
+No se completó `emission_date` cuando las fuentes locales y Archive.org discrepan:
+
+| Episodio | Fechas encontradas |
+| --- | --- |
+| Ama la Libertad | Descripción y archivo: 2026-05-26; Archive.org: 2026-05-16. |
+| Emacs magia y liberación | Descripción: 2025-11-29; archivo y Archive.org: 2025-10-29. |
+| Psicosis de IA y salud mental | Archivo: 2025-09-24; Archive.org: 2025-09-25. |
+| Sobre Libre Pollo | Archivo: 2025-04-23; Archive.org: 2025-04-24. |
+| Una vida sin miedo | Descripción y archivo: 2026-04-07; Archive.org: 2026-05-13. |
+
+Además, «Cory Doctorow» conserva `date: 2025-08-15`, aunque el archivo y Archive.org
+indican emisión el 2025-08-27: queda pendiente confirmar su fecha de publicación.
+«Baja intensidad tecnológica» conserva la aclaración de que el audio se perdió;
+no se agregó reproductor, enclosure ni fecha de emisión supuesta.
 
 ## 1. ID de Archive.org
 

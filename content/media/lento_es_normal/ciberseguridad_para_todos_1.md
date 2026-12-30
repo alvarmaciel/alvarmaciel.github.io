@@ -1,21 +1,33 @@
 ---
 title: "Ciberseguridad para todos #1"
 date: 2025-06-04
+emission_date: "2025-06-04"
 draft: false
 description: "Como andar seguros por la Internet"
 rss_description: "Como andar seguros por la Internet"
 tags: ["radio", "tecnologia","ciberseguridad"]
 categories: ["lento es normal"]
+duration: "38:04"
+archive:
+  id: "lento-es-normal-miercoles-4-6-25"
+  url: "https://archive.org/details/lento-es-normal-miercoles-4-6-25"
 audio:
   - "https://archive.org/download/lento-es-normal-miercoles-4-6-25/LENTO_ES_NORMAL_MIERCOLES-4-6-25.mp3"
+enclosures:
+  - url: "https://archive.org/download/lento-es-normal-miercoles-4-6-25/LENTO_ES_NORMAL_MIERCOLES-4-6-25.mp3"
+    type: "audio/mpeg"
+    length: 57081080
 ---
 
-
-{{< archiveaudio id="lento-es-normal-miercoles-4-6-25" >}}
+{{< episodedates >}}
 
 Dejo en este post una lista de gestores de contraseñas, Autenticadores y Llaves biométricas
 
+{{< archiveaudio id="lento-es-normal-miercoles-4-6-25" >}}
+
 <!--more-->
+
+{{< podcastlinks >}}
 
 ## Gestores de contraseñas
 
