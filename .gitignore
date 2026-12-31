@@ -1,5 +1,4 @@
 .DS_Store
-__pycache__/
 .idea
 *.log
 tmp/
@@ -22,6 +21,31 @@ hugo.linux
 
 # Temporary lock file while building
 /.hugo_build.lock
-/org
-/scripts
 # End of https://www.toptal.com/developers/gitignore/api/hugo
+
+# Notas y borradores locales pendientes de revisión
+/org/
+
+# Entornos y cachés de Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Configuración privada y credenciales
+.env
+.env.*
+ia.ini
+.netrc
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Registros locales de subidas
+.archive-uploads/
+
+# Backups y autoguardados de editores
+*~
+\#*\#
+.#*
+*.bak

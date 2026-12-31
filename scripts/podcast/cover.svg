@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="3000" height="3000" viewBox="0 0 3000 3000">
+  <rect width="3000" height="3000" fill="#191713"/>
+
+  <text x="200" y="300" font-family="'JetBrains Mono', 'IBM Plex Mono', 'DejaVu Sans Mono', monospace" font-size="50" fill="#8A8375"
+        letter-spacing="10">MIÉRCOLES 10:30 HS · RADIO SAN JAVIER</text>
+
+  <text x="200" y="780" font-family="Space Grotesk" font-size="393" font-weight="700" fill="#EDE8DC">LENTO</text>
+  <text x="200" y="1180" font-family="Space Grotesk" font-size="393" font-weight="700" fill="#EDE8DC">ES NORMAL</text>
+
+  <g id="episode-image">
+    <rect x="0" y="1392" width="3000" height="926" fill="#221F1A"/>
+    <path d="M0 1392 L3000 2318 M3000 1392 L0 2318"
+          stroke="#302C25" stroke-width="4"/>
+    <text x="1500" y="1873" font-family="'JetBrains Mono', 'IBM Plex Mono', 'DejaVu Sans Mono', monospace" font-size="52" fill="#8A8375"
+          text-anchor="middle">captura · 3000 × 926</text>
+  </g>
+
+  <text id="episode-title" x="200" y="2580" font-family="Space Grotesk" font-size="132" font-weight="600" fill="#EDE8DC">Título del episodio</text>
+
+  <g>
+    <line x1="200" y1="2800" x2="2800" y2="2800" stroke="#8A8375" stroke-width="4"/>
+    <line x1="263.4" y1="2800" x2="263.4" y2="2750" stroke="#8A8375" stroke-width="5"/>
+    <text x="263.4" y="2716" font-family="'JetBrains Mono', 'IBM Plex Mono', 'DejaVu Sans Mono', monospace" font-size="42" fill="#8A8375" text-anchor="middle">88</text>
+    <line x1="326.8" y1="2800" x2="326.8" y2="2780" stroke="#8A8375" stroke-width="3"/>
+    <line x1="390.2" y1="2800" x2="390.2" y2="2780" stroke="#8A8375" stroke-width="3"/>
+    <line x1="453.7" y1="2800" x2="453.7" y2="2780" stroke="#8A8375" stroke-width="3"/>
+    <line x1="517.1" y1="2800" x2="517.1" y2="2780" stroke="#8A8375" stroke-width="3"/>
+    <line x1="580.5" y1="2800" x2="580.5" y2="2780" stroke="#8A8375" stroke-width="3"/>
+    <line x1="643.9" y1="2800" x2="643.9" y2="2780" stroke="#8A8375" stroke-width="3"/>
+    <line x1="707.3" y1="2800" x2="707.3" y2="2780" stroke="#8A8375" stroke-width="3"/>
+    <line x1="770.7" y1="2800" x2="770.7" y2="2750" stroke="#8A8375" stroke-width="5"/>
+    <text x="770.7" y="2716" font-family="'JetBrains Mono', 'IBM Plex Mono', 'DejaVu Sans Mono', monospace" font-size="42" fill="#8A8375" text-anchor="middle">92</text>
+    <line x1="834.1" y1="2800" x2="834.1" y2="2780" stroke="#8A8375" stroke-width="3"/>
+    <line x1="897.6" y1="2800" x2="897.6" y2="2780" stroke="#8A8375" stroke-width="3"/>
+    <line x1="961.0" y1="2800" x2="961.0" y2="2780" stroke="#8A8375" stroke-width="3"/>
+    <line x1="1024.4" y1="2800" x2="1024.4" y2="2780" stroke="#8A8375" stroke-width="3"/>
+    <line x1="1087.8" y1="2800" x2="1087.8" y2="2780" stroke="#8A8375" stroke-width="3"/>
+    <line x1="1151.2" y1="2800" x2="1151.2" y2="2780" stroke="#8A8375" stroke-width="3"/>
+    <line x1="1214.6" y1="2800" x2="1214.6" y2="2780" stroke="#8A8375" stroke-width="3"/>
+    <line x1="1278.0" y1="2800" x2="1278.0" y2="2750" stroke="#8A8375" stroke-width="5"/>
+    <text x="1278.0" y="2716" font-family="'JetBrains Mono', 'IBM Plex Mono', 'DejaVu Sans Mono', monospace" font-size="42" fill="#8A8375" text-anchor="middle">96</text>
+    <line x1="1341.5" y1="2800" x2="1341.5" y2="2780" stroke="#8A8375" stroke-width="3"/>
+    <line x1="1404.9" y1="2800" x2="1404.9" y2="2780" stroke="#8A8375" stroke-width="3"/>
+    <line x1="1468.3" y1="2800" x2="1468.3" y2="2780" stroke="#8A8375" stroke-width="3"/>
+    <line x1="1531.7" y1="2800" x2="1531.7" y2="2780" stroke="#8A8375" stroke-width="3"/>
+    <line x1="1595.1" y1="2800" x2="1595.1" y2="2780" stroke="#8A8375" stroke-width="3"/>
+    <line x1="1658.5" y1="2800" x2="1658.5" y2="2780" stroke="#8A8375" stroke-width="3"/>
+    <line x1="1722.0" y1="2800" x2="1722.0" y2="2780" stroke="#8A8375" stroke-width="3"/>
+    <line x1="1785.4" y1="2800" x2="1785.4" y2="2750" stroke="#8A8375" stroke-width="5"/>
+    <text x="1785.4" y="2716" font-family="'JetBrains Mono', 'IBM Plex Mono', 'DejaVu Sans Mono', monospace" font-size="42" fill="#8A8375" text-anchor="middle">100</text>
+    <line x1="1848.8" y1="2800" x2="1848.8" y2="2780" stroke="#8A8375" stroke-width="3"/>
+    <line x1="1912.2" y1="2800" x2="1912.2" y2="2780" stroke="#8A8375" stroke-width="3"/>
+    <line x1="1975.6" y1="2800" x2="1975.6" y2="2780" stroke="#8A8375" stroke-width="3"/>
+    <line x1="2039.0" y1="2800" x2="2039.0" y2="2780" stroke="#8A8375" stroke-width="3"/>
+    <line x1="2102.4" y1="2800" x2="2102.4" y2="2780" stroke="#8A8375" stroke-width="3"/>
+    <line x1="2165.9" y1="2800" x2="2165.9" y2="2780" stroke="#8A8375" stroke-width="3"/>
+    <line x1="2229.3" y1="2800" x2="2229.3" y2="2780" stroke="#8A8375" stroke-width="3"/>
+    <line x1="2292.7" y1="2800" x2="2292.7" y2="2750" stroke="#8A8375" stroke-width="5"/>
+    <text x="2292.7" y="2716" font-family="'JetBrains Mono', 'IBM Plex Mono', 'DejaVu Sans Mono', monospace" font-size="42" fill="#8A8375" text-anchor="middle">104</text>
+    <line x1="2356.1" y1="2800" x2="2356.1" y2="2780" stroke="#8A8375" stroke-width="3"/>
+    <line x1="2419.5" y1="2800" x2="2419.5" y2="2780" stroke="#8A8375" stroke-width="3"/>
+    <line x1="2482.9" y1="2800" x2="2482.9" y2="2780" stroke="#8A8375" stroke-width="3"/>
+    <line x1="2546.3" y1="2800" x2="2546.3" y2="2780" stroke="#8A8375" stroke-width="3"/>
+    <line x1="2609.8" y1="2800" x2="2609.8" y2="2780" stroke="#8A8375" stroke-width="3"/>
+    <line x1="2673.2" y1="2800" x2="2673.2" y2="2780" stroke="#8A8375" stroke-width="3"/>
+    <line x1="2736.6" y1="2800" x2="2736.6" y2="2780" stroke="#8A8375" stroke-width="3"/>
+    <line x1="2800.0" y1="2800" x2="2800.0" y2="2750" stroke="#8A8375" stroke-width="5"/>
+    <text x="2800.0" y="2716" font-family="'JetBrains Mono', 'IBM Plex Mono', 'DejaVu Sans Mono', monospace" font-size="42" fill="#8A8375" text-anchor="middle">108</text>
+    <line x1="428.3" y1="2786" x2="428.3" y2="2872" stroke="#F2A93B" stroke-width="11"/>
+    <text x="428.3" y="2956" font-family="'JetBrains Mono', 'IBM Plex Mono', 'DejaVu Sans Mono', monospace" font-size="66" fill="#F2A93B"
+          text-anchor="middle" font-weight="700">89.3</text>
+  </g>
+  <text id="episode-date" x="2800" y="2956" font-family="'JetBrains Mono', 'IBM Plex Mono', 'DejaVu Sans Mono', monospace" font-size="48" fill="#8A8375"
+        text-anchor="end">DD.MM.AAAA</text>
+</svg>

@@ -10,7 +10,7 @@ No necesita un borrador: no lee ni modifica archivos de Hugo.
 Usa el cliente oficial `internetarchive`, ejecutado con `uv` y Python 3.11+ en un entorno aislado.
 Necesita `ffprobe` para validar el MP3. Para las imágenes usa `Pillow==13.0.0`,
 que `uv run` instala junto con las dependencias declaradas del script.
-Ambas herramientas se instalan con FFmpeg.
+`ffprobe` se instala junto con FFmpeg.
 
 ### 1. Probar sin subir nada
 
@@ -28,6 +28,11 @@ uv run scripts/upload_episode.py \
 Reemplazá los datos del ejemplo; omití `--image` si querés solo audio.
 Sin `--upload`, el comando **no consulta Archive.org, no sube nada ni modifica archivos**.
 Muestra metadatos, duración, tamaños y checksums de los archivos.
+Si indicás una imagen, muestra además una línea `Imagen: original → resultado` con
+formato, dimensiones en píxeles y peso en bytes de ambos, más el nombre del archivo de salida.
+Las dimensiones originales son las guardadas en el archivo; las del resultado ya respetan
+la orientación EXIF. La comparación no se guarda en el registro de subida ni cambia sus checksums.
+No guarda una imagen de previsualización: el resultado sigue en memoria.
 La fecha es la de emisión; no se deduce del nombre del archivo.
 
 Usa `mediatype=audio`, la colección Community Audio (`opensource_audio`), idioma español,
@@ -167,8 +172,14 @@ El preparador no vuelve a optimizar la imagen que descarga: ya fue procesada por
 No agrega plantillas, textos ni recortes. Copia JPEG y PNG sin recompresión ni cambios de tamaño.
 Si usás una imagen WebP local con `--image`, la convierte a PNG estático, preservando dimensiones y transparencia.
 Si preferís otra imagen local, podés usar `--image "$HOME/Pictures/imagen.webp"`.
-Si no hay imagen subida y no indicás una local, deja `featureimage` vacío con un TODO;
-no descarga una miniatura derivada ni inventa una portada.
+Al terminar informa `Imagen guardada: featured.jpg` o `featured.png` si pudo guardarla.
+Si no encuentra una imagen original y no indicás una local, crea el borrador con `featureimage`
+vacío y un TODO, y muestra **`ADVERTENCIA: borrador creado SIN IMAGEN`** por la salida de error.
+La imagen sigue siendo opcional: no cancela la creación del borrador, no descarga una miniatura
+derivada ni inventa una portada. Si ya subiste una imagen, Archive.org puede tardar en incluirla
+en sus metadatos; el aviso no confirma por sí solo que siga procesándose.
+Si el borrador ya existe, agregá la imagen y completá sus referencias en esa misma carpeta:
+no lo regeneres, porque el preparador no sobrescribe carpetas existentes.
 
 No se genera `preview.html` ni una carpeta `preparados/`.
 Para revisar el borrador, con Hugo Extended instalado:
