@@ -85,7 +85,7 @@ def plan_upload(audio, title, description, emission_date, identifier=None, image
         raise ValueError("No se pudo obtener una duración válida del MP3.")
     metadata = {
         "mediatype": "audio", "collection": "opensource_audio", "title": title,
-        "description": description, "date": emission_date.isoformat(), "creator": "Alvar",
+        "description": description, "date": emission_date.isoformat(), "creator": "Radio San Javier",
         "language": "spa", "subject": ["Lento es normal"],
     }
     files = {audio.name: audio}
