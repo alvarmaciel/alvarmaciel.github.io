@@ -1,4 +1,60 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"><channel><title>Lento es normal</title><link>https://alvarmaciel.github.io/media/lento_es_normal/</link><description>Lento es normal: una columna sobre tecnología, cultura y vida cotidiana. Miércoles 10 AM por Radio San Javier 89.3Mhz</description><language>es</language><generator>Hugo</generator><lastBuildDate>Thu, 31 Dec 2026 12:43:34 +0000</lastBuildDate><atom:link href="https://alvarmaciel.github.io/media/lento_es_normal/index.xml" rel="self" type="application/rss+xml"/><itunes:type>episodic</itunes:type><itunes:author>Alvar</itunes:author><itunes:summary>Lento es normal: una columna sobre tecnología, cultura y vida cotidiana. Miércoles 10 AM por Radio San Javier 89.3Mhz</itunes:summary><itunes:explicit>no</itunes:explicit><itunes:category text="Technology"/><itunes:owner><itunes:name>Alvar</itunes:name><itunes:email>alvarmaciel@gmail.com</itunes:email></itunes:owner><itunes:image href="https://alvarmaciel.github.io/images/con_compu.png"/><image><url>https://alvarmaciel.github.io/images/con_compu.png</url><title>Lento es normal</title><link>https://alvarmaciel.github.io/media/lento_es_normal/</link></image><item><title>18 años</title><link>https://alvarmaciel.github.io/media/lento_es_normal/18-anos/</link><guid isPermaLink="true">https://alvarmaciel.github.io/media/lento_es_normal/18-anos/</guid><pubDate>Wed, 30 Dec 2026 03:30:00 -0300</pubDate><description>A veces me siento como esos dibujos animados de personajes que se lanzan al espacio y quedan pegados a sus asientos. Incapaces de tomar los mandos, pero sometidos a las fuerzas del vehículo en movimiento.</description><content:encoded><![CDATA[<p>A veces me siento como esos dibujos animados de personajes que se lanzan al espacio y quedan pegados a sus asientos. Incapaces de tomar los mandos, pero sometidos a las fuerzas del vehículo en movimiento.</p>
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"><channel><title>Lento es normal</title><link>https://alvarmaciel.github.io/media/lento_es_normal/</link><description>Lento es normal: una columna sobre tecnología, cultura y vida cotidiana. Miércoles 10 AM por Radio San Javier 89.3Mhz</description><language>es</language><generator>Hugo</generator><lastBuildDate>Fri, 01 Jan 2027 13:15:01 +0000</lastBuildDate><atom:link href="https://alvarmaciel.github.io/media/lento_es_normal/index.xml" rel="self" type="application/rss+xml"/><itunes:type>episodic</itunes:type><itunes:author>Alvar</itunes:author><itunes:summary>Lento es normal: una columna sobre tecnología, cultura y vida cotidiana. Miércoles 10 AM por Radio San Javier 89.3Mhz</itunes:summary><itunes:explicit>no</itunes:explicit><itunes:category text="Technology"/><itunes:owner><itunes:name>Alvar</itunes:name><itunes:email>alvarmaciel@gmail.com</itunes:email></itunes:owner><itunes:image href="https://alvarmaciel.github.io/images/con_compu.png"/><image><url>https://alvarmaciel.github.io/images/con_compu.png</url><title>Lento es normal</title><link>https://alvarmaciel.github.io/media/lento_es_normal/</link></image><item><title>IA, arte y una charla con Daniela De Rito</title><link>https://alvarmaciel.github.io/media/lento_es_normal/ia-arte-y-una-charla-con-daniela-de-rito/</link><guid isPermaLink="true">https://alvarmaciel.github.io/media/lento_es_normal/ia-arte-y-una-charla-con-daniela-de-rito/</guid><pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate><description>Pasó Dani a charlar a la radio, hablamos sobre IA, arte y esas cosas que nos ocupan.</description><content:encoded><![CDATA[<p>Pasó Dani a charlar a la radio, hablamos sobre IA, arte y esas cosas que nos ocupan.</p>
+<div class="archive-audio-player">
+  <iframe
+    src="https://archive.org/embed/lento-es-normal-26-07-15"
+    width="100%"
+    height="60"
+    frameborder="0"
+    webkitallowfullscreen="true"
+    mozallowfullscreen="true"
+    allowfullscreen
+    loading="lazy"
+    title="Reproductor de Archive.org"></iframe>
+  <p class="archive-audio-link">
+    <a href="https://archive.org/details/lento-es-normal-26-07-15" target="_blank" rel="noopener noreferrer">
+      Ver en Archive.org
+    </a>
+  </p>
+</div>
+
+<style>
+.archive-audio-player {
+  margin: 1rem 0;
+  padding: 0.6rem;
+  border: 1px solid #3f3f46;
+  border-radius: 10px;
+  background: rgba(24,24,27,0.55);
+}
+.archive-audio-player iframe {
+  display: block;
+  border-radius: 6px;
+}
+.archive-audio-link {
+  margin: 0.35rem 0 0;
+  font-size: 0.8rem;
+}
+</style>
+
+<p>Un breve vistazo a las charlas cotidianas con el amor de mi vida</p>
+<p class="text-sm text-neutral-500 dark:text-neutral-400">
+  
+    Emitido el <time datetime="2026-07-15">15 de julio de 2026</time> ·
+  
+  Publicado el <time datetime="2027-01-01">1 de enero de 2027</time>.
+</p>
+
+<p>Podcast disponible en:</p>
+<div style="display:flex;gap:0.5rem;flex-wrap:wrap;justify-content:center;align-items:center;">
+<a href="https://archive.org/details/@amaciel" rel="noopener noreferrer" target="_blank">
+  <img class="nozoom" style="display:block;margin:0;" src="https://alvarmaciel.github.io/images/internet-archive-podcast-badge.svg" alt="Escuchalo en Internet Archive" width="165" height="40">
+</a>
+<a href="https://open.spotify.com/show/5hJVg8ZiQIfBk8hHxNlpOS" rel="noopener noreferrer" target="_blank">
+  <img class="nozoom" style="display:block;margin:0;" src="https://alvarmaciel.github.io/images/spotify-podcast-badge.svg" alt="Escuchalo en Spotify" width="165" height="40">
+</a>
+<a href="https://alvarmaciel.github.io/media/lento_es_normal/index.xml" rel="noopener noreferrer" target="_blank">
+  <img class="nozoom" style="display:block;margin:0;" src="https://alvarmaciel.github.io/images/rss-podcast-badge.svg" alt="Conectalo a tu reproductor (RSS)" width="165" height="40">
+</a>
+</div>]]></content:encoded><itunes:title>IA, arte y una charla con Daniela De Rito</itunes:title><itunes:author>Alvar</itunes:author><itunes:explicit>no</itunes:explicit><itunes:summary>Pasó Dani a charlar a la radio, hablamos sobre IA, arte y esas cosas que nos ocupan.</itunes:summary><itunes:subtitle>Pasó Dani a charlar a la radio, hablamos sobre IA, arte y esas cosas que nos ocupan.</itunes:subtitle><itunes:duration>39:40</itunes:duration><itunes:image href="https://alvarmaciel.github.io/media/lento_es_normal/ia-arte-y-una-charla-con-daniela-de-rito/featured_hu_1b4410ad5ff88dd7.jpg"/><enclosure url="https://archive.org/download/lento-es-normal-26-07-15/LENTO_ES_NORMAL-15-7-26.mp3" length="47664455" type="audio/mpeg"/></item><item><title>18 años</title><link>https://alvarmaciel.github.io/media/lento_es_normal/18-anos/</link><guid isPermaLink="true">https://alvarmaciel.github.io/media/lento_es_normal/18-anos/</guid><pubDate>Wed, 30 Dec 2026 03:30:00 -0300</pubDate><description>A veces me siento como esos dibujos animados de personajes que se lanzan al espacio y quedan pegados a sus asientos. Incapaces de tomar los mandos, pero sometidos a las fuerzas del vehículo en movimiento.</description><content:encoded><![CDATA[<p>A veces me siento como esos dibujos animados de personajes que se lanzan al espacio y quedan pegados a sus asientos. Incapaces de tomar los mandos, pero sometidos a las fuerzas del vehículo en movimiento.</p>
 <div class="archive-audio-player">
   <iframe
     src="https://archive.org/embed/lento-es-normal-26-07-08"
